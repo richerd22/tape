@@ -1,0 +1,146 @@
+[
+ {
+  "q": "How fast does tape move through a standard compact cassette?",
+  "options": [
+   "1 7/8 inches per second",
+   "7 1/2 inches per second",
+   "15 inches per second",
+   "30 inches per second"
+  ],
+  "answer": 0,
+  "why": "Philips ran the cassette at 1 7/8 inches per second. Studio reel machines ran at 15 or 30.",
+  "section": "cassette"
+ },
+ {
+  "q": "Who brought the German Magnetophon machines to California after World War II?",
+  "options": [
+   "Les Paul",
+   "Jack Mullin",
+   "Bing Crosby",
+   "Ray Dolby"
+  ],
+  "answer": 1,
+  "why": "Jack Mullin, an Army Signal Corps officer, found them at a Radio Frankfurt station in 1945 and shipped parts for two home. Bing Crosby then paid to have them copied.",
+  "section": "reel"
+ },
+ {
+  "q": "What did the TEAC/Tascam Portastudio put on a cassette in 1979?",
+  "options": [
+   "Video",
+   "Four tracks you could record one at a time",
+   "Computer programs",
+   "Dolby noise reduction"
+  ],
+  "answer": 1,
+  "why": "The Portastudio 144 put four-track recording on a cassette and made home multitrack demos possible.",
+  "section": "studio"
+ },
+ {
+  "q": "Which carmaker first offered Bill Lear's 8-track player in its 1966 models?",
+  "options": [
+   "Ford",
+   "Chrysler",
+   "General Motors",
+   "Volkswagen"
+  ],
+  "answer": 0,
+  "why": "Ford put Stereo 8 players in 1966 models; Chrysler and GM followed in 1967.",
+  "section": "eighttrack"
+ },
+ {
+  "q": "What did Philips do that made the compact cassette the world standard?",
+  "options": [
+   "Kept the patent to itself",
+   "Licensed it free to any maker that followed its rules",
+   "Sold it only in Europe",
+   "Partnered with Sony to block rivals"
+  ],
+  "answer": 1,
+  "why": "Philips gave the format away to any maker who built to its specifications, and the cassette spread everywhere.",
+  "section": "cassette"
+ },
+ {
+  "q": "When did Sony release the first Walkman?",
+  "options": [
+   "January 1, 1975",
+   "July 1, 1979",
+   "July 1, 1982",
+   "March 1984"
+  ],
+  "answer": 1,
+  "why": "The TPS-L2 went on sale on July 1, 1979.",
+  "section": "walkman"
+ },
+ {
+  "q": "What was the BPI's 1981 anti-copying slogan?",
+  "options": [
+   "Don't Copy That Floppy",
+   "Home Taping Is Killing Music",
+   "Pay For What You Play",
+   "Keep Music Live"
+  ],
+  "answer": 1,
+  "why": "The British Phonographic Industry's skull-and-crossbones cassette carried \"Home Taping Is Killing Music.\"",
+  "section": "mixtape"
+ },
+ {
+  "q": "Which company did Gulshan Kumar launch in 1983 with low-priced cassettes?",
+  "options": [
+   "HMV India",
+   "Saregama",
+   "T-Series",
+   "Zee Music"
+  ],
+  "answer": 2,
+  "why": "T-Series sold cheap cover versions of Bollywood songs and blank tapes and became the base of India's modern music industry.",
+  "section": "world"
+ },
+ {
+  "q": "Why did VHS beat Betamax?",
+  "options": [
+   "Betamax tapes cost more to make",
+   "Longer recording time and more companies building it",
+   "VHS had better picture quality",
+   "Sony stopped selling Betamax in 1978"
+  ],
+  "answer": 1,
+  "why": "VHS won on longer recording time and on how many manufacturers backed it.",
+  "section": "video"
+ },
+ {
+  "q": "In 1984 the US Supreme Court ruled that taping a TV show to watch later was what?",
+  "options": [
+   "Illegal",
+   "Fair use",
+   "Allowed only for news",
+   "Allowed only on Betamax"
+  ],
+  "answer": 1,
+  "why": "Sony v. Universal, the Betamax case, found time-shifting to be fair use.",
+  "section": "video"
+ },
+ {
+  "q": "How much data does the biggest LTO-10 cartridge hold before compression?",
+  "options": [
+   "400 GB",
+   "4 TB",
+   "40 TB",
+   "400 TB"
+  ],
+  "answer": 2,
+  "why": "The largest LTO-10 cartridge holds 40 TB native.",
+  "section": "data"
+ },
+ {
+  "q": "What did a ZX Spectrum need to load a program from tape?",
+  "options": [
+   "A special Sinclair deck",
+   "Most ordinary cassette recorders",
+   "A reel-to-reel machine",
+   "A modem"
+  ],
+  "answer": 1,
+  "why": "The manual said most cassette recorders would do, and cheap mono ones were as good as expensive stereo ones.",
+  "section": "data"
+ }
+]

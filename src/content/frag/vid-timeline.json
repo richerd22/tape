@@ -1,0 +1,100 @@
+[
+ {
+  "date": "1951",
+  "label": "UNISERVO tape drive",
+  "detail": "The UNIVAC I's tape drive uses half-inch metal tape at 128 bits per inch.",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1956-11-30",
+  "label": "First taped network broadcast",
+  "detail": "CBS rebroadcasts Douglas Edwards and the News to the West Coast on Ampex tape.",
+  "source_url": "https://ethw.org/Milestones:Ampex_Videotape_Recorder,_1956",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1964",
+  "label": "9-track tape",
+  "detail": "IBM introduces 9-track half-inch tape with the System/360.",
+  "source_url": "https://www.storagenewsletter.com/2018/12/10/history-1964-9-track-tape",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1971",
+  "label": "U-matic",
+  "detail": "Sony introduces the U-matic video cassette.",
+  "source_url": "https://spectrum.ieee.org/revisiting-the-vcrs-origins",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1975-05",
+  "label": "Betamax SL-6300",
+  "detail": "Sony launches its first Betamax recorder.",
+  "source_url": "https://www.smithsonianmag.com/smithsonian-institution/this-revolutionary-but-largely-forgotten-video-recorder-debuted-50-years-ago-devoted-fans-say-the-machine-had-the-best-quality-of-its-time-180987794/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1976-09-09",
+  "label": "VHS HR-3300",
+  "detail": "JVC announces the first VHS recorder; it goes on sale in Japan on October 31.",
+  "source_url": "https://ethw.org/Milestones:Development_of_VHS,_a_World_Standard_for_Home_Video_Recording,_1976",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1984-01-17",
+  "label": "Betamax case decided",
+  "detail": "The U.S. Supreme Court rules home time-shifting is fair use.",
+  "source_url": "https://www.law.cornell.edu/supremecourt/text/464/417",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1985-10-19",
+  "label": "First Blockbuster",
+  "detail": "The first Blockbuster store opens in Dallas with about 8,000 tapes.",
+  "source_url": "https://www.history.com/this-day-in-history/October-19/first-blockbuster-store-opens",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1999-10-27",
+  "label": "First LTO drive",
+  "detail": "IBM announces the first LTO drive, 100 GB per cartridge.",
+  "source_url": "https://heise.de/-9995035",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2010-09-23",
+  "label": "Blockbuster files for Chapter 11",
+  "detail": "Blockbuster files for bankruptcy protection in New York; DISH buys it in 2011.",
+  "source_url": "https://www.history.com/this-day-in-history/October-19/first-blockbuster-store-opens",
+  "era": "2000-now"
+ },
+ {
+  "date": "2011-02-28",
+  "label": "Gmail restored from tape",
+  "detail": "Google restores mail for affected Gmail users from tape backups.",
+  "source_url": "https://gmail.googleblog.com/2011/02/gmail-back-soon-for-everyone.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2016-07",
+  "label": "Funai ends VCR production",
+  "detail": "Funai Electric, which may have been the last VCR maker, announces it is ending VCR production.",
+  "source_url": "https://www.npr.org/sections/alltechconsidered/2016/07/21/486889433/so-long-vcr-we-hardly-knew-you-were-still-around",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-08",
+  "label": "LTO-10 specification",
+  "detail": "The LTO Program releases LTO-10 at 30 TB native; a 40 TB cartridge follows in early 2026.",
+  "source_url": "https://www.businesswire.com/news/home/20250813251001/en/The-LTO-Program-Introduces-Generation-10-of-Leading-Tape-Technology-Delivering-Unparalleled-Media-Density",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-12-17",
+  "label": "CERN passes one exabyte",
+  "detail": "CERN reports one exabyte of LHC data stored, mostly on about 60,000 tapes.",
+  "source_url": "https://home.cern/cern-hits-one-exabyte-stored-experimental-data-lhc/",
+  "era": "2000-now"
+ }
+]

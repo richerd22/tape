@@ -1,0 +1,47 @@
+[
+ {
+  "q": "How does magnetic tape record sound?",
+  "a": "A record head turns the audio signal into a changing magnetic field that magnetizes tiny particles in the tape's coating. On playback, the magnetized tape induces a voltage in the playback head, which becomes the audio signal again.",
+  "section": "basics"
+ },
+ {
+  "q": "Why does faster tape sound better?",
+  "a": "Faster tape spreads each second of sound over more tape, which raises output and improves high-frequency response. Slow speeds lose treble and add hiss.",
+  "section": "basics"
+ },
+ {
+  "q": "What causes tape hiss?",
+  "a": "Hiss comes from the random scatter of magnetic particles in the coating. It gets worse at slow speeds and on narrow tracks, which is why cassettes hiss more than studio reels.",
+  "section": "basics"
+ },
+ {
+  "q": "Who invented magnetic tape?",
+  "a": "Fritz Pfleumer patented iron powder on paper strips in 1928, and AEG and BASF turned the idea into the Magnetophon and its coated acetate tape, shown in Berlin in 1935. Valdemar Poulsen had recorded on steel wire in 1898.",
+  "section": "reel"
+ },
+ {
+  "q": "How did Bing Crosby help bring tape recording to America?",
+  "a": "Crosby used Jack Mullin's German Magnetophons to record, edit and play his ABC radio show, and paid Ampex $50,000 hoping to see more machines made. Ampex's first two 200As arrived in April 1948 in time to record his show.",
+  "section": "reel"
+ },
+ {
+  "q": "Who invented multitrack recording?",
+  "a": "Les Paul pushed for it, and Ampex built him a one-inch eight-track machine around Ross Snyder's Sel-Sync idea, which let new parts be recorded in sync with existing tracks.",
+  "section": "studio"
+ },
+ {
+  "q": "What was the Portastudio?",
+  "a": "The TEAC 144 Portastudio of 1979 was a four-track recorder and mixer that used standard cassettes running at 3.75 ips. Bruce Springsteen recorded Nebraska on one.",
+  "section": "studio"
+ },
+ {
+  "q": "Is analog recording tape still made?",
+  "a": "Quantegy, the last major US maker, dropped its open-reel audio tapes in 2007, but boutique makers such as ATR Magnetics and RMG International were supplying studios by 2014.",
+  "section": "studio"
+ },
+ {
+  "q": "When did Dolby noise reduction come to cassettes?",
+  "a": "Dolby B reached US consumers in June 1968 on the KLH Model 40 open-reel recorder. The first hi-fi cassette decks with Dolby B arrived in the summer of 1970, and the first Dolby B prerecorded cassettes that November.",
+  "section": "basics"
+ }
+]

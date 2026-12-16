@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Quadruplex (Ampex VR-1000)",
+  "year": "1956",
+  "maker": "Ampex",
+  "specs": "2-inch tape, up to one hour, four heads at 240 revolutions per second; $50,000 as the Mark IV",
+  "what": "First practical broadcast videotape recorder",
+  "source_url": "https://ethw.org/Milestones:Ampex_Videotape_Recorder,_1956"
+ },
+ {
+  "name": "U-matic",
+  "year": "1971",
+  "maker": "Sony, with JVC and Matsushita",
+  "specs": "3/4-inch tape at 3.75 inches per second; by 1975 recorders $2,000, cassettes $30",
+  "what": "Early video cassette, used professionally; first Sony cassette KC-60 on sale 1971",
+  "source_url": "https://spectrum.ieee.org/revisiting-the-vcrs-origins"
+ },
+ {
+  "name": "Betamax",
+  "year": "1975",
+  "maker": "Sony",
+  "specs": "Half-inch tape; early tapes up to one hour",
+  "what": "First Sony home video cassette format",
+  "source_url": "https://www.smithsonianmag.com/smithsonian-institution/this-revolutionary-but-largely-forgotten-video-recorder-debuted-50-years-ago-devoted-fans-say-the-machine-had-the-best-quality-of-its-time-180987794/"
+ },
+ {
+  "name": "VHS",
+  "year": "1976",
+  "maker": "JVC",
+  "specs": "Half-inch tape; two hours per tape at launch; HR-3300 announced September 9, 1976",
+  "what": "Home video cassette that won the format war",
+  "source_url": "https://ethw.org/Milestones:Development_of_VHS,_a_World_Standard_for_Home_Video_Recording,_1976"
+ },
+ {
+  "name": "Video8",
+  "year": "1985",
+  "maker": "Sony",
+  "specs": "8mm tape; first camcorder CCD-V8",
+  "what": "Small camcorder tape format",
+  "source_url": "https://www.sony.jp/handycam/history/"
+ },
+ {
+  "name": "DV",
+  "year": "1995",
+  "maker": "Sony (first models DCR-VX1000, DCR-VX700)",
+  "specs": "Digital video tape",
+  "what": "Digital camcorder tape format",
+  "source_url": "https://www.sony.jp/handycam/history/"
+ },
+ {
+  "name": "UNISERVO metal tape",
+  "year": "1951",
+  "maker": "Remington Rand (UNIVAC)",
+  "specs": "Half-inch phosphor-bronze tape, 128 bits per inch, 7,200 characters per second",
+  "what": "First computer tape drive",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/"
+ },
+ {
+  "name": "9-track tape",
+  "year": "1964",
+  "maker": "IBM",
+  "specs": "Half-inch, 2,400-foot reel; about 20, 40 or 140 MB at 800, 1,600 or 6,250 cpi",
+  "what": "Mainframe data reel standard for more than 30 years",
+  "source_url": "https://www.storagenewsletter.com/2018/12/10/history-1964-9-track-tape"
+ },
+ {
+  "name": "CompacTape (DLT)",
+  "year": "1984",
+  "maker": "Digital Equipment",
+  "specs": "94 MB per cartridge in the TK50 drive",
+  "what": "Ancestor of Digital Linear Tape",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-storage-thrives-in-archival-applications/"
+ },
+ {
+  "name": "DDS",
+  "year": "1989",
+  "maker": "Hewlett-Packard (Sony mechanism)",
+  "specs": "4mm helical-scan cartridge, 1.3 GB",
+  "what": "Computer data on DAT cartridges",
+  "source_url": "https://www.storagenewsletter.com/2019/08/01/history-1989-hewlett-packard-first-big-computer-firm-to-offer-data-dat/"
+ },
+ {
+  "name": "LTO-1",
+  "year": "1999",
+  "maker": "IBM (first drive); format from HP, IBM and Seagate",
+  "specs": "100 GB per cartridge, 15 MB per second; announced October 27, 1999",
+  "what": "First Linear Tape-Open generation",
+  "source_url": "https://heise.de/-9995035"
+ },
+ {
+  "name": "LTO-10",
+  "year": "2025",
+  "maker": "LTO Program (HPE, IBM, Quantum)",
+  "specs": "30 TB native (75 TB at 2.5:1 compression); 40 TB native cartridge (100 TB compressed) released early 2026; 400 MB per second native",
+  "what": "Current LTO generation; drives do not read or write older generations",
+  "source_url": "https://www.lto.org/lto-10/"
+ }
+]

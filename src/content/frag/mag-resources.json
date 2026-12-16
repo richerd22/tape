@@ -1,0 +1,32 @@
+[
+ {
+  "title": "A Selected History of Magnetic Recording (Engel and Hammar)",
+  "url": "https://www.richardhess.com/tape/history/Engel_Hammar--Magnetic_Tape_History.pdf",
+  "why": "A former BASF engineer's detailed account of the Magnetophon, AC bias and how tape reached America."
+ },
+ {
+  "title": "Magnetic Recording: Analog Tape (Jay Kadis, Stanford CCRMA)",
+  "url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf",
+  "why": "A clear technical primer on heads, bias, equalization, speed and track width."
+ },
+ {
+  "title": "The Storage Engine (Computer History Museum)",
+  "url": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/",
+  "why": "Dated milestones with patent numbers, from Poulsen's wire to LTO."
+ },
+ {
+  "title": "Format ID Guide: Audiotape (University of Illinois PSAP)",
+  "url": "https://psap.library.illinois.edu/format-id-guide/audiotape",
+  "why": "Widths, speeds, dates and track layouts for every common audio tape format."
+ },
+ {
+  "title": "Ampex Sel-Sync, 1955 (Mix)",
+  "url": "https://www.mixonline.com/recording/ampex-sel-sync-1955-367111",
+  "why": "Les Paul and Ross Snyder tell how multitrack overdubbing was born."
+ },
+ {
+  "title": "The Story Of The BBC Radiophonic Workshop (Sound On Sound)",
+  "url": "https://www.soundonsound.com/people/story-bbc-radiophonic-workshop",
+  "why": "How a BBC lab built electronic music from old tape machines and razor blades."
+ }
+]

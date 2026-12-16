@@ -1,0 +1,92 @@
+[
+ {
+  "term": "Binder hydrolysis",
+  "definition": "The chemical breakdown of a tape's binder when it absorbs water; the cause of sticky-shed.",
+  "section": "care",
+  "source_url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "term": "Sticky-shed syndrome",
+  "definition": "A tape whose deteriorating binder leaves gummy residue, squeals or clogs heads on playback; often temporarily treatable by baking.",
+  "section": "care",
+  "source_url": "https://psap.library.illinois.edu/collection-id-guide/softbindersyn"
+ },
+ {
+  "term": "Soft binder syndrome",
+  "definition": "An umbrella term for tapes that show stickiness, shedding or squealing, whether or not baking helps.",
+  "section": "care",
+  "source_url": "https://psap.library.illinois.edu/collection-id-guide/softbindersyn"
+ },
+ {
+  "term": "Baking",
+  "definition": "Controlled low heat applied to a sticky tape to drive moisture from the binder long enough to make a copy; a temporary fix best left to specialists.",
+  "section": "care",
+  "source_url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "term": "Print-through",
+  "definition": "When signals on one winding of tape imprint themselves on the windings next to it.",
+  "section": "care",
+  "source_url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "term": "Vinegar syndrome",
+  "definition": "Breakdown of acetate tape base that gives off acetic acid; there is no cure, only copying.",
+  "section": "care",
+  "source_url": "https://archives.gov/files/preservation/formats/pdf/audio-magnetic-media-condition-assessment-table.pdf"
+ },
+ {
+  "term": "Access storage",
+  "definition": "Storage near room conditions, 15-23°C and 25-55 percent humidity, for tapes that need to be played.",
+  "section": "care",
+  "source_url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "term": "Archival storage",
+  "definition": "Colder, drier storage, as low as 5°C and 20 percent humidity, to make tape last as long as possible.",
+  "section": "care",
+  "source_url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "term": "Deadline 2025",
+  "definition": "The audiovisual archives' consensus that magnetic tape had to be copied by about 2025 before tape decay and machine obsolescence made it impossible.",
+  "section": "care",
+  "source_url": "https://www.slsa.sa.gov.au/news/story/2021/10/deadline-2025"
+ },
+ {
+  "term": "Degralescence",
+  "definition": "A term coined in 2011 at Indiana University for media that are both degrading and becoming obsolete.",
+  "section": "care",
+  "source_url": "https://mdpi.iu.edu/about/index.php"
+ },
+ {
+  "term": "Gamma ferric oxide",
+  "definition": "The iron oxide powder that holds the magnetic signal on most cassette tape; a 2019 shortage slowed production.",
+  "section": "revival",
+  "source_url": "https://www.engadget.com/2019-10-10-cassette-tape-material-shortage.html"
+ },
+ {
+  "term": "Digital Compact Cassette (DCC)",
+  "definition": "Philips' 1992 digital tape format in a cassette-sized shell; it fought a format war with MiniDisc that neither won.",
+  "section": "decline",
+  "source_url": "https://www.whathifi.com/news/its-end-road-minidisc"
+ },
+ {
+  "term": "MiniDisc",
+  "definition": "Sony's 1992 recordable 64 mm magneto-optical disc format, made until 2013.",
+  "section": "decline",
+  "source_url": "https://www.whathifi.com/news/its-end-road-minidisc"
+ },
+ {
+  "term": "DAT",
+  "definition": "Digital audio tape, a 4 mm digital cassette format that consumers turned away from over its price and the copyright fight it started.",
+  "section": "decline",
+  "source_url": "https://www.storagenewsletter.com/2020/07/09/history-1992-philips-dcc-and-sonys-mini-disk-and-scoopman/"
+ },
+ {
+  "term": "Type II (high bias)",
+  "definition": "A cassette tape grade for higher-bias recording; Tascam reissued one for Portastudio owners in 2021.",
+  "section": "revival",
+  "source_url": "https://www.engadget.com/tascam-new-cassettes-old-four-track-recorders-202319184.html"
+ }
+]

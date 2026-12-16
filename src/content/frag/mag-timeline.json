@@ -1,0 +1,107 @@
+[
+ {
+  "date": "1888-09-08",
+  "label": "Oberlin Smith publishes the idea",
+  "detail": "Smith's 'Some Possible Forms of Phonograph' appears in The Electrical World.",
+  "source_url": "https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1898",
+  "label": "Poulsen records on steel wire",
+  "detail": "Valdemar Poulsen records his voice on steel piano wire in Copenhagen.",
+  "source_url": "https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1900",
+  "label": "Telegraphone at Paris",
+  "detail": "The Telegraphone wins a Grand Prix and records Emperor Franz Josef.",
+  "source_url": "https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1928-01-31",
+  "label": "Pfleumer's paper tape patent",
+  "detail": "Fritz Pfleumer's German patent 500,900 for iron powder on paper strips.",
+  "source_url": "https://www.richardhess.com/tape/history/Engel_Hammar--Magnetic_Tape_History.pdf",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1935-08",
+  "label": "Magnetophon debuts in Berlin",
+  "detail": "AEG's Magnetophon K1 and BASF's Type C tape debut at the Berlin Radio Show.",
+  "source_url": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1936-11-19",
+  "label": "Beecham on tape",
+  "detail": "BASF records Sir Thomas Beecham and the London Philharmonic at Ludwigshafen.",
+  "source_url": "https://www.richardhess.com/tape/history/Engel_Hammar--Magnetic_Tape_History.pdf",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1940",
+  "label": "AC bias",
+  "detail": "Walter Weber at the German broadcaster RRG makes AC bias work.",
+  "source_url": "https://www.richardhess.com/tape/history/Engel_Hammar--Magnetic_Tape_History.pdf",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1948-04",
+  "label": "Ampex 200A delivered",
+  "detail": "Ampex 200A serial numbers 1 and 2 arrive in time to record and edit the 27th Bing Crosby show of the 1947-48 season.",
+  "source_url": "https://www.mixonline.com/technology/1948-ampex-model-200a-tape-recorder-383587",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1951",
+  "label": "The phonogène",
+  "detail": "Pierre Schaeffer and engineer Jacques Poullin invent a machine that plays tape back at speeds set in semitones.",
+  "source_url": "https://artsandculture.google.com/story/YAVhtqcihjlQIw",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1958-04-01",
+  "label": "BBC Radiophonic Workshop opens",
+  "detail": "The Workshop is formally created at Maida Vale after Daphne Oram and Desmond Briscoe's 1957 programs for BBC Drama.",
+  "source_url": "https://blog.scienceandmediamuseum.org.uk/birth-of-radiophonic-workshop",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1965",
+  "label": "Dolby Laboratories founded",
+  "detail": "Ray Dolby starts his noise-reduction company in London.",
+  "source_url": "https://lemelson.mit.edu/resources/ray-dolby",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1968-06",
+  "label": "First Dolby B product",
+  "detail": "The KLH Model 40 open-reel recorder goes on sale in the US, the first consumer product with Dolby B-type noise reduction.",
+  "source_url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1970-11",
+  "label": "Dolby B prerecorded cassettes",
+  "detail": "Ampex and Decca release the first prerecorded cassettes with Dolby B.",
+  "source_url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1979",
+  "label": "Portastudio 144",
+  "detail": "TEAC launches a four-track recorder using standard cassettes, at $899.",
+  "source_url": "https://tascam.jp/int/magazines/detail/2566",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2007-01",
+  "label": "Quantegy drops audio tape",
+  "detail": "Quantegy announces it is discontinuing its open-reel audio tapes.",
+  "source_url": "https://www.radioworld.com/columns-and-views/quantegy-finally-goes-tapeless",
+  "era": "2000-now"
+ }
+]

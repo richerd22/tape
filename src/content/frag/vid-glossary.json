@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Quadruplex",
+  "definition": "The first broadcast videotape system: four heads on a spinning drum swept across 2-inch tape. Ampex introduced it in 1956.",
+  "section": "video",
+  "source_url": "https://www.computerhistory.org/storageengine/rotary-head-delivers-high-quality-video/"
+ },
+ {
+  "term": "Kinescope",
+  "definition": "Film shot off a television screen, the way TV recorded itself before videotape.",
+  "section": "video",
+  "source_url": "https://ethw.org/Milestones:Ampex_Videotape_Recorder,_1956"
+ },
+ {
+  "term": "Helical scan",
+  "definition": "Recording each track at a small angle to the tape path, so long tracks fit on narrow, slow tape. Betamax and VHS both used it.",
+  "section": "video",
+  "source_url": "https://www.computerhistory.org/storageengine/rotary-head-delivers-high-quality-video/"
+ },
+ {
+  "term": "U-matic",
+  "definition": "Sony's 3/4-inch video cassette format, agreed as a standard with JVC and Matsushita under Ampex licenses; the first U-matic cassettes went on sale in 1971.",
+  "section": "video",
+  "source_url": "https://spectrum.ieee.org/revisiting-the-vcrs-origins"
+ },
+ {
+  "term": "Betamax",
+  "definition": "Sony's half-inch home video cassette, launched with the SL-6300 in May 1975.",
+  "section": "video",
+  "source_url": "https://www.smithsonianmag.com/smithsonian-institution/this-revolutionary-but-largely-forgotten-video-recorder-debuted-50-years-ago-devoted-fans-say-the-machine-had-the-best-quality-of-its-time-180987794/"
+ },
+ {
+  "term": "VHS",
+  "definition": "JVC's half-inch home video cassette. Its first recorder, the HR-3300, was announced in 1976, and early tapes ran two hours.",
+  "section": "video",
+  "source_url": "https://ethw.org/Milestones:Development_of_VHS,_a_World_Standard_for_Home_Video_Recording,_1976"
+ },
+ {
+  "term": "Time-shifting",
+  "definition": "In the Supreme Court's words, recording a program to view it once later and then erasing it. Ruled fair use in 1984.",
+  "section": "video",
+  "source_url": "https://www.law.cornell.edu/supremecourt/text/464/417"
+ },
+ {
+  "term": "Portapak",
+  "definition": "A handheld video camera wired to a separate portable recorder, a two-unit system one person could run. Sony released one in 1967.",
+  "section": "video",
+  "source_url": "https://www.acmi.net.au/stories-and-ideas/portapak-history/"
+ },
+ {
+  "term": "Telesnap",
+  "definition": "A photograph taken of a TV screen during broadcast. John Cura's telesnaps are all that survive of some wiped programs.",
+  "section": "video",
+  "source_url": "https://blog.scienceandmediamuseum.org.uk/unravelling-the-mystery-of-lost-television/"
+ },
+ {
+  "term": "UNISERVO",
+  "definition": "The 1951 tape drive for the UNIVAC I, using half-inch phosphor-bronze metal tape.",
+  "section": "data",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/"
+ },
+ {
+  "term": "Vacuum column",
+  "definition": "A chamber that holds a loop of slack tape by suction so a fast drive can start and stop without snapping it.",
+  "section": "data",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/"
+ },
+ {
+  "term": "9-track tape",
+  "definition": "IBM's 1964 half-inch reel format with eight data tracks and one parity track.",
+  "section": "data",
+  "source_url": "https://www.storagenewsletter.com/2018/12/10/history-1964-9-track-tape"
+ },
+ {
+  "term": "Kansas City standard",
+  "definition": "A format for storing data on audio cassettes, agreed at a BYTE symposium in November 1975: eight cycles of 2400 Hz for a one, four cycles of 1200 Hz for a zero, up to 300 baud.",
+  "section": "data",
+  "source_url": "https://ia802705.us.archive.org/2/items/byte-magazine-1976-02/1976_02_BYTE_00-06_Color_Graphics.pdf"
+ },
+ {
+  "term": "Pilot tone",
+  "definition": "The steady leader tone at the start of a ZX Spectrum tape block that lets the computer lock on before the data arrives.",
+  "section": "data",
+  "source_url": "https://spectrum.sncmuseum.org/en/history/tape-loading-sound-of-a-program/"
+ },
+ {
+  "term": "DDS",
+  "definition": "Digital Data Storage, HP's format for computer data on 4mm DAT cartridges, first sold in 1989.",
+  "section": "data",
+  "source_url": "https://www.storagenewsletter.com/2019/08/01/history-1989-hewlett-packard-first-big-computer-firm-to-offer-data-dat/"
+ },
+ {
+  "term": "LTO",
+  "definition": "Linear Tape-Open, the data cartridge standard announced by HP, IBM and Seagate in 1997.",
+  "section": "data",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-storage-thrives-in-archival-applications/"
+ },
+ {
+  "term": "LTFS",
+  "definition": "Linear Tape File System, a format from 2010 that lets an LTO tape be browsed like a disk.",
+  "section": "data",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-storage-thrives-in-archival-applications/"
+ },
+ {
+  "term": "Air gap",
+  "definition": "Keeping a copy of data physically disconnected from networks, as an offline tape is.",
+  "section": "data",
+  "source_url": "https://newsroom.ibm.com/5-Things-to-Know-About-IBMs-New-Tape-Storage-World-Record"
+ }
+]

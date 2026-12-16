@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How magnetic tape works | The Tape</title><meta name="description" content="Magnetic tape is a thin plastic ribbon coated with tiny magnetic particles, and a tape recorder writes sound onto it by turning the audio signal into a changing magnetic field at a small gap in the record head. Played back, the magnetized tape induces a voltage in another head, and everything that d"><link rel="canonical" href="https://tape.cold.fyi/basics/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#141210"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="How magnetic tape works | The Tape"><meta property="og:description" content="Magnetic tape is a thin plastic ribbon coated with tiny magnetic particles, and a tape recorder writes sound onto it by turning the audio signal into a changing magnetic field at a small gap in the record head. Played back, the magnetized tape induces a voltage in another head, and everything that d"><meta property="og:url" content="https://tape.cold.fyi/basics/">
+<meta property="og:image" content="https://tape.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/krona-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('tape-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How magnetic tape works", "description": "Magnetic tape is a thin plastic ribbon coated with tiny magnetic particles, and a tape recorder writes sound onto it by turning the audio signal into a changing magnetic field at a small gap in the record head. Played back, the magnetized tape induces a voltage in another head, and everything that d", "url": "https://tape.cold.fyi/basics/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "https://tape.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Tape: how magnetic tape works", "url": "https://tape.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Tape", "item": "https://tape.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "How magnetic tape works", "item": "https://tape.cold.fyi/basics/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How does magnetic tape record sound?", "acceptedAnswer": {"@type": "Answer", "text": "A record head turns the audio signal into a changing magnetic field that magnetizes tiny particles in the tape's coating. On playback, the magnetized tape induces a voltage in the playback head, which becomes the audio signal again."}}, {"@type": "Question", "name": "Why does faster tape sound better?", "acceptedAnswer": {"@type": "Answer", "text": "Faster tape spreads each second of sound over more tape, which raises output and improves high-frequency response. Slow speeds lose treble and add hiss."}}, {"@type": "Question", "name": "What causes tape hiss?", "acceptedAnswer": {"@type": "Answer", "text": "Hiss comes from the random scatter of magnetic particles in the coating. It gets worse at slow speeds and on narrow tracks, which is why cassettes hiss more than studio reels."}}, {"@type": "Question", "name": "When did Dolby noise reduction come to cassettes?", "acceptedAnswer": {"@type": "Answer", "text": "Dolby B reached US consumers in June 1968 on the KLH Model 40 open-reel recorder. The first hi-fi cassette decks with Dolby B arrived in the summer of 1970, and the first Dolby B prerecorded cassettes that November."}}]}</script><style>@font-face{font-family:'Krona One';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/krona-one-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Permanent Marker';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/permanent-marker-latin-400-normal.woff2) format('woff2')}/* The Tape: a black cassette shell, a cream J-card, mustard-orange-teal stripes off a blank-tape wrapper, Krona One lettering and a marker pen. The hub's instrument is a cassette you label, play and flip. */
+:root{
+  color-scheme:dark;
+  --bg:#141210; --paper:#1d1a17; --paper2:#28241f; --ink:#f1e9d8; --muted:#a79f90; --line:rgba(241,233,216,.14); --beam:#f2b632; --beam-ink:#1a1203; --red:#f0562c; --blue:#3fb8ad; --link:#f6c860; --hl:#3d2d06; --case:#0c0b0a; --case2:#171513; --etch:#b3aa99; --glow:rgba(242,182,50,0);
+  --f-display:"Krona One","Avenir Next","Trebuchet MS",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light;
+  --bg:#efe7d6; --paper:#f8f3e6; --paper2:#e2d8c2; --ink:#1b1814; --muted:#635b4c; --line:rgba(27,24,20,.17); --beam:#d2461a; --beam-ink:#ffffff; --red:#c23b14; --blue:#0c766e; --link:#a8360f; --hl:#ffe2a8; --glow:rgba(0,0,0,0)}}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#efe7d6; --paper:#f8f3e6; --paper2:#e2d8c2; --ink:#1b1814; --muted:#635b4c; --line:rgba(27,24,20,.17); --beam:#d2461a; --beam-ink:#ffffff; --red:#c23b14; --blue:#0c766e; --link:#a8360f; --hl:#ffe2a8; --glow:rgba(0,0,0,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(2.5rem,8vw,5.6rem)/1 var(--f-display);letter-spacing:-.045em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.deck{max-width:32rem;width:100%;margin:0 auto}
+.cas{display:block;width:100%;height:auto;filter:drop-shadow(0 22px 30px rgba(0,0,0,.45));transition:transform .5s cubic-bezier(.3,.7,.2,1)}
+.cas.flip{transform:rotateY(90deg)}
+.cas .shell{fill:#1a1816;stroke:#3a352f;stroke-width:2}
+.cas .lab{fill:#f4ecd8}.cas .st1{fill:#f2b632}.cas .st2{fill:#f0562c}.cas .st3{fill:#1f8f86}
+.cas .rule{stroke:#1b1814;stroke-width:1;opacity:.35}
+.cas .side{font:400 26px/1 "Krona One",sans-serif;fill:#1b1814}
+.cas .len{font:600 8px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;fill:#f4ecd8}
+.cas .hand{font:400 19px/1 "Permanent Marker","Comic Sans MS",cursive;fill:#1c2a6b}
+.cas .win{fill:#0e0d0c;stroke:#1b1814;stroke-width:2}
+.cas .pack{fill:#3b2a1c}.cas .hubring{fill:#efe7d6}.cas .spk rect{fill:#1a1816}.cas .hole{fill:#0e0d0c}
+.cas .glass{fill:rgba(255,255,255,.07);stroke:rgba(255,255,255,.18)}.cas .tk{stroke:rgba(255,255,255,.4);stroke-width:1}
+.cas .foot{fill:#211e1b;stroke:#3a352f;stroke-width:2}.cas .pin{fill:#0e0d0c;stroke:#3a352f}.cas .pad{fill:#8a5a2b}.cas .scr{fill:#0e0d0c;stroke:#4a443c}
+.dctl{display:flex;flex-direction:column;gap:.6rem;align-items:center;margin-top:1.1rem}
+.dctl input{width:100%;max-width:20rem;font:600 .85rem/1 var(--f-mono);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:.65rem .7rem;text-align:center}
+.keys{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;justify-content:center}
+.keys button{font:600 .7rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;min-width:3.4rem;background:var(--paper2);color:var(--ink);border:1px solid var(--line);border-bottom-width:4px;border-radius:3px;padding:.75rem .7rem .6rem;cursor:pointer}
+.keys button:active,.keys button[aria-pressed=true]{border-bottom-width:1px;transform:translateY(3px)}
+.keys .play{background:var(--beam);color:var(--beam-ink);border-color:color-mix(in srgb,var(--beam) 70%,#000)}
+.ctr{font:600 .95rem/1 var(--f-mono);letter-spacing:.2em;background:#0e0d0c;color:#f4ecd8;border-radius:3px;padding:.6rem .6rem .55rem .75rem;margin-left:.3rem}
+@media (prefers-reduced-motion:reduce){.cas{transition:none}}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.1em/.82 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.35rem/1.1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1rem/1.25 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.35rem,3.3vw,2.15rem)/1.14 var(--f-display);text-transform:uppercase;letter-spacing:-.035em;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.15rem/1.25 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:linear-gradient(var(--beam),var(--beam)),linear-gradient(var(--red),var(--red)),linear-gradient(var(--blue),var(--blue));background-repeat:no-repeat;background-size:100% 6px,100% 6px,100% 6px;background-position:0 100%,0 calc(100% - 6px),0 calc(100% - 12px);padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Tape</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Track list</p><ol><li><a href="/basics/" aria-current=page class=on><span class="tn">01</span><span class="tt">How magnetic tape works</span><span class="td">12 min</span></a></li><li><a href="/reel/"><span class="tn">02</span><span class="tt">Reel-to-reel: where tape came from</span><span class="td">9 min</span></a></li><li><a href="/studio/"><span class="tn">03</span><span class="tt">Tape in the studio</span><span class="td">10 min</span></a></li><li><a href="/eighttrack/"><span class="tn">04</span><span class="tt">The 8-track and the cartridge years</span><span class="td">8 min</span></a></li><li><a href="/cassette/"><span class="tn">05</span><span class="tt">The compact cassette</span><span class="td">9 min</span></a></li><li><a href="/walkman/"><span class="tn">06</span><span class="tt">The Walkman, the boombox and the car</span><span class="td">12 min</span></a></li><li><a href="/mixtape/"><span class="tn">07</span><span class="tt">The mixtape</span><span class="td">15 min</span></a></li><li><a href="/trading/"><span class="tn">08</span><span class="tt">Tape trading, demos and bootlegs</span><span class="td">8 min</span></a></li><li><a href="/world/"><span class="tn">09</span><span class="tt">Cassette culture around the world</span><span class="td">8 min</span></a></li><li><a href="/video/"><span class="tn">10</span><span class="tt">Videotape: Betamax, VHS and the rental years</span><span class="td">9 min</span></a></li><li><a href="/data/"><span class="tn">11</span><span class="tt">Data on tape: from mainframes to the cloud</span><span class="td">8 min</span></a></li><li><a href="/decline/"><span class="tn">12</span><span class="tt">Why tape faded</span><span class="td">7 min</span></a></li><li><a href="/revival/"><span class="tn">13</span><span class="tt">The cassette revival</span><span class="td">9 min</span></a></li><li><a href="/care/"><span class="tn">14</span><span class="tt">Keeping old tapes alive</span><span class="td">8 min</span></a></li><li><a href="/formats/"><span class="tn">DB</span><span class="tt">Tape formats</span><span class="td"></span></a></li><li><a href="/machines/"><span class="tn">DB</span><span class="tt">Tape machines</span><span class="td"></span></a></li><li><a href="/moments/"><span class="tn">DB</span><span class="tt">Tapes and moments</span><span class="td"></span></a></li><li><a href="/makers/"><span class="tn">DB</span><span class="tt">Who still makes tape</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">01</span> · about 12 min · updated December 2026</p>
+<h1>How magnetic tape works</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-is-magnetic-tape-actually-made-of">What is magnetic tape actually made of?</a></li><li><a href="#how-does-a-tape-recorder-write-sound-onto-tape">How does a tape recorder write sound onto tape?</a></li><li><a href="#what-do-the-erase-record-and-playback-heads-each-do">What do the erase, record and playback heads each do?</a></li><li><a href="#what-is-bias-and-why-does-a-tape-recorder-need-it">What is bias, and why does a tape recorder need it?</a></li><li><a href="#why-does-faster-tape-sound-better">Why does faster tape sound better?</a></li><li><a href="#how-does-track-width-affect-sound-quality">How does track width affect sound quality?</a></li><li><a href="#where-does-tape-hiss-come-from">Where does tape hiss come from?</a></li><li><a href="#how-does-noise-reduction-like-dolby-work">How does noise reduction like Dolby work?</a></li><li><a href="#why-do-tape-heads-need-alignment">Why do tape heads need alignment?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> Magnetic tape is a thin plastic ribbon coated with tiny magnetic particles, and a tape recorder writes sound onto it by turning the audio signal into a changing magnetic field at a small gap in the record head. Played back, the magnetized tape induces a voltage in another head, and everything that decides how good it sounds - tape speed, track width, bias, noise reduction, head alignment - comes down to how cleanly that magnetic pattern gets laid down and read back.</p>
+<h3 id="what-is-magnetic-tape-actually-made-of">What is magnetic tape actually made of?<a class="anchor" href="#what-is-magnetic-tape-actually-made-of" aria-label="Link to this">#</a></h3>
+<p>Audio tape is a plastic ribbon with a layer of magnetic material glued to one side.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> The magnetic coating is most commonly finely ground iron oxide, though chromium dioxide and barium ferrite have also been used.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Iron oxide was common enough that people took to calling tape a "ribbon of rust."<sup class="fn"><a href="#src-2" data-n="2">2</a></sup></p>
+<p>A late-model professional tape has three layers: a polyester base about 35 microns thick, a magnetic coating of about 15 microns on the front, and a thin back coating that cuts friction and bleeds off static.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> The particles are needle-shaped and roughly 0.5 by 0.1 microns.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> The National Archives describes the same stack more simply as a base layer, a binding layer and sometimes a carbon-based back coat.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup></p>
+<p>The binder is the glue that holds the particles to the base, lubricates the tape and keeps its surface smooth enough to spare the heads.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> It is also the part most likely to fail and leave a tape unplayable.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Manufacturers sometimes treated their binder formulas as trade secrets.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup></p>
+<p>The base has changed over the decades, which matters to anyone sorting a shoebox of old reels.</p>
+<table>
+<thead>
+<tr>
+<th>Base</th>
+<th>Years in use</th>
+<th>What to know</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paper</td>
+<td>First tapes, late 1920s</td>
+<td>Fritz Pfleumer's original tape used iron particles glued to paper.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup></td>
+</tr>
+<tr>
+<td>Cellulose acetate</td>
+<td>1930s-1970s</td>
+<td>Breaks cleanly instead of stretching; can dry out and smell of vinegar.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-4" data-n="4">4</a></sup></td>
+</tr>
+<tr>
+<td>PVC</td>
+<td>1940s-early 1970s</td>
+<td>Inexpensive and not widely used.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup></td>
+</tr>
+<tr>
+<td>Polyester (Mylar, PET)</td>
+<td>Early 1950s-present</td>
+<td>Durable and chemically stable; the norm by the 1970s.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>Modern tapes have moved on to bases such as PEN and aramid, a Kevlar-like material.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></p>
+<h3 id="how-does-a-tape-recorder-write-sound-onto-tape">How does a tape recorder write sound onto tape?<a class="anchor" href="#how-does-a-tape-recorder-write-sound-onto-tape" aria-label="Link to this">#</a></h3>
+<p>The record head turns an electrical signal into a magnetic field, and the tape carries away a pattern of magnetization as it passes.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> The head is a ring-shaped core of magnetically permeable metal with a coil of wire wound around it and a tiny gap where it touches the tape.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Because the gap resists magnetic flux, the field takes the easier path through the tape's coating.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> The actual recording happens at the trailing edge of the gap, where the field weakens and the pattern is left behind.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>Eduard Schueller developed the ring head at AEG, patented on December 24, 1933, to replace the pointed heads of steel-tape machines.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup></p>
+<p>Nothing physically moves on the tape.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup> The particles stay put; only the magnetic polarization of their domains changes.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> It isn't linear, either. A weak field does nothing at first, then magnetization rises with the signal, and at high levels the tape runs out of unmagnetized particles and saturates.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Tape also remembers its previous state until a strong enough reverse field rewrites it, a property called hysteresis.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<h3 id="what-do-the-erase-record-and-playback-heads-each-do">What do the erase, record and playback heads each do?<a class="anchor" href="#what-do-the-erase-record-and-playback-heads-each-do" aria-label="Link to this">#</a></h3>
+<p>A standard analog recorder has three heads in a row - erase, record and play - each an inch or more from the next.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> The erase head comes first and blasts the tape with a strong, high-frequency AC field that scrambles whatever was there before.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> Its gap is wider than the record head's, so the tape sits in the field longer and erases thoroughly.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<p>The playback head works in reverse: as magnetized tape passes, the changing field induces a voltage in the head's coil.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> For the same reason, one head can handle both recording and playback.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup></p>
+<p>Playback has a built-in tilt.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> The output depends on how fast the magnetization is changing, so the signal rises by 6 dB for every octave up.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Equalization corrects it, with a boost on the way in and a cut on the way out, which also trims some noise.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> The two common equalization standards are NAB and IEC, and a machine is set up with a calibration tape made to one of them.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>There's a ceiling, too. When a recorded wavelength equals the playback gap's length, the head reads nothing at all, which is why high frequencies roll off as wavelengths shrink.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<h3 id="what-is-bias-and-why-does-a-tape-recorder-need-it">What is bias, and why does a tape recorder need it?<a class="anchor" href="#what-is-bias-and-why-does-a-tape-recorder-need-it" aria-label="Link to this">#</a></h3>
+<p>Bias is a high-frequency signal mixed in with the audio before it reaches the record head, and it exists to straighten out tape's crooked response to weak signals.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Without it, low-level sound records with heavy distortion around the point where the waveform crosses zero.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> A filter called a bias trap keeps it out of the way.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>Setting bias is a trade.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Sensitivity, noise, frequency response and distortion each peak at a different bias level, so an engineer picks the compromise that suits the tape and the job.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>Early recorders used DC bias, a steady current, starting with Valdemar Poulsen's Telegraphone, and the results were noisy and distorted.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> A 1936 Magnetophon with DC bias covered 50 Hz to 5 kHz with under 40 dB of dynamic range.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> When Walter Weber at the German broadcaster RRG made AC bias work in 1940, a public demonstration in Berlin on June 10, 1941, showed 60 dB of dynamic range and response from 50 Hz to 10 kHz.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> How Weber stumbled onto it is <a href="/reel/">its own story</a>.</p>
+<h3 id="why-does-faster-tape-sound-better">Why does faster tape sound better?<a class="anchor" href="#why-does-faster-tape-sound-better" aria-label="Link to this">#</a></h3>
+<p>Faster tape spreads each second of sound over more tape, which raises output and improves high-frequency response.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Lower speeds lose treble and let more hiss through.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Speed</th>
+<th>Typical use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30 ips</td>
+<td>Professional studio recorders<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td>
+</tr>
+<tr>
+<td>15 ips</td>
+<td>Professional studio recorders<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td>
+</tr>
+<tr>
+<td>7 1/2 ips</td>
+<td>General-purpose reel-to-reel<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td>
+</tr>
+<tr>
+<td>3 3/4 ips</td>
+<td>General-purpose reel-to-reel; 8-track cartridges<sup class="fn"><a href="#src-1" data-n="1">1</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-7" data-n="7">7</a></sup></td>
+</tr>
+<tr>
+<td>1 7/8 ips</td>
+<td>Compact cassette<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td>
+</tr>
+<tr>
+<td>15/16 ips</td>
+<td>Common microcassette speed<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>The 30 ips standard is a rounding of German practice: Magnetophons ran at 77 cm/s, and Jack Mullin and Bill Palmer called it 30 inches per second, nominally 76.2 cm/s.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> Some cassette recorders offered 3 3/4 ips as an option for better fidelity.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></p>
+<p>The bass has its own quirk.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> "Head bump" is a damped ripple in the low-frequency output caused by the limited length of the playback head.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> It is likely part of why analog tape gets called punchy.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<h3 id="how-does-track-width-affect-sound-quality">How does track width affect sound quality?<a class="anchor" href="#how-does-track-width-affect-sound-quality" aria-label="Link to this">#</a></h3>
+<p>Wider tracks hold more magnetic material and give a stronger signal, so the same tape divided into more tracks gets noisier.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> It is possible to fit eight tracks on quarter-inch tape, but with poor fidelity.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Approximate width per track</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1/4-inch, 2-track mastering</td>
+<td>0.080 inch<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td>
+</tr>
+<tr>
+<td>1-inch, 8-track</td>
+<td>0.070 inch<sup class="fn"><a href="#src-8" data-n="8">8</a></sup></td>
+</tr>
+<tr>
+<td>2-inch, 24-track</td>
+<td>0.037 inch<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td>
+</tr>
+<tr>
+<td>Compact cassette</td>
+<td>0.021 inch<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>On quarter-inch reels, the common layouts are full track (one track across the whole width), half track, quarter track and four-track.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup> Quarter-track stereo runs tracks 1 and 3 one way as side A and tracks 2 and 4 the other way as side B.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> A stereo cassette squeezes four tracks onto tape about an eighth of an inch wide, with tracks 1 and 2 as side A.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></p>
+<p>Matching the playback head to the track layout matters: play a tape on the wrong head configuration and the signal-to-noise ratio suffers.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup></p>
+<h3 id="where-does-tape-hiss-come-from">Where does tape hiss come from?<a class="anchor" href="#where-does-tape-hiss-come-from" aria-label="Link to this">#</a></h3>
+<p>Tape hiss is the sound of the particles themselves.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> The coating is a random scatter of particles and magnetic domains, and the variations in that scatter produce the background noise built into the medium.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Slow speeds and thin tracks make it worse, which is why a cassette hisses more than a studio reel.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-1" data-n="1">1</a></sup></p>
+<p>How quiet can analog tape get? The Ampex ATR-100 series gives a 72 dB signal-to-noise ratio at 30 ips, with response out to 28 kHz within 2 dB.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> That figure is measured against the level that produces 3% harmonic distortion, which would be unacceptable in a digital system and is still surprisingly difficult to hear.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<h3 id="how-does-noise-reduction-like-dolby-work">How does noise reduction like Dolby work?<a class="anchor" href="#how-does-noise-reduction-like-dolby-work" aria-label="Link to this">#</a></h3>
+<p>Noise reduction treats the signal on the way onto the tape and undoes the treatment on the way off, so the hiss added in between gets pushed down.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Systems compress the signal before recording and expand it on playback, sometimes with matching equalization on each side.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>Ray Dolby met Ampex's founder as a teenager, worked there part-time and helped build the first videotape recorder.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup> The noise-reduction idea came to him in India, while he was helping record traditional music for UNESCO, and he founded Dolby Laboratories in London in 1965.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup> His system ran sound through an encoder on the way in and a decoder on the way out.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup> Decca Records was the first label to use it, the year after the founding, and by 1967 RCA, MCA and CBS had followed.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<p>The home version came next.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup> Dolby developed B-type noise reduction in 1967 and 1968, and the first consumer product to carry it, the KLH Model 40 open-reel recorder, went on sale in the US in June 1968.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup> The first hi-fi cassette recorders with Dolby B, from Advent, Fisher and Harman-Kardon, reached the US in the summer of 1970, and that November Ampex and Decca released the first prerecorded Dolby B cassettes.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup></p>
+<p>With quieter, high-output tapes, noise reduction stopped being essential for some pop recording.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<section class="mod" id="formats"><div class="mod-head"><p class="kick">The shelf</p><h3>30 tape formats</h3><p>Years, widths and speeds as each source states them.</p></div><div class="tools"><label class="sr" for="fo-q">Search</label><input id="fo-q" type="search" placeholder="cassette, VHS, 8-track, LTO..." autocomplete="off"><span class="cnt" id="fo-cnt"></span></div><div class="tbl"><table class="dc"><thead><tr><th>Format</th><th>Specs</th><th>What it was for</th></tr></thead><tbody id="fo-list"><tr data-k="" data-s="aeg magnetophon (type c tape) aeg and basf 1935 6.5 mm tape, 1 m/s (77 cm/s from 1936) aeg&#x27;s tape recorder, shown with basf&#x27;s type c tape at the berlin radio show; about 25 minutes on a 1,500 m reel."><td class="nm">AEG Magnetophon (Type C tape)<br><span class="ex">AEG and BASF · 1935</span></td><td>6.5 mm tape, 1 m/s (77 cm/s from 1936)</td><td>AEG&#x27;s tape recorder, shown with BASF&#x27;s Type C tape at the Berlin Radio Show; about 25 minutes on a 1,500 m reel. <a class="s" href="https://www.richardhess.com/tape/history/Engel_Hammar--Magnetic_Tape_History.pdf" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="quarter-inch open reel (ampex 200a standard) ampex, then many makers 1948 1/4 inch, one track across the full width, 30 ips ampex&#x27;s first tape recorder, modeled on the magnetophon; the first units shipped in april 1948 at $4,000 each."><td class="nm">Quarter-inch open reel (Ampex 200A standard)<br><span class="ex">Ampex, then many makers · 1948</span></td><td>1/4 inch, one track across the full width, 30 ips</td><td>Ampex&#x27;s first tape recorder, modeled on the Magnetophon; the first units shipped in April 1948 at $4,000 each. <a class="s" href="https://www.mixonline.com/technology/1948-ampex-model-200a-tape-recorder-383587" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="1-inch 8-track (ampex sel-sync) ampex 1955 1 inch, 8 tracks of 0.070 in, 15/30 ips the first sel-sync multitrack, sold to les paul for $10,000 in 1955 (mix) or 1957 (museum of magnetic sound recording)."><td class="nm">1-inch 8-track (Ampex Sel-Sync)<br><span class="ex">Ampex · 1955</span></td><td>1 inch, 8 tracks of 0.070 in, 15/30 ips</td><td>The first Sel-Sync multitrack, sold to Les Paul for $10,000 in 1955 (Mix) or 1957 (Museum of Magnetic Sound Recording). <a class="s" href="https://www.mixonline.com/recording/ampex-sel-sync-1955-367111" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="2-inch 24-track mci, then others 1968 2 inch, 24 tracks mci had a 24-track system on 2-inch tape by 1968; it became the most common system through the 1970s and 1980s."><td class="nm">2-inch 24-track<br><span class="ex">MCI, then others · 1968</span></td><td>2 inch, 24 tracks</td><td>MCI had a 24-track system on 2-inch tape by 1968; it became the most common system through the 1970s and 1980s. <a class="s" href="https://www.musicradar.com/music-tech/recording/just-why-are-some-producers-so-obsessed-with-tape" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="broadcast cartridge (fidelipac cart) mackenzie, fidelipac, telex and others 1959 1/4 inch endless loop endless-loop carts, commercially introduced in 1959 and used by radio djs for recorded commercials; the nab cartridge standard followed in 1964."><td class="nm">Broadcast cartridge (Fidelipac cart)<br><span class="ex">Mackenzie, Fidelipac, Telex and others · 1959</span></td><td>1/4 inch endless loop</td><td>Endless-loop carts, commercially introduced in 1959 and used by radio DJs for recorded commercials; the NAB cartridge standard followed in 1964. <a class="s" href="https://psap.library.illinois.edu/format-id-guide/audiotape" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="muntz stereo-pak (4-track) earl muntz 1960s 1/4 inch endless loop, two stereo programs earl muntz&#x27;s adaptation of the fidelipac cart for cars, with two stereo programs he called &#x27;4-track&#x27;; sold as an aftermarket device only."><td class="nm">Muntz Stereo-Pak (4-track)<br><span class="ex">Earl Muntz · 1960s</span></td><td>1/4 inch endless loop, two stereo programs</td><td>Earl Muntz&#x27;s adaptation of the Fidelipac cart for cars, with two stereo programs he called &#x27;4-track&#x27;; sold as an aftermarket device only. <a class="s" href="https://www.hagerty.com/media/?p=1838" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="8-track (stereo 8) bill lear 1964 1/4 inch endless loop, 3.75 ips, four stereo programs developed by bill lear from the muntz 4-track and fidelipac cartridges; heads often drift out of alignment and let adjacent tracks bleed through."><td class="nm">8-track (Stereo 8)<br><span class="ex">Bill Lear · 1964</span></td><td>1/4 inch endless loop, 3.75 ips, four stereo programs</td><td>Developed by Bill Lear from the Muntz 4-track and Fidelipac cartridges; heads often drift out of alignment and let adjacent tracks bleed through. <a class="s" href="https://psap.library.illinois.edu/format-id-guide/audiotape" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="compact cassette philips 1963 3.81 mm (about 1/8 inch), 1 7/8 ips, four tracks introduced by philips in 1963; it gained popularity in the mid-1970s and prevailed until the mid-1990s."><td class="nm">Compact Cassette<br><span class="ex">Philips · 1963</span></td><td>3.81 mm (about 1/8 inch), 1 7/8 ips, four tracks</td><td>Introduced by Philips in 1963; it gained popularity in the mid-1970s and prevailed until the mid-1990s. <a class="s" href="https://psap.library.illinois.edu/format-id-guide/audiotape" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="microcassette olympus 1969 often recorded at 15/16 ips a smaller cassette olympus brought to the consumer market."><td class="nm">Microcassette<br><span class="ex">Olympus · 1969</span></td><td>Often recorded at 15/16 ips</td><td>A smaller cassette Olympus brought to the consumer market. <a class="s" href="https://psap.library.illinois.edu/format-id-guide/audiotape" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="elcaset panasonic, sony and teac 1976 1/4 inch tape, 9.5 cm/s (3.75 ips) twice the tape width and twice the speed of a standard cassette; abandoned in 1980."><td class="nm">Elcaset<br><span class="ex">Panasonic, Sony and Teac · 1976</span></td><td>1/4 inch tape, 9.5 cm/s (3.75 ips)</td><td>Twice the tape width and twice the speed of a standard cassette; abandoned in 1980. <a class="s" href="https://museumofmagneticsoundrecording.org/CassetteRecorders.html" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="dat (digital audio tape) sony 1987 4 mm, digital once preferred for compact live recording and studio backup; obsolete by the mid-2000s."><td class="nm">DAT (Digital Audio Tape)<br><span class="ex">Sony · 1987</span></td><td>4 mm, digital</td><td>Once preferred for compact live recording and studio backup; obsolete by the mid-2000s. <a class="s" href="https://psap.library.illinois.edu/format-id-guide/audiotape" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="dcc (digital compact cassette) philips 1992 digital cassette philips discontinued the tapes and players in 1996."><td class="nm">DCC (Digital Compact Cassette)<br><span class="ex">Philips · 1992</span></td><td>Digital cassette</td><td>Philips discontinued the tapes and players in 1996. <a class="s" href="https://psap.library.illinois.edu/format-id-guide/audiotape" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="1-inch open-reel video philips (el3400) 1963 1 inch, helical scan used until about the mid-1990s, mainly for in-studio recording."><td class="nm">1-inch open-reel video<br><span class="ex">Philips (EL3400) · 1963</span></td><td>1 inch, helical scan</td><td>Used until about the mid-1990s, mainly for in-studio recording. <a class="s" href="https://psap.library.illinois.edu/format-id-guide/videotape" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="half-inch open-reel video (cv) sony (cv-2000) 1965 1/2 inch made for industrial, educational and consumer markets; smaller reels went into the first portapaks."><td class="nm">Half-inch open-reel video (CV)<br><span class="ex">Sony (CV-2000) · 1965</span></td><td>1/2 inch</td><td>Made for industrial, educational and consumer markets; smaller reels went into the first portapaks. <a class="s" href="https://psap.library.illinois.edu/format-id-guide/videotape" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="ibm 726 tape ibm, tape by 3m 1952 oxide particle tape on 8-inch reels, 100 to 200 inches per second ibm&#x27;s first magnetic tape storage unit, sold with the 701; rented for $850 a month and stored 2 million digits."><td class="nm">IBM 726 tape<br><span class="ex">IBM, tape by 3M · 1952</span></td><td>Oxide particle tape on 8-inch reels, 100 to 200 inches per second</td><td>IBM&#x27;s first magnetic tape storage unit, sold with the 701; rented for $850 a month and stored 2 million digits. <a class="s" href="https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="dectape digital equipment corporation 1963 double recording to reduce the error rate reliable, inexpensive tape used in many generations of dec minicomputers."><td class="nm">DECtape<br><span class="ex">Digital Equipment Corporation · 1963</span></td><td>Double recording to reduce the error rate</td><td>Reliable, inexpensive tape used in many generations of DEC minicomputers. <a class="s" href="https://www.computerhistory.org/revolution/memory-storage/8/258" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="qic (quarter inch cartridge) 3m 1972 1/4 inch data cartridge, 200 kb to 25 gb across the family introduced by 3m as the data cartridge; the qic trade association disbanded in 1998."><td class="nm">QIC (Quarter Inch Cartridge)<br><span class="ex">3M · 1972</span></td><td>1/4 inch data cartridge, 200 KB to 25 GB across the family</td><td>Introduced by 3M as the Data Cartridge; the QIC trade association disbanded in 1998. <a class="s" href="https://www.storagenewsletter.com/?p=196356" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="ibm 3480 cartridge ibm 1984 cartridge, 200 mb replaced the 10.5-inch reel used on large computers since the 1950s; first used on mainframes."><td class="nm">IBM 3480 cartridge<br><span class="ex">IBM · 1984</span></td><td>Cartridge, 200 MB</td><td>Replaced the 10.5-inch reel used on large computers since the 1950s; first used on mainframes. <a class="s" href="https://www.computerhistory.org/revolution/memory-storage/8/258" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="quadruplex (ampex vr-1000) ampex 1956 2-inch tape, up to one hour, four heads at 240 revolutions per second; $50,000 as the mark iv first practical broadcast videotape recorder"><td class="nm">Quadruplex (Ampex VR-1000)<br><span class="ex">Ampex · 1956</span></td><td>2-inch tape, up to one hour, four heads at 240 revolutions per second; $50,000 as the Mark IV</td><td>First practical broadcast videotape recorder <a class="s" href="https://ethw.org/Milestones:Ampex_Videotape_Recorder,_1956" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="u-matic sony, with jvc and matsushita 1971 3/4-inch tape at 3.75 inches per second; by 1975 recorders $2,000, cassettes $30 early video cassette, used professionally; first sony cassette kc-60 on sale 1971"><td class="nm">U-matic<br><span class="ex">Sony, with JVC and Matsushita · 1971</span></td><td>3/4-inch tape at 3.75 inches per second; by 1975 recorders $2,000, cassettes $30</td><td>Early video cassette, used professionally; first Sony cassette KC-60 on sale 1971 <a class="s" href="https://spectrum.ieee.org/revisiting-the-vcrs-origins" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="betamax sony 1975 half-inch tape; early tapes up to one hour first sony home video cassette format"><td class="nm">Betamax<br><span class="ex">Sony · 1975</span></td><td>Half-inch tape; early tapes up to one hour</td><td>First Sony home video cassette format <a class="s" href="https://www.smithsonianmag.com/smithsonian-institution/this-revolutionary-but-largely-forgotten-video-recorder-debuted-50-years-ago-devoted-fans-say-the-machine-had-the-best-quality-of-its-time-180987794/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="vhs jvc 1976 half-inch tape; two hours per tape at launch; hr-3300 announced september 9, 1976 home video cassette that won the format war"><td class="nm">VHS<br><span class="ex">JVC · 1976</span></td><td>Half-inch tape; two hours per tape at launch; HR-3300 announced September 9, 1976</td><td>Home video cassette that won the format war <a class="s" href="https://ethw.org/Milestones:Development_of_VHS,_a_World_Standard_for_Home_Video_Recording,_1976" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="video8 sony 1985 8mm tape; first camcorder ccd-v8 small camcorder tape format"><td class="nm">Video8<br><span class="ex">Sony · 1985</span></td><td>8mm tape; first camcorder CCD-V8</td><td>Small camcorder tape format <a class="s" href="https://www.sony.jp/handycam/history/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="dv sony (first models dcr-vx1000, dcr-vx700) 1995 digital video tape digital camcorder tape format"><td class="nm">DV<br><span class="ex">Sony (first models DCR-VX1000, DCR-VX700) · 1995</span></td><td>Digital video tape</td><td>Digital camcorder tape format <a class="s" href="https://www.sony.jp/handycam/history/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="uniservo metal tape remington rand (univac) 1951 half-inch phosphor-bronze tape, 128 bits per inch, 7,200 characters per second first computer tape drive"><td class="nm">UNISERVO metal tape<br><span class="ex">Remington Rand (UNIVAC) · 1951</span></td><td>Half-inch phosphor-bronze tape, 128 bits per inch, 7,200 characters per second</td><td>First computer tape drive <a class="s" href="https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="9-track tape ibm 1964 half-inch, 2,400-foot reel; about 20, 40 or 140 mb at 800, 1,600 or 6,250 cpi mainframe data reel standard for more than 30 years"><td class="nm">9-track tape<br><span class="ex">IBM · 1964</span></td><td>Half-inch, 2,400-foot reel; about 20, 40 or 140 MB at 800, 1,600 or 6,250 cpi</td><td>Mainframe data reel standard for more than 30 years <a class="s" href="https://www.storagenewsletter.com/2018/12/10/history-1964-9-track-tape" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="compactape (dlt) digital equipment 1984 94 mb per cartridge in the tk50 drive ancestor of digital linear tape"><td class="nm">CompacTape (DLT)<br><span class="ex">Digital Equipment · 1984</span></td><td>94 MB per cartridge in the TK50 drive</td><td>Ancestor of Digital Linear Tape <a class="s" href="https://www.computerhistory.org/storageengine/tape-storage-thrives-in-archival-applications/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="dds hewlett-packard (sony mechanism) 1989 4mm helical-scan cartridge, 1.3 gb computer data on dat cartridges"><td class="nm">DDS<br><span class="ex">Hewlett-Packard (Sony mechanism) · 1989</span></td><td>4mm helical-scan cartridge, 1.3 GB</td><td>Computer data on DAT cartridges <a class="s" href="https://www.storagenewsletter.com/2019/08/01/history-1989-hewlett-packard-first-big-computer-firm-to-offer-data-dat/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="lto-1 ibm (first drive); format from hp, ibm and seagate 1999 100 gb per cartridge, 15 mb per second; announced october 27, 1999 first linear tape-open generation"><td class="nm">LTO-1<br><span class="ex">IBM (first drive); format from HP, IBM and Seagate · 1999</span></td><td>100 GB per cartridge, 15 MB per second; announced October 27, 1999</td><td>First Linear Tape-Open generation <a class="s" href="https://heise.de/-9995035" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="lto-10 lto program (hpe, ibm, quantum) 2025 30 tb native (75 tb at 2.5:1 compression); 40 tb native cartridge (100 tb compressed) released early 2026; 400 mb per second native current lto generation; drives do not read or write older generations"><td class="nm">LTO-10<br><span class="ex">LTO Program (HPE, IBM, Quantum) · 2025</span></td><td>30 TB native (75 TB at 2.5:1 compression); 40 TB native cartridge (100 TB compressed) released early 2026; 400 MB per second native</td><td>Current LTO generation; drives do not read or write older generations <a class="s" href="https://www.lto.org/lto-10/" rel="noopener" target="_blank">source</a></td></tr></tbody></table></div></section>
+<h3 id="why-do-tape-heads-need-alignment">Why do tape heads need alignment?<a class="anchor" href="#why-do-tape-heads-need-alignment" aria-label="Link to this">#</a></h3>
+<p>The head gaps have to line up exactly with the tracks already on the tape, or the recording will not play back properly.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Alignment has three dimensions: zenith keeps the head face parallel to the tape, azimuth keeps the gaps perpendicular to the tape's travel, and height keeps the gaps level with the tracks.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Azimuth is the one that gets adjusted often, especially when a tape recorded on one machine is played on another.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>Engineers set it with a calibration tape carrying test tones across the full width.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> One method feeds the two outermost tracks to an X-Y oscilloscope, which shows a 45-degree line when azimuth is right.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>The transport matters as much as the heads.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Because playback depends on how fast the flux changes, the tape must cross the heads at a constant speed and tension from the first inch to the last.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> A capstan, usually with a pinch roller clamping the tape against it, pulls the tape past the heads, and when speed drifts you hear it as wow and flutter.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Eight-track cartridges show what happens when alignment slips: their heads often drift out of line, and echoes of the adjacent tracks bleed into playback.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>How does magnetic tape record sound?</dt><dd>A record head turns the audio signal into a changing magnetic field that magnetizes tiny particles in the tape&#x27;s coating. On playback, the magnetized tape induces a voltage in the playback head, which becomes the audio signal again.</dd><dt>Why does faster tape sound better?</dt><dd>Faster tape spreads each second of sound over more tape, which raises output and improves high-frequency response. Slow speeds lose treble and add hiss.</dd><dt>What causes tape hiss?</dt><dd>Hiss comes from the random scatter of magnetic particles in the coating. It gets worse at slow speeds and on narrow tracks, which is why cassettes hiss more than studio reels.</dd><dt>When did Dolby noise reduction come to cassettes?</dt><dd>Dolby B reached US consumers in June 1968 on the KLH Model 40 open-reel recorder. The first hi-fi cassette decks with Dolby B arrived in the summer of 1970, and the first Dolby B prerecorded cassettes that November.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=tape.cold.fyi%20-%20basics">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><span></span><a class="nx" href="/reel/"><span>Next</span>Reel-to-reel: where tape came from</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-1" value="1"><a href="https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf" rel="noopener" target="_blank">Stanford CCRMA (Jay Kadis): Magnetic Recording: Analog Tape</a></li><li id="src-2" value="2"><a href="https://hyperphysics.gsu.edu/hbase/Audio/tape2.html" rel="noopener" target="_blank">HyperPhysics, Georgia State University: Magnetic Tape Recording</a></li><li id="src-3" value="3"><a href="https://archives.gov/preservation/formats/audio-important-characteristics.html" rel="noopener" target="_blank">National Archives: Audio Guidance: Important Characteristics of Audio Formats</a></li><li id="src-4" value="4"><a href="https://www.richardhess.com/tape/history/Engel_Hammar--Magnetic_Tape_History.pdf" rel="noopener" target="_blank">Richard L. Hess: A Selected History of Magnetic Recording (Friedrich Engel and Peter Hammar)</a></li><li id="src-5" value="5"><a href="https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/" rel="noopener" target="_blank">Computer History Museum: 1935: Audio recorder uses low-cost magnetic tape</a></li><li id="src-6" value="6"><a href="https://hyperphysics.gsu.edu/hbase/Audio/tape.html" rel="noopener" target="_blank">HyperPhysics, Georgia State University: Tape Recording Process</a></li><li id="src-7" value="7"><a href="https://psap.library.illinois.edu/format-id-guide/audiotape" rel="noopener" target="_blank">University of Illinois Preservation Self-Assessment Program: Audiotape</a></li><li id="src-8" value="8"><a href="https://museumofmagneticsoundrecording.org/ManufacturersMultiTrack.html" rel="noopener" target="_blank">Museum of Magnetic Sound Recording: Reel to Reel Tape Recorder Manufacturers Multi-Track</a></li><li id="src-9" value="9"><a href="https://lemelson.mit.edu/resources/ray-dolby" rel="noopener" target="_blank">Lemelson-MIT: Ray Dolby</a></li><li id="src-10" value="10"><a href="https://invent.org/inductees/ray-dolby" rel="noopener" target="_blank">National Inventors Hall of Fame: Ray Dolby and the Dolby Noise Reduction</a></li><li id="src-11" value="11"><a href="https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf" rel="noopener" target="_blank">Dolby Laboratories: A Chronology of Dolby Laboratories, May 1965-May 1998</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any company, label, museum or brand named here. Product names and recordings belong to their owners. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 266 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=tape.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : !window.matchMedia("(prefers-color-scheme: light)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("tape-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["fo", "#formats"], ["ma", "#machines"], ["mo", "#moments"], ["mk", "#makers"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the cassette: write on the label, play, wind and flip it */
+  var dk = $("deck");
+  if (dk) {
+    var cas = $("cas"), hand = $("c-hand"), wd = $("c-word"), side = $("c-side"), ctr = $("c-ctr"), play = $("k-play");
+    var rl = [$("rl0"), $("rl1")], pk = [$("pk0"), $("pk1")], X = [144, 256];
+    var pos = 0.06, ang = [0, 0], mode = 0, last = 0, raf = 0, sideA = true;
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function draw() {
+      var r0 = Math.sqrt(15 * 15 + (1 - pos) * (33 * 33 - 15 * 15)), r1 = Math.sqrt(15 * 15 + pos * (33 * 33 - 15 * 15));
+      pk[0].setAttribute("r", r0.toFixed(1)); pk[1].setAttribute("r", r1.toFixed(1));
+      rl[0].setAttribute("transform", "translate(" + X[0] + " 112) rotate(" + ang[0].toFixed(1) + ")");
+      rl[1].setAttribute("transform", "translate(" + X[1] + " 112) rotate(" + ang[1].toFixed(1) + ")");
+      ctr.textContent = ("00" + Math.round(pos * 999)).slice(-3);
+    }
+    function stop() { mode = 0; cancelAnimationFrame(raf); raf = 0; play.setAttribute("aria-pressed", "false"); play.textContent = "Play"; }
+    function tick(t) {
+      var dt = Math.min(60, t - (last || t)); last = t;
+      var v = mode === 1 ? 0.000011 : mode === 2 ? 0.00045 : -0.00045;
+      pos += v * dt;
+      if (pos >= 1 || pos <= 0) { pos = Math.max(0, Math.min(1, pos)); draw(); stop(); return; }
+      var r0 = Math.sqrt(225 + (1 - pos) * 864), r1 = Math.sqrt(225 + pos * 864), lin = v * dt * 26000;
+      ang[0] -= lin / r0 * 57.3; ang[1] -= lin / r1 * 57.3;
+      draw(); raf = requestAnimationFrame(tick);
+    }
+    function go(m) {
+      if (mode === m) { stop(); return; }
+      stop(); mode = m; last = 0;
+      if (m === 1) { play.setAttribute("aria-pressed", "true"); play.textContent = "Stop"; }
+      if (still) { pos = m === 2 ? 1 : m === 3 ? 0 : Math.min(1, pos + 0.1); draw(); stop(); return; }
+      raf = requestAnimationFrame(tick);
+    }
+    wd.addEventListener("input", function () { hand.textContent = wd.value.slice(0, 24) || " "; });
+    play.addEventListener("click", function () { go(1); });
+    $("k-ff").addEventListener("click", function () { go(2); });
+    $("k-rew").addEventListener("click", function () { go(3); });
+    $("k-flip").addEventListener("click", function () {
+      stop(); cas.classList.add("flip");
+      setTimeout(function () { sideA = !sideA; side.textContent = sideA ? "A" : "B"; pos = 1 - pos; draw(); cas.classList.remove("flip"); }, still ? 0 : 260);
+    });
+    draw();
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

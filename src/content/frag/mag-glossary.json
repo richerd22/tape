@@ -1,0 +1,128 @@
+[
+ {
+  "term": "AC bias",
+  "definition": "A high-frequency signal mixed with the audio at the record head to make tape respond evenly to quiet sounds; filtered out on playback.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Erase head",
+  "definition": "The first head the tape meets; a strong high-frequency field scrambles any earlier recording.",
+  "section": "basics",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Audio/tape.html"
+ },
+ {
+  "term": "Record head",
+  "definition": "A ring-shaped magnetic core with a tiny gap that turns the audio signal into a magnetic pattern on the tape.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Playback head",
+  "definition": "The head that reads the tape; the passing magnetic pattern induces a voltage in its coil.",
+  "section": "basics",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Audio/tape.html"
+ },
+ {
+  "term": "Binder",
+  "definition": "The glue that holds the magnetic particles to the base film; the layer most likely to fail as tape ages.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Inches per second (ips)",
+  "definition": "Tape speed. Professional studio machines ran at 15 or 30 ips, general-purpose reels at 7 1/2 or 3 3/4, cassettes at 1 7/8.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Track layout",
+  "definition": "How tracks are arranged across the tape width: full track, half track, quarter track or four-track on quarter-inch reels.",
+  "section": "basics",
+  "source_url": "https://archives.gov/preservation/formats/audio-important-characteristics.html"
+ },
+ {
+  "term": "Saturation",
+  "definition": "The point where a tape has no unmagnetized particles left and cannot record a louder signal.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Tape hiss",
+  "definition": "Background noise from the random scatter of magnetic particles; worse at slow speeds and on narrow tracks.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Noise reduction",
+  "definition": "Processing that compresses the signal on recording and expands it on playback to push down tape hiss; Dolby is the best-known system.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Azimuth",
+  "definition": "The angle of the head gap relative to the tape's travel; it must match the angle the tape was recorded at.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Head bump",
+  "definition": "A damped ripple in the low-frequency output caused by the limited length of the playback head; likely part of why tape sounds punchy.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Sound-on-sound",
+  "definition": "Recording a new part together with playback of the old one onto the same track, adding noise at every pass.",
+  "section": "studio",
+  "source_url": "https://www.mixonline.com/recording/ampex-sel-sync-1955-367111"
+ },
+ {
+  "term": "Sel-Sync",
+  "definition": "Ampex's selective synchronous recording, which plays existing tracks back through the record head so new parts line up in time.",
+  "section": "studio",
+  "source_url": "https://www.mixonline.com/recording/ampex-sel-sync-1955-367111"
+ },
+ {
+  "term": "Bouncing (reduction mix)",
+  "definition": "Mixing several recorded tracks down to one to free up tracks for more parts.",
+  "section": "studio",
+  "source_url": "https://museumofmagneticsoundrecording.org/ManufacturersMultiTrack.html"
+ },
+ {
+  "term": "Splicing block",
+  "definition": "A metal block that holds tape steady while an editor cuts it with a razor blade and joins it with splicing tape.",
+  "section": "studio",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8241545"
+ },
+ {
+  "term": "Musique concrète",
+  "definition": "Music made from recorded sounds that are slowed, sped up, reversed and layered into a montage.",
+  "section": "studio",
+  "source_url": "https://blog.scienceandmediamuseum.org.uk/birth-of-radiophonic-workshop"
+ },
+ {
+  "term": "ADT (artificial double tracking)",
+  "definition": "A copy of a vocal played back through a second tape machine with a slight delay to thicken it.",
+  "section": "studio",
+  "source_url": "https://www.musicradar.com/news/the-beatles-les-paul-or-larry-levine-who-really-discovered-flanging"
+ },
+ {
+  "term": "B-wind",
+  "definition": "Tape wound with the oxide side facing out, used on the Magnetophon and the Ampex 200A.",
+  "section": "reel",
+  "source_url": "https://www.mixonline.com/technology/1948-ampex-model-200a-tape-recorder-383587"
+ },
+ {
+  "term": "Closed groove",
+  "definition": "A cut that sends a record's groove back on itself so a sound repeats; Pierre Schaeffer used it in his early études before tape took over.",
+  "section": "studio",
+  "source_url": "https://artsandculture.google.com/story/YAVhtqcihjlQIw"
+ },
+ {
+  "term": "Varispeed",
+  "definition": "A control that changes a tape machine's running speed, and with it pitch; the Studer Revox PR99 Mark II of 1985 offered two semitones up or down.",
+  "section": "studio",
+  "source_url": "https://www.soundonsound.com/reviews/golden-gear-studer-revox-pr99"
+ }
+]

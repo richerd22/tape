@@ -1,0 +1,32 @@
+[
+ {
+  "title": "CLIR: Magnetic Tape Storage and Handling",
+  "url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf",
+  "why": "The plain-language archive guide to how tape fails and how to store it."
+ },
+ {
+  "title": "University of Illinois PSAP: Magnetic Tape Binder Breakdown",
+  "url": "https://psap.library.illinois.edu/collection-id-guide/softbindersyn",
+  "why": "Lists tape stocks known for sticky-shed and when not to bake."
+ },
+ {
+  "title": "US National Archives: Audio Magnetic Media Condition Assessment Table",
+  "url": "https://archives.gov/files/preservation/formats/pdf/audio-magnetic-media-condition-assessment-table.pdf",
+  "why": "A one-page triage of tape problems and remedies."
+ },
+ {
+  "title": "Library of Congress: Anticipating Preservation Needs of Archived Audio Tapes",
+  "url": "https://blogs.loc.gov/preservation/2023/03/audio-tape-degredation/",
+  "why": "The 2023 aging study that found good tape more durable than feared."
+ },
+ {
+  "title": "State Library of South Australia: Deadline 2025",
+  "url": "https://www.slsa.sa.gov.au/news/story/2021/10/deadline-2025",
+  "why": "How one archive works against the tape deadline."
+ },
+ {
+  "title": "Official Charts Company: best-selling cassettes of 2025",
+  "url": "https://officialcharts.com/chart-news/best-selling-cassettes-singles-albums-2025/",
+  "why": "The latest UK cassette sales total and chart."
+ }
+]

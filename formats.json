@@ -1,0 +1,242 @@
+[
+ {
+  "name": "AEG Magnetophon (Type C tape)",
+  "year": 1935,
+  "maker": "AEG and BASF",
+  "specs": "6.5 mm tape, 1 m/s (77 cm/s from 1936)",
+  "what": "AEG's tape recorder, shown with BASF's Type C tape at the Berlin Radio Show; about 25 minutes on a 1,500 m reel.",
+  "source_url": "https://www.richardhess.com/tape/history/Engel_Hammar--Magnetic_Tape_History.pdf"
+ },
+ {
+  "name": "Quarter-inch open reel (Ampex 200A standard)",
+  "year": 1948,
+  "maker": "Ampex, then many makers",
+  "specs": "1/4 inch, one track across the full width, 30 ips",
+  "what": "Ampex's first tape recorder, modeled on the Magnetophon; the first units shipped in April 1948 at $4,000 each.",
+  "source_url": "https://www.mixonline.com/technology/1948-ampex-model-200a-tape-recorder-383587"
+ },
+ {
+  "name": "1-inch 8-track (Ampex Sel-Sync)",
+  "year": 1955,
+  "maker": "Ampex",
+  "specs": "1 inch, 8 tracks of 0.070 in, 15/30 ips",
+  "what": "The first Sel-Sync multitrack, sold to Les Paul for $10,000 in 1955 (Mix) or 1957 (Museum of Magnetic Sound Recording).",
+  "source_url": "https://www.mixonline.com/recording/ampex-sel-sync-1955-367111"
+ },
+ {
+  "name": "2-inch 24-track",
+  "year": 1968,
+  "maker": "MCI, then others",
+  "specs": "2 inch, 24 tracks",
+  "what": "MCI had a 24-track system on 2-inch tape by 1968; it became the most common system through the 1970s and 1980s.",
+  "source_url": "https://www.musicradar.com/music-tech/recording/just-why-are-some-producers-so-obsessed-with-tape"
+ },
+ {
+  "name": "Broadcast cartridge (Fidelipac cart)",
+  "year": 1959,
+  "maker": "Mackenzie, Fidelipac, Telex and others",
+  "specs": "1/4 inch endless loop",
+  "what": "Endless-loop carts, commercially introduced in 1959 and used by radio DJs for recorded commercials; the NAB cartridge standard followed in 1964.",
+  "source_url": "https://psap.library.illinois.edu/format-id-guide/audiotape"
+ },
+ {
+  "name": "Muntz Stereo-Pak (4-track)",
+  "year": "1960s",
+  "maker": "Earl Muntz",
+  "specs": "1/4 inch endless loop, two stereo programs",
+  "what": "Earl Muntz's adaptation of the Fidelipac cart for cars, with two stereo programs he called '4-track'; sold as an aftermarket device only.",
+  "source_url": "https://www.hagerty.com/media/?p=1838"
+ },
+ {
+  "name": "8-track (Stereo 8)",
+  "year": 1964,
+  "maker": "Bill Lear",
+  "specs": "1/4 inch endless loop, 3.75 ips, four stereo programs",
+  "what": "Developed by Bill Lear from the Muntz 4-track and Fidelipac cartridges; heads often drift out of alignment and let adjacent tracks bleed through.",
+  "source_url": "https://psap.library.illinois.edu/format-id-guide/audiotape"
+ },
+ {
+  "name": "Compact Cassette",
+  "year": 1963,
+  "maker": "Philips",
+  "specs": "3.81 mm (about 1/8 inch), 1 7/8 ips, four tracks",
+  "what": "Introduced by Philips in 1963; it gained popularity in the mid-1970s and prevailed until the mid-1990s.",
+  "source_url": "https://psap.library.illinois.edu/format-id-guide/audiotape"
+ },
+ {
+  "name": "Microcassette",
+  "year": 1969,
+  "maker": "Olympus",
+  "specs": "Often recorded at 15/16 ips",
+  "what": "A smaller cassette Olympus brought to the consumer market.",
+  "source_url": "https://psap.library.illinois.edu/format-id-guide/audiotape"
+ },
+ {
+  "name": "Elcaset",
+  "year": 1976,
+  "maker": "Panasonic, Sony and Teac",
+  "specs": "1/4 inch tape, 9.5 cm/s (3.75 ips)",
+  "what": "Twice the tape width and twice the speed of a standard cassette; abandoned in 1980.",
+  "source_url": "https://museumofmagneticsoundrecording.org/CassetteRecorders.html"
+ },
+ {
+  "name": "DAT (Digital Audio Tape)",
+  "year": 1987,
+  "maker": "Sony",
+  "specs": "4 mm, digital",
+  "what": "Once preferred for compact live recording and studio backup; obsolete by the mid-2000s.",
+  "source_url": "https://psap.library.illinois.edu/format-id-guide/audiotape"
+ },
+ {
+  "name": "DCC (Digital Compact Cassette)",
+  "year": 1992,
+  "maker": "Philips",
+  "specs": "Digital cassette",
+  "what": "Philips discontinued the tapes and players in 1996.",
+  "source_url": "https://psap.library.illinois.edu/format-id-guide/audiotape"
+ },
+ {
+  "name": "1-inch open-reel video",
+  "year": 1963,
+  "maker": "Philips (EL3400)",
+  "specs": "1 inch, helical scan",
+  "what": "Used until about the mid-1990s, mainly for in-studio recording.",
+  "source_url": "https://psap.library.illinois.edu/format-id-guide/videotape"
+ },
+ {
+  "name": "Half-inch open-reel video (CV)",
+  "year": 1965,
+  "maker": "Sony (CV-2000)",
+  "specs": "1/2 inch",
+  "what": "Made for industrial, educational and consumer markets; smaller reels went into the first portapaks.",
+  "source_url": "https://psap.library.illinois.edu/format-id-guide/videotape"
+ },
+ {
+  "name": "IBM 726 tape",
+  "year": 1952,
+  "maker": "IBM, tape by 3M",
+  "specs": "Oxide particle tape on 8-inch reels, 100 to 200 inches per second",
+  "what": "IBM's first magnetic tape storage unit, sold with the 701; rented for $850 a month and stored 2 million digits.",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/"
+ },
+ {
+  "name": "DECtape",
+  "year": 1963,
+  "maker": "Digital Equipment Corporation",
+  "specs": "Double recording to reduce the error rate",
+  "what": "Reliable, inexpensive tape used in many generations of DEC minicomputers.",
+  "source_url": "https://www.computerhistory.org/revolution/memory-storage/8/258"
+ },
+ {
+  "name": "QIC (Quarter Inch Cartridge)",
+  "year": 1972,
+  "maker": "3M",
+  "specs": "1/4 inch data cartridge, 200 KB to 25 GB across the family",
+  "what": "Introduced by 3M as the Data Cartridge; the QIC trade association disbanded in 1998.",
+  "source_url": "https://www.storagenewsletter.com/?p=196356"
+ },
+ {
+  "name": "IBM 3480 cartridge",
+  "year": 1984,
+  "maker": "IBM",
+  "specs": "Cartridge, 200 MB",
+  "what": "Replaced the 10.5-inch reel used on large computers since the 1950s; first used on mainframes.",
+  "source_url": "https://www.computerhistory.org/revolution/memory-storage/8/258"
+ },
+ {
+  "name": "Quadruplex (Ampex VR-1000)",
+  "year": "1956",
+  "maker": "Ampex",
+  "specs": "2-inch tape, up to one hour, four heads at 240 revolutions per second; $50,000 as the Mark IV",
+  "what": "First practical broadcast videotape recorder",
+  "source_url": "https://ethw.org/Milestones:Ampex_Videotape_Recorder,_1956"
+ },
+ {
+  "name": "U-matic",
+  "year": "1971",
+  "maker": "Sony, with JVC and Matsushita",
+  "specs": "3/4-inch tape at 3.75 inches per second; by 1975 recorders $2,000, cassettes $30",
+  "what": "Early video cassette, used professionally; first Sony cassette KC-60 on sale 1971",
+  "source_url": "https://spectrum.ieee.org/revisiting-the-vcrs-origins"
+ },
+ {
+  "name": "Betamax",
+  "year": "1975",
+  "maker": "Sony",
+  "specs": "Half-inch tape; early tapes up to one hour",
+  "what": "First Sony home video cassette format",
+  "source_url": "https://www.smithsonianmag.com/smithsonian-institution/this-revolutionary-but-largely-forgotten-video-recorder-debuted-50-years-ago-devoted-fans-say-the-machine-had-the-best-quality-of-its-time-180987794/"
+ },
+ {
+  "name": "VHS",
+  "year": "1976",
+  "maker": "JVC",
+  "specs": "Half-inch tape; two hours per tape at launch; HR-3300 announced September 9, 1976",
+  "what": "Home video cassette that won the format war",
+  "source_url": "https://ethw.org/Milestones:Development_of_VHS,_a_World_Standard_for_Home_Video_Recording,_1976"
+ },
+ {
+  "name": "Video8",
+  "year": "1985",
+  "maker": "Sony",
+  "specs": "8mm tape; first camcorder CCD-V8",
+  "what": "Small camcorder tape format",
+  "source_url": "https://www.sony.jp/handycam/history/"
+ },
+ {
+  "name": "DV",
+  "year": "1995",
+  "maker": "Sony (first models DCR-VX1000, DCR-VX700)",
+  "specs": "Digital video tape",
+  "what": "Digital camcorder tape format",
+  "source_url": "https://www.sony.jp/handycam/history/"
+ },
+ {
+  "name": "UNISERVO metal tape",
+  "year": "1951",
+  "maker": "Remington Rand (UNIVAC)",
+  "specs": "Half-inch phosphor-bronze tape, 128 bits per inch, 7,200 characters per second",
+  "what": "First computer tape drive",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/"
+ },
+ {
+  "name": "9-track tape",
+  "year": "1964",
+  "maker": "IBM",
+  "specs": "Half-inch, 2,400-foot reel; about 20, 40 or 140 MB at 800, 1,600 or 6,250 cpi",
+  "what": "Mainframe data reel standard for more than 30 years",
+  "source_url": "https://www.storagenewsletter.com/2018/12/10/history-1964-9-track-tape"
+ },
+ {
+  "name": "CompacTape (DLT)",
+  "year": "1984",
+  "maker": "Digital Equipment",
+  "specs": "94 MB per cartridge in the TK50 drive",
+  "what": "Ancestor of Digital Linear Tape",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-storage-thrives-in-archival-applications/"
+ },
+ {
+  "name": "DDS",
+  "year": "1989",
+  "maker": "Hewlett-Packard (Sony mechanism)",
+  "specs": "4mm helical-scan cartridge, 1.3 GB",
+  "what": "Computer data on DAT cartridges",
+  "source_url": "https://www.storagenewsletter.com/2019/08/01/history-1989-hewlett-packard-first-big-computer-firm-to-offer-data-dat/"
+ },
+ {
+  "name": "LTO-1",
+  "year": "1999",
+  "maker": "IBM (first drive); format from HP, IBM and Seagate",
+  "specs": "100 GB per cartridge, 15 MB per second; announced October 27, 1999",
+  "what": "First Linear Tape-Open generation",
+  "source_url": "https://heise.de/-9995035"
+ },
+ {
+  "name": "LTO-10",
+  "year": "2025",
+  "maker": "LTO Program (HPE, IBM, Quantum)",
+  "specs": "30 TB native (75 TB at 2.5:1 compression); 40 TB native cartridge (100 TB compressed) released early 2026; 400 MB per second native",
+  "what": "Current LTO generation; drives do not read or write older generations",
+  "source_url": "https://www.lto.org/lto-10/"
+ }
+]

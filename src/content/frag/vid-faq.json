@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why did VHS beat Betamax?",
+  "a": "Early VHS tapes recorded two hours against Betamax's one, and JVC let many manufacturers build VHS while Sony licensed Betamax narrowly. By 1984 VHS machines were 80% of VCR production. Early Betamax had the slightly sharper picture.",
+  "section": "video"
+ },
+ {
+  "q": "What did the Betamax case decide?",
+  "a": "In 1984 the U.S. Supreme Court held that recording a TV program at home to watch later is fair use and that selling VCRs is not contributory infringement.",
+  "section": "video"
+ },
+ {
+  "q": "When was the last VCR made?",
+  "a": "Funai Electric, which may have been the last maker, announced in July 2016 that it was ending VCR production. It sold 750,000 units in 2015.",
+  "section": "video"
+ },
+ {
+  "q": "What was the last movie released on VHS?",
+  "a": "The Los Angeles Times called A History of Violence, released in 2006, the last major Hollywood movie on VHS.",
+  "section": "video"
+ },
+ {
+  "q": "Why are so many old TV shows missing?",
+  "a": "Broadcasters, the BBC among them, reused expensive videotape and kept no archive for years. An estimated 60 to 70% of BBC output from the mid-1950s to mid-1970s was deleted.",
+  "section": "video"
+ },
+ {
+  "q": "Is tape still used to store data?",
+  "a": "Yes. LTO makers shipped 160.3 exabytes of tape capacity in 2025, and CERN keeps most of its exabyte of LHC data on tape.",
+  "section": "data"
+ },
+ {
+  "q": "How much does an LTO-10 tape hold?",
+  "a": "30 TB natively on the first LTO-10 cartridge and 40 TB on the one released in early 2026; 75 TB or 100 TB with 2.5:1 compression.",
+  "section": "data"
+ },
+ {
+  "q": "Did NASA erase the Apollo 11 tapes?",
+  "a": "NASA's own search concluded the original moonwalk telemetry tapes were most likely degaussed and reused during a tape shortage in the early 1980s.",
+  "section": "data"
+ }
+]

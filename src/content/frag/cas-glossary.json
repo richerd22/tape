@@ -1,0 +1,128 @@
+[
+ {
+  "term": "Fidelipac",
+  "definition": "An endless-loop tape cartridge used in radio broadcasting from the 1950s; the basis of Muntz's 4-track and, through it, the 8-track.",
+  "section": "eighttrack",
+  "source_url": "https://recordinghistory.org/technology/the-history-of-the-8-track-tape/8-tracks-competitors/"
+ },
+ {
+  "term": "Endless loop",
+  "definition": "A single continuous loop of tape in a cartridge, so playback cycles back to the start without rewinding.",
+  "section": "eighttrack",
+  "source_url": "https://www.hagerty.com/media/?p=1838"
+ },
+ {
+  "term": "Stereo-Pak",
+  "definition": "Earl Muntz's aftermarket 4-track car cartridge: two stereo programs on a loop, switched by a lever.",
+  "section": "eighttrack",
+  "source_url": "https://www.hagerty.com/media/?p=1838"
+ },
+ {
+  "term": "Stereo 8",
+  "definition": "Bill Lear's 8-track cartridge: eight tracks on quarter-inch tape as four stereo programs, switched automatically, running at 3 3/4 ips.",
+  "section": "eighttrack",
+  "source_url": "https://recordinghistory.org/technology/the-history-of-the-8-track-tape/lear-ford-motorola-and-rca-victor/"
+ },
+ {
+  "term": "Program",
+  "definition": "One of the four stereo track pairs on an 8-track cartridge, about 10 to 12 minutes long.",
+  "section": "eighttrack",
+  "source_url": "https://hackaday.com/2024/06/10/8-tracks-are-back-they-are-in-my-house"
+ },
+ {
+  "term": "PlayTape",
+  "definition": "A small two-track endless-loop cartridge introduced in fall 1966 for cheap portable players.",
+  "section": "eighttrack",
+  "source_url": "https://recordinghistory.org/technology/the-history-of-the-8-track-tape/8-tracks-competitors/"
+ },
+ {
+  "term": "Compact Cassette",
+  "definition": "Philips's two-spool tape format of 1963, 3.8mm tape in a pocket-sized shell, licensed free to other makers.",
+  "section": "cassette",
+  "source_url": "https://www.philips.nl/en/a-w/philips-museum/stories/soundtrack-to-peoples-lives.html"
+ },
+ {
+  "term": "Musicassette",
+  "definition": "Philips's name for prerecorded music cassettes, launched with Polygram in March 1965; another account puts them in Europe in late 1965.",
+  "section": "cassette",
+  "source_url": "https://www.philips.nl/en/a-w/philips-museum/stories/soundtrack-to-peoples-lives.html"
+ },
+ {
+  "term": "ips",
+  "definition": "Inches per second, the tape speed; compact cassettes run at 1 7/8 ips.",
+  "section": "cassette",
+  "source_url": "https://www.soundandvision.com/content/nakamichi-dragon-cassette-deck"
+ },
+ {
+  "term": "Dolby B",
+  "definition": "Ray Dolby's consumer noise reduction system, first in the KLH Model 40 in 1968 and in cassette decks from 1970.",
+  "section": "cassette",
+  "source_url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf"
+ },
+ {
+  "term": "Dolby C",
+  "definition": "A stronger consumer noise reduction system, introduced to licensees in 1980; the Sony TC-FX6C was the first product.",
+  "section": "cassette",
+  "source_url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf"
+ },
+ {
+  "term": "HX Pro",
+  "definition": "Dolby headroom extension that adjusts recording bias; first consumer deck from Harman-Kardon in January 1982.",
+  "section": "cassette",
+  "source_url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf"
+ },
+ {
+  "term": "Type I / II / IV",
+  "definition": "IEC tape classes: normal ferric, high-bias, and metal; decks set bias to match.",
+  "section": "cassette",
+  "source_url": "https://museumofmagneticsoundrecording.org/ManufacturersNakamichi.html"
+ },
+ {
+  "term": "Three-head deck",
+  "definition": "A cassette deck with separate erase, record and playback heads; Sound & Vision names the Nakamichi 1000 of 1973 as the first.",
+  "section": "cassette",
+  "source_url": "https://www.soundandvision.com/content/nakamichi-dragon-cassette-deck"
+ },
+ {
+  "term": "Cassingle",
+  "definition": "A cassette single; its best US year was 1990, at 87.4 million units.",
+  "section": "cassette",
+  "source_url": "https://tedium.co/2024/07/27/music-industry-cassette-single-cassingle-history/"
+ },
+ {
+  "term": "Walkman",
+  "definition": "Sony's personal stereo cassette player, first sold July 1, 1979 as the TPS-L2.",
+  "section": "walkman",
+  "source_url": "https://www.nippon.com/en/japan-topics/g00726/walkman-story-the-early-years-of-the-iconic-personal-cassette-player.html"
+ },
+ {
+  "term": "Microcassette",
+  "definition": "A cassette smaller than the compact cassette, introduced by Olympus with the Zuiko Pearlcorder in 1969.",
+  "section": "walkman",
+  "source_url": "https://dictation.omsystem.com/our-legacy-audio-capture-since-1969"
+ },
+ {
+  "term": "Boombox",
+  "definition": "A portable radio-cassette player with built-in speakers; Philips's Norelco 22RL962 of the mid-1960s is generally thought of as the first.",
+  "section": "walkman",
+  "source_url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2020/02/26/boomboxes-at-the-henry-ford"
+ },
+ {
+  "term": "Sensing foil",
+  "definition": "A strip of foil spliced into an 8-track loop at the end of each program; when it crosses the player's sensor, a solenoid moves the head to the next program.",
+  "section": "eighttrack",
+  "source_url": "https://blogs.telosalliance.com/panasonic-8-track-player"
+ },
+ {
+  "term": "Quad-8 (Q-8)",
+  "definition": "RCA's quadraphonic 8-track: two four-channel programs instead of four stereo ones, with about 40 minutes of playing time.",
+  "section": "eighttrack",
+  "source_url": "https://blogs.telosalliance.com/panasonic-8-track-player"
+ },
+ {
+  "term": "Dolby S",
+  "definition": "The consumer noise reduction system derived from Dolby SR; first cassette decks shipped in December 1990.",
+  "section": "cassette",
+  "source_url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf"
+ }
+]

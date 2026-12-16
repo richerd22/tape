@@ -1,0 +1,1598 @@
+[
+ {
+  "n": 1,
+  "key": "mag-ccrma",
+  "title": "Stanford CCRMA (Jay Kadis): Magnetic Recording: Analog Tape",
+  "url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "n": 2,
+  "key": "mag-hyperhead",
+  "title": "HyperPhysics, Georgia State University: Magnetic Tape Recording",
+  "url": "https://hyperphysics.gsu.edu/hbase/Audio/tape2.html"
+ },
+ {
+  "n": 3,
+  "key": "mag-nara",
+  "title": "National Archives: Audio Guidance: Important Characteristics of Audio Formats",
+  "url": "https://archives.gov/preservation/formats/audio-important-characteristics.html"
+ },
+ {
+  "n": 4,
+  "key": "mag-engel",
+  "title": "Richard L. Hess: A Selected History of Magnetic Recording (Friedrich Engel and Peter Hammar)",
+  "url": "https://www.richardhess.com/tape/history/Engel_Hammar--Magnetic_Tape_History.pdf"
+ },
+ {
+  "n": 5,
+  "key": "mag-chmmagneto",
+  "title": "Computer History Museum: 1935: Audio recorder uses low-cost magnetic tape",
+  "url": "https://www.computerhistory.org/storageengine/audio-recorder-uses-low-cost-magnetic-tape/"
+ },
+ {
+  "n": 6,
+  "key": "mag-hyper",
+  "title": "HyperPhysics, Georgia State University: Tape Recording Process",
+  "url": "https://hyperphysics.gsu.edu/hbase/Audio/tape.html"
+ },
+ {
+  "n": 7,
+  "key": "mag-psap",
+  "title": "University of Illinois Preservation Self-Assessment Program: Audiotape",
+  "url": "https://psap.library.illinois.edu/format-id-guide/audiotape"
+ },
+ {
+  "n": 8,
+  "key": "mag-mmsrmulti",
+  "title": "Museum of Magnetic Sound Recording: Reel to Reel Tape Recorder Manufacturers Multi-Track",
+  "url": "https://museumofmagneticsoundrecording.org/ManufacturersMultiTrack.html"
+ },
+ {
+  "n": 9,
+  "key": "mag-lemdolby",
+  "title": "Lemelson-MIT: Ray Dolby",
+  "url": "https://lemelson.mit.edu/resources/ray-dolby"
+ },
+ {
+  "n": 10,
+  "key": "mag-nihf",
+  "title": "National Inventors Hall of Fame: Ray Dolby and the Dolby Noise Reduction",
+  "url": "https://invent.org/inductees/ray-dolby"
+ },
+ {
+  "n": 11,
+  "key": "magx-dolbychron",
+  "title": "Dolby Laboratories: A Chronology of Dolby Laboratories, May 1965-May 1998",
+  "url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf"
+ },
+ {
+  "n": 12,
+  "key": "mag-chmpoulsen",
+  "title": "Computer History Museum, The Storage Engine: 1898: Poulsen records voice on magnetic wire",
+  "url": "https://www.computerhistory.org/storageengine/poulsen-records-voice-on-magnetic-wire/"
+ },
+ {
+  "n": 13,
+  "key": "mag-lemelson",
+  "title": "Lemelson-MIT: Valdemar Poulsen",
+  "url": "https://lemelson.mit.edu/resources/valdemar-poulsen"
+ },
+ {
+  "n": 14,
+  "key": "mag-basf",
+  "title": "BASF: 1934 / Magnetic Audio Tape",
+  "url": "https://www.basf.com/global/en/who-we-are/history/chronology/1925-1944/1934"
+ },
+ {
+  "n": 15,
+  "key": "mag-mix200",
+  "title": "Mix: 1948 Ampex Model 200A Tape Recorder",
+  "url": "https://www.mixonline.com/technology/1948-ampex-model-200a-tape-recorder-383587"
+ },
+ {
+  "n": 16,
+  "key": "mag-kqed",
+  "title": "KQED: How Bing Crosby and Silicon Valley Revolutionized Radio and TV",
+  "url": "https://kqed.org/arts/12198994/how-bing-crosby-and-silicon-valley-revolutionized-radio-and-tv"
+ },
+ {
+  "n": 17,
+  "key": "mag-mmsr3m",
+  "title": "Museum of Magnetic Sound Recording: Reel to Reel Tape Recorder Manufacturers - Wollensak, 3M, Revere",
+  "url": "https://museumofmagneticsoundrecording.org/Manufacturers3M.html"
+ },
+ {
+  "n": 18,
+  "key": "mag-rw",
+  "title": "Radio World (James E. O'Neal): Quantegy Finally Goes Tapeless",
+  "url": "https://www.radioworld.com/columns-and-views/quantegy-finally-goes-tapeless"
+ },
+ {
+  "n": 19,
+  "key": "mag-thfcrest",
+  "title": "The Henry Ford: Crestwood Reel-to-Reel Tape Recorder, 1951",
+  "url": "https://www.thehenryford.org/collections/explore/artifact/368700"
+ },
+ {
+  "n": 20,
+  "key": "mag-thfsony",
+  "title": "The Henry Ford: Sony Reel to Reel Stereo Tape Recorder, Model TC-350, circa 1968",
+  "url": "https://www.thehenryford.org/collections/explore/artifact/30642"
+ },
+ {
+  "n": 21,
+  "key": "mag-selsync",
+  "title": "Mix (George Petersen): Ampex Sel-Sync, 1955",
+  "url": "https://www.mixonline.com/recording/ampex-sel-sync-1955-367111"
+ },
+ {
+  "n": 22,
+  "key": "mag-flange",
+  "title": "MusicRadar (Andy Jones): The Beatles, Les Paul, or Larry Levine? Who really discovered flanging?",
+  "url": "https://www.musicradar.com/news/the-beatles-les-paul-or-larry-levine-who-really-discovered-flanging"
+ },
+ {
+  "n": 23,
+  "key": "mag-mrtape",
+  "title": "MusicRadar: Just why are some producers so obsessed with tape?",
+  "url": "https://www.musicradar.com/music-tech/recording/just-why-are-some-producers-so-obsessed-with-tape"
+ },
+ {
+  "n": 24,
+  "key": "mag-wnyc",
+  "title": "WNYC Studios, On the Media: Analog in Winter",
+  "url": "https://www.wnycstudios.org/story/129663-analog-in-winter/"
+ },
+ {
+  "n": 25,
+  "key": "mag-scimus",
+  "title": "Science Museum Group Collection: BBC Radiophonic Workshop Items",
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8241545"
+ },
+ {
+  "n": 26,
+  "key": "mag-smm",
+  "title": "National Science and Media Museum blog: The birth of the Radiophonic Workshop",
+  "url": "https://blog.scienceandmediamuseum.org.uk/birth-of-radiophonic-workshop"
+ },
+ {
+  "n": 27,
+  "key": "mag-ircam",
+  "title": "IRCAM Ressources: Pierre Schaeffer - Parcours de l'oeuvre",
+  "url": "https://ressources.ircam.fr/en/composer/pierre-schaeffer/workcourse"
+ },
+ {
+  "n": 28,
+  "key": "magx-inagrm",
+  "title": "INA GRM on Google Arts & Culture: Machines, Tools, Studios",
+  "url": "https://artsandculture.google.com/story/YAVhtqcihjlQIw"
+ },
+ {
+  "n": 29,
+  "key": "mag-sos",
+  "title": "Sound On Sound (Steve Marshall): The Story Of The BBC Radiophonic Workshop",
+  "url": "https://www.soundonsound.com/people/story-bbc-radiophonic-workshop"
+ },
+ {
+  "n": 30,
+  "key": "mag-boss",
+  "title": "BOSS Articles: History of the Space Echo",
+  "url": "https://articles.boss.info/history-of-the-space-echo/"
+ },
+ {
+  "n": 31,
+  "key": "mag-echoplex",
+  "title": "MusicRadar: Blast from the past: Maestro Echoplex",
+  "url": "https://www.musicradar.com/news/tech/blast-from-the-past-maestro-echoplex-613696"
+ },
+ {
+  "n": 32,
+  "key": "mag-sosmello",
+  "title": "Sound On Sound: Q. Did Mellotrons use tape loops or not?",
+  "url": "https://www.soundonsound.com/sound-advice/q-did-mellotrons-use-tape-loops-or-not"
+ },
+ {
+  "n": 33,
+  "key": "mag-jstor",
+  "title": "JSTOR Daily: Tape Heads",
+  "url": "https://daily.jstor.org/tape-heads"
+ },
+ {
+  "n": 34,
+  "key": "magx-sospr99",
+  "title": "Sound On Sound (Hugh Robjohns): Golden Gear: Studer Revox PR99",
+  "url": "https://www.soundonsound.com/reviews/golden-gear-studer-revox-pr99"
+ },
+ {
+  "n": 35,
+  "key": "mag-tascam",
+  "title": "TASCAM: The 144 Portastudio Multitrack (MTR) Cassette Recorder",
+  "url": "https://tascam.jp/int/magazines/detail/2566"
+ },
+ {
+  "n": 36,
+  "key": "mag-mixporta",
+  "title": "Mix: 1979 TEAC Portastudio",
+  "url": "https://www.mixonline.com/?p=83680"
+ },
+ {
+  "n": 37,
+  "key": "mag-nebraska",
+  "title": "MusicRadar: How Bruce Springsteen recorded his most important album in his bedroom with just a Gibson J-200 and a TEAC 144",
+  "url": "https://www.musicradar.com/news/the-recording-of-bruce-springsteens-nebraska"
+ },
+ {
+  "n": 38,
+  "key": "mag-grammy",
+  "title": "Grammy.com (Dan Daley): The Soul Of Analog",
+  "url": "https://www.grammy.com/news/the-soul-of-analog/"
+ },
+ {
+  "n": 39,
+  "key": "mag-tapeop",
+  "title": "Tape Op (Larry Crane), End Rant, issue 46: It's the End of the World as We Know it (and I Feel Fine)",
+  "url": "https://tapeop.com/columns/end-rant/46"
+ },
+ {
+  "n": 40,
+  "key": "cas-hagerty",
+  "title": "Hagerty: Magnetic Appeal: The 20-year rise and fall of automotive tape players",
+  "url": "https://www.hagerty.com/media/?p=1838"
+ },
+ {
+  "n": 41,
+  "key": "cas-rh-lear",
+  "title": "History of Sound Recording Technology: Lear, Ford, Motorola, and RCA Victor",
+  "url": "https://recordinghistory.org/technology/the-history-of-the-8-track-tape/lear-ford-motorola-and-rca-victor/"
+ },
+ {
+  "n": 42,
+  "key": "cas-ebsco",
+  "title": "EBSCO Research Starters: 8-track tapes",
+  "url": "https://ebsco.com/research-starters/music/8-track-tapes"
+ },
+ {
+  "n": 43,
+  "key": "cas-rh-decline",
+  "title": "History of Sound Recording Technology: The Decline of the Eight-Track",
+  "url": "https://recordinghistory.org/technology/the-history-of-the-8-track-tape/the-decline-of-the-eight-track/"
+ },
+ {
+  "n": 44,
+  "key": "cas-rh-comp",
+  "title": "History of Sound Recording Technology: 8-Track's Competitors",
+  "url": "https://recordinghistory.org/technology/the-history-of-the-8-track-tape/8-tracks-competitors/"
+ },
+ {
+  "n": 45,
+  "key": "cas-x-telos",
+  "title": "Telos Alliance: Vintage Audio: Panasonic 8-Track Player",
+  "url": "https://blogs.telosalliance.com/panasonic-8-track-player"
+ },
+ {
+  "n": 46,
+  "key": "cas-rh-muntz",
+  "title": "History of Sound Recording Technology: Mad Man Muntz and the Inspiration for the 8-Track",
+  "url": "https://recordinghistory.org/technology/the-history-of-the-8-track-tape/mad-man-muntz-and-the-inspiration-for-the-8-track/"
+ },
+ {
+  "n": 47,
+  "key": "cas-jalopnik",
+  "title": "Jalopnik: How Ford Helped Invent The 8-Track",
+  "url": "https://www.jalopnik.com/how-ford-helped-invent-the-8-track-5639157/"
+ },
+ {
+  "n": 48,
+  "key": "cas-x-hackaday",
+  "title": "Hackaday: 8-Tracks Are Back? They Are In My House",
+  "url": "https://hackaday.com/2024/06/10/8-tracks-are-back-they-are-in-my-house"
+ },
+ {
+  "n": 49,
+  "key": "cas-philips",
+  "title": "Philips: Providing the soundtrack to people's lives",
+  "url": "https://www.philips.nl/en/a-w/philips-museum/stories/soundtrack-to-peoples-lives.html"
+ },
+ {
+  "n": 50,
+  "key": "cas-sv-dragon",
+  "title": "Sound & Vision: Nakamichi Dragon Cassette Deck",
+  "url": "https://www.soundandvision.com/content/nakamichi-dragon-cassette-deck"
+ },
+ {
+  "n": 51,
+  "key": "cas-billboard",
+  "title": "Billboard (via Yahoo Entertainment): Unwinding the Birth, Rise, Fall and Return of the Cassette Tape",
+  "url": "https://www.yahoo.com/entertainment/unwinding-birth-rise-fall-return-163401563.html"
+ },
+ {
+  "n": 52,
+  "key": "cas-npr-ottens",
+  "title": "NPR: Lou Ottens, Inventor Of The Cassette Tape, Has Died",
+  "url": "https://www.npr.org/2021/03/10/975598869/lou-ottens-inventor-of-the-cassette-tape-has-died"
+ },
+ {
+  "n": 53,
+  "key": "cas-reg",
+  "title": "The Register: Are you for reel? How the Compact Cassette struck a chord for millions",
+  "url": "https://www.theregister.com/Print/2013/08/30/50_years_of_the_compact_cassette/"
+ },
+ {
+  "n": 54,
+  "key": "cas-mmsr-nak",
+  "title": "Museum of Magnetic Sound Recording: Reel to Reel Tape Recorder Manufacturers - Nakamichi",
+  "url": "https://museumofmagneticsoundrecording.org/ManufacturersNakamichi.html"
+ },
+ {
+  "n": 55,
+  "key": "cas-tdk",
+  "title": "TDK: TDK History: Company Milestones Since 1935",
+  "url": "https://www.tdk.com/en/about_tdk/our_history/index.htm"
+ },
+ {
+  "n": 56,
+  "key": "cas-teac",
+  "title": "TEAC: The History of Recording & Sound",
+  "url": "https://teac.jp/int/special/history"
+ },
+ {
+  "n": 57,
+  "key": "cas-tedium",
+  "title": "Tedium: Why Cassingles Probably Don't Deserve Your Nostalgia",
+  "url": "https://tedium.co/2024/07/27/music-industry-cassette-single-cassingle-history/"
+ },
+ {
+  "n": 58,
+  "key": "cas-riaa97",
+  "title": "Stereophile: RIAA Releases 1997 Year-End Music Sales Statistics",
+  "url": "https://stereophile.com/content/riaa-releases-1997-year-end-music-sales-statistics"
+ },
+ {
+  "n": 59,
+  "key": "cas-henryford",
+  "title": "The Henry Ford: Boomboxes at The Henry Ford",
+  "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2020/02/26/boomboxes-at-the-henry-ford"
+ },
+ {
+  "n": 60,
+  "key": "cas-nippon",
+  "title": "Nippon.com: Walkman Story: The Early Years of the Personal Cassette Player",
+  "url": "https://www.nippon.com/en/japan-topics/g00726/walkman-story-the-early-years-of-the-iconic-personal-cassette-player.html"
+ },
+ {
+  "n": 61,
+  "key": "cas-tc",
+  "title": "TechCrunch: End Of An Era: Sony Stops Manufacturing Cassette Walkmans",
+  "url": "https://techcrunch.com/2010/10/22/an-era-ends-sony-stops-manufacturing-cassette-walkmans/"
+ },
+ {
+  "n": 62,
+  "key": "cas-phonemate",
+  "title": "IEEE Spectrum: The Consumer Electronics Hall of Fame: PhoneMate 400",
+  "url": "https://spectrum.ieee.org/consumer-electronics/gadgets/the-consumer-electronics-hall-of-fame-phonemate-400"
+ },
+ {
+  "n": 63,
+  "key": "cas-olympus",
+  "title": "OM Digital Solutions: Our Legacy: Audio capture since 1969",
+  "url": "https://dictation.omsystem.com/our-legacy-audio-capture-since-1969"
+ },
+ {
+  "n": 64,
+  "key": "cas-x-pw-hecht",
+  "title": "Publishers Weekly: Obituary: Duvall Hecht, 91",
+  "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/Obituary/article/88620-obituary-audiobook-pioneer-duvall-hecht-91.html"
+ },
+ {
+  "n": 65,
+  "key": "cas-nls",
+  "title": "Library of Congress: 90th Anniversary of NLS (2021)",
+  "url": "https://www.loc.gov/nls/90th-anniversary/"
+ },
+ {
+  "n": 66,
+  "key": "cas-x-nipmorita",
+  "title": "Nippon.com: Sony's Morita Akio",
+  "url": "https://www.nippon.com/en/japan-topics/g01027/"
+ },
+ {
+  "n": 67,
+  "key": "cas-x-ap-morita",
+  "title": "The Seattle Times (Associated Press): Akio Morita, Sony Founder And Visionary, Dies At 78",
+  "url": "https://archive.seattletimes.com/archive/19991003/2986725/akio-morita-sony-founder-and-visionary-dies-at-78"
+ },
+ {
+  "n": 68,
+  "key": "cas-pavel",
+  "title": "Taipei Times (New York Times News Service): Real inventor of Walkman walks own path",
+  "url": "https://www.taipeitimes.com/News/bizfocus/archives/2005/12/18/2003284964"
+ },
+ {
+  "n": 69,
+  "key": "cas-nbc",
+  "title": "NBC News: Sony still makes Walkmans? Not anymore",
+  "url": "https://www.nbcnews.com/news/amp/wbna39833050"
+ },
+ {
+  "n": 70,
+  "key": "cas-stereonet",
+  "title": "StereoNET: Past Masters: Sony WM-D6C",
+  "url": "https://www.stereonet.com/uk/features/past-masters-sony-wm-d6c"
+ },
+ {
+  "n": 71,
+  "key": "cas-x-ebsco-walkman",
+  "title": "EBSCO Research Starters: Sony Introduces the Walkman",
+  "url": "https://www.ebsco.com/research-starters/history/sony-introduces-walkman"
+ },
+ {
+  "n": 72,
+  "key": "cas-npr-boombox",
+  "title": "NPR: A Eulogy For The Boombox",
+  "url": "https://www.npr.org/2009/04/22/103363836/a-eulogy-for-the-boombox"
+ },
+ {
+  "n": 73,
+  "key": "cas-nmaahc",
+  "title": "National Museum of African American History and Culture: Radio Raheem's Boom Box",
+  "url": "https://nmaahc.si.edu/radio-raheems-boom-box"
+ },
+ {
+  "n": 74,
+  "key": "cas-x-stanford-hecht",
+  "title": "Stanford Magazine: Books on Tape Founder Took a Novel Approach",
+  "url": "https://stanfordmag.org/contents/books-on-tape-founder-took-a-novel-approach"
+ },
+ {
+  "n": 75,
+  "key": "cas-x-pimsleur",
+  "title": "Pimsleur: About Us",
+  "url": "https://www.pimsleur.com/pimsleur-about-us/"
+ },
+ {
+  "n": 76,
+  "key": "mix-nprmix",
+  "title": "NPR: The Mix Tape: Art and Artifact",
+  "url": "https://www.npr.org/2005/06/14/4701169/the-mix-tape-art-and-artifact"
+ },
+ {
+  "n": 77,
+  "key": "mix-matos",
+  "title": "Red Bull Music Academy Daily: The Rise and Fall of the Electronic Music Mixtape in America",
+  "url": "https://daily.redbullmusicacademy.com/2016/06/electronic-music-mixtapes"
+ },
+ {
+  "n": 78,
+  "key": "mix-rbmahh",
+  "title": "Red Bull Music Academy Daily: A (Not At All Definitive) History of Hip Hop Mixtapes",
+  "url": "https://daily.redbullmusicacademy.com/2013/06/history-of-mixtapes-feature"
+ },
+ {
+  "n": 79,
+  "key": "mix-history",
+  "title": "HISTORY: The first Sony Walkman goes on sale",
+  "url": "https://www.history.com/this-day-in-history/July-1/the-first-sony-walkman-goes-on-sale"
+ },
+ {
+  "n": 80,
+  "key": "mix-suntimes",
+  "title": "Chicago Sun-Times: Kenny Jammin Jason, Chicago DJ who helped popularize house music, dies at 67",
+  "url": "https://chicago.suntimes.com/obituaries/2026/12/10/kenny-jammin-jason-influential-dj-who-helped-popularize-house-music-dies-at-67"
+ },
+ {
+  "n": 81,
+  "key": "mixx-joyce",
+  "title": "Routledge (The Routledge Companion to Radio and Podcast Studies): Zita Joyce - Taping Radio: Recording Memories",
+  "url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003002185-45/taping-radio-zita-joyce"
+ },
+ {
+  "n": 82,
+  "key": "mix-pause",
+  "title": "Red Bull Music Academy Daily: Press Pause: The History of Pause Tape Production",
+  "url": "https://daily.redbullmusicacademy.com/2019/04/pause-tape-production-feature"
+ },
+ {
+  "n": 83,
+  "key": "mixx-design",
+  "title": "Design Observer (Rob Walker): Personal Packaging",
+  "url": "https://designobserver.com/personal-packaging/"
+ },
+ {
+  "n": 84,
+  "key": "mix-cw",
+  "title": "Collectors Weekly: Cassette Revolution: Why 1980s Tape Tech Is Still Making Noise in Our Digital World",
+  "url": "https://www.collectorsweekly.com/articles/cassette-revolution"
+ },
+ {
+  "n": 85,
+  "key": "mixx-bpi",
+  "title": "BPI: The BPI at 50 - 50 Key Achievements Across 50 Years",
+  "url": "https://www.bpi.co.uk/media/3845/bpi-50-50-key-achievements-across-50-years.pdf"
+ },
+ {
+  "n": 86,
+  "key": "mix-diffuser",
+  "title": "Diffuser: 35 Years Ago: The U.K. Launches the Home Taping Is Killing Music Campaign",
+  "url": "https://diffuser.fm/home-taping-is-killing-music-uk/"
+ },
+ {
+  "n": 87,
+  "key": "mix-mojo",
+  "title": "Mojo: MOJO Time Machine: Home Taping Is Killing Music!",
+  "url": "https://mojo4music.com/time-machine/1980s/mojo-time-machine-home-taping-is-killing-music"
+ },
+ {
+  "n": 88,
+  "key": "mix-ivir",
+  "title": "Institute for Information Law (IViR): The Story of the Tape Recorder and the History of Copyright Levies",
+  "url": "https://www.ivir.nl/publicaties/download/904.pdf"
+ },
+ {
+  "n": 89,
+  "key": "mix-betamax",
+  "title": "Legal Information Institute, Cornell Law School: Sony Corp. of America v. Universal City Studios, Inc., 464 U.S. 417 (1984)",
+  "url": "https://www.law.cornell.edu/supremecourt/text/464/417"
+ },
+ {
+  "n": 90,
+  "key": "mix-pl102",
+  "title": "U.S. Government Publishing Office: Public Law 102-563, Audio Home Recording Act of 1992",
+  "url": "https://www.govinfo.gov/content/pkg/STATUTE-106/pdf/STATUTE-106-Pg4237.pdf"
+ },
+ {
+  "n": 91,
+  "key": "mix-ahra",
+  "title": "U.S. Copyright Office: Title 17 Chapter 10 - Digital Audio Recording Devices and Media",
+  "url": "https://www.copyright.gov/title17/chapter10.pdf"
+ },
+ {
+  "n": 92,
+  "key": "mix-nprhist",
+  "title": "NPR: The History and Legality of Mix Tapes",
+  "url": "https://www.npr.org/2007/06/15/11114754/the-history-and-legality-of-mix-tapes"
+ },
+ {
+  "n": 93,
+  "key": "mix-uhfa",
+  "title": "University of Houston Libraries: Guide to the DJ Screw Collection",
+  "url": "https://findingaids.lib.uh.edu/repositories/2/resources/14"
+ },
+ {
+  "n": 94,
+  "key": "mix-uhnews",
+  "title": "University of Houston: HoustonPBS UH Moment: The Chopped and Screwed History of Houston Hip-Hop",
+  "url": "https://www.uh.edu/news-events/stories/2012/august/08282012UHMDJScrew.php"
+ },
+ {
+  "n": 95,
+  "key": "mix-packs",
+  "title": "Red Bull Music Academy Daily: Tape Packs: UK Rave's Essential Time Capsule",
+  "url": "https://daily.redbullmusicacademy.com/2019/06/tape-packs-raves"
+ },
+ {
+  "n": 96,
+  "key": "mix-xxl",
+  "title": "XXL: DJ Drama Arrested in Atlanta Mixtape Raid - Today in Hip-Hop",
+  "url": "https://www.xxlmag.com/today-in-hip-hop-dj-drama-arrested-atlanta-mixtape-raid/"
+ },
+ {
+  "n": 97,
+  "key": "mix-nprlaw",
+  "title": "NPR: Hip-Hop's Mix-Tape Tradition Meets with the Law",
+  "url": "https://www.npr.org/2007/01/22/6939435/hip-hops-mix-tape-tradition-meets-with-the-law"
+ },
+ {
+  "n": 98,
+  "key": "mixx-raid",
+  "title": "NPR (via Michigan Public): The Raid That Changed Rap",
+  "url": "https://www.michiganpublic.org/2020-10-29/the-raid-that-changed-rap"
+ },
+ {
+  "n": 99,
+  "key": "mix-jambase",
+  "title": "JamBase: Grateful Dead Hosts First Tapers Section At Show On This Date In 1984",
+  "url": "https://www.jambase.com/article/grateful-dead-first-tapers-section-1984"
+ },
+ {
+  "n": 100,
+  "key": "mix-deadnet",
+  "title": "Grateful Dead (dead.net): Documenting The Dead: Taping the Dead",
+  "url": "https://www.dead.net/features/documenting-dead/documenting-dead-taping-dead"
+ },
+ {
+  "n": 101,
+  "key": "mix-iagd",
+  "title": "Internet Archive Help Center: The Grateful Dead Collection",
+  "url": "https://help.archive.org/help/the-grateful-dead-collection/"
+ },
+ {
+  "n": 102,
+  "key": "mix-lma",
+  "title": "Internet Archive Help Center: Live Music Archive (etree.org)",
+  "url": "https://help.archive.org/help/live-music-archive-etree-org/"
+ },
+ {
+  "n": 103,
+  "key": "mix-ucr",
+  "title": "Ultimate Classic Rock: The History of Metallica's No Life 'Til Leather",
+  "url": "https://ultimateclassicrock.com/metallica-no-life-til-leather/"
+ },
+ {
+  "n": 104,
+  "key": "mixx-achron",
+  "title": "The Austin Chronicle (Tim Stegall): Great Moments in Cassette History",
+  "url": "https://www.austinchronicle.com/music/great-moments-in-cassette-history-11758575/"
+ },
+ {
+  "n": 105,
+  "key": "mixx-uwsubpop",
+  "title": "University of Washington Libraries: The Rocket Exhibit - Sub Pop",
+  "url": "https://guides.lib.uw.edu/therocketexhibit/subpop"
+ },
+ {
+  "n": 106,
+  "key": "mix-roir",
+  "title": "Bandcamp Daily: The ROIR Label's Timeless Documents of Underground Music",
+  "url": "https://daily.bandcamp.com/roir-label-profile"
+ },
+ {
+  "n": 107,
+  "key": "mix-krecs",
+  "title": "K Records: About K",
+  "url": "https://krecs.com/pages/about"
+ },
+ {
+  "n": 108,
+  "key": "mix-kut",
+  "title": "KUT: Daniel Johnston Dies At 58",
+  "url": "https://www.kut.org/life-arts/2019-09-11/austin-music-icon-and-artist-daniel-johnston-dead-at-58"
+ },
+ {
+  "n": 109,
+  "key": "mix-txmo",
+  "title": "Texas Monthly: Daniel Johnston, Austin musician (obituary)",
+  "url": "https://www.texasmonthly.com/arts-entertainment/daniel-johnston-austin-musician-death/"
+ },
+ {
+  "n": 110,
+  "key": "mix-nme",
+  "title": "NME: C86: how the mixtape became a cornerstone of indie music culture",
+  "url": "https://www.nme.com/features/music-features/c86-how-the-mixtape-became-a-cornerstone-of-indie-music-culture-3388196"
+ },
+ {
+  "n": 111,
+  "key": "mix-pbsdylan",
+  "title": "PBS NewsHour: Bob Dylan to release all Basement Tapes recordings, including 30 you've never heard",
+  "url": "https://www.pbs.org/newshour/arts/bob-dylan-release-basement-tapes-recordings-including-30-youve-never-heard"
+ },
+ {
+  "n": 112,
+  "key": "mix-1101",
+  "title": "Legal Information Institute, Cornell Law School: 17 U.S. Code 1101 - Unauthorized fixation and trafficking in sound recordings and music videos",
+  "url": "https://www.law.cornell.edu/uscode/text/17/1101"
+ },
+ {
+  "n": 113,
+  "key": "mixx-phoenix",
+  "title": "The Providence Phoenix (Matt Ashare): Pearl Jam Euro Bootleg 2000 sidebar",
+  "url": "https://providencephoenix.com/archive/music/00/09/28/PJAM.html"
+ },
+ {
+  "n": 114,
+  "key": "mixx-irishpj",
+  "title": "The Irish Times: You had to be there",
+  "url": "https://www.irishtimes.com/news/you-had-to-be-there-1.269810"
+ },
+ {
+  "n": 115,
+  "key": "mix-syria",
+  "title": "NPR: The Syrian Cassette Archive, preserving a disappearing history",
+  "url": "https://www.npr.org/2022/10/03/1126589744/the-syrian-cassette-archive-preserving-a-disappearing-history"
+ },
+ {
+  "n": 116,
+  "key": "mix-indiafor",
+  "title": "The India Forum: Play. Stop. Rewind. Record.",
+  "url": "https://www.theindiaforum.in/tiffin/play-stop-rewind-record"
+ },
+ {
+  "n": 117,
+  "key": "mix-easterneye",
+  "title": "Eastern Eye: Ustad Nusrat Fateh Ali Khan - Tribute to the king of qawwali",
+  "url": "https://www.easterneye.biz/ustad-nusrat-fateh-ali-khan-tribute-to-the-king-of-qawwali/"
+ },
+ {
+  "n": 118,
+  "key": "mix-time79",
+  "title": "TIME: World: The Ayatullah's Hit Parade",
+  "url": "https://time.com/archive/6854072/world-the-ayatullahs-hit-parade/"
+ },
+ {
+  "n": 119,
+  "key": "mix-hirsch",
+  "title": "UC Berkeley Department of Anthropology: The Ethical Soundscape: Cassette Sermons and Islamic Counterpublics",
+  "url": "https://anthropology.berkeley.edu/ethical-soundscape-cassette-sermons-and-islamic-counterpublics"
+ },
+ {
+  "n": 120,
+  "key": "mixx-kishkenc",
+  "title": "Encyclopedia of Islam and the Muslim World via Encyclopedia.com (Joel Gordon): Abd al-Hamid Kishk (Shaykh) (1933-1996)",
+  "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abd-al-hamid-kishk-shaykh-1933-1996"
+ },
+ {
+  "n": 121,
+  "key": "mix-kishk",
+  "title": "International Journal of Middle East Studies (Cambridge University Press): Censoring the Kishkophone: Religion and State Power in Mubarak's Egypt",
+  "url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/censoring-the-kishkophone-religion-and-state-power-in-mubaraks-egypt/ACC3ECCB3578768DE130D81F2C6ABD0C"
+ },
+ {
+  "n": 122,
+  "key": "mixx-adawiya",
+  "title": "New Lines Magazine (Andrew Simon): The Making and Mourning of Ahmad Adawiya",
+  "url": "https://newlinesmag.com/essays/the-making-and-mourning-of-ahmad-adawiya-a-musical-legend/"
+ },
+ {
+  "n": 123,
+  "key": "mixx-ahram",
+  "title": "Ahram Online: Ahmed Adaweyah dies at 79",
+  "url": "https://english.ahram.org.eg/NewsContent/5/33/537749/Arts--Culture/Music/Egyptian-Shaabi-legend-Ahmed-Adaweyah-dies-at-.aspx"
+ },
+ {
+  "n": 124,
+  "key": "mix-nprsov",
+  "title": "NPR: Soviet Protest Music",
+  "url": "https://www.npr.org/1999/12/09/1067673/soviet-protest-music"
+ },
+ {
+  "n": 125,
+  "key": "mix-arw",
+  "title": "American RadioWorks: Refrains of Dissent",
+  "url": "https://americanradioworks.publicradio.org/features/stalin/d1.html"
+ },
+ {
+  "n": 126,
+  "key": "mixx-qantara",
+  "title": "Qantara.de (Emran Feroz): Forgotten sounds",
+  "url": "https://qantara.de/en/article/music-taliban-afghanistan-forgotten-sounds"
+ },
+ {
+  "n": 127,
+  "key": "mixx-kabul",
+  "title": "The Irish Times: Chants of Taliban erased in Kabul",
+  "url": "https://www.irishtimes.com/news/chants-of-taliban-erased-in-kabul-1.337329"
+ },
+ {
+  "n": 128,
+  "key": "mix-atfa",
+  "title": "Bandcamp Daily: A Guide to Awesome Tapes From Africa's DIY Cassette Culture",
+  "url": "https://daily.bandcamp.com/awesome-tapes-from-africa-feature"
+ },
+ {
+  "n": 129,
+  "key": "mix-sudan",
+  "title": "The World: Sudan Tapes Archive preserves music across decades and continents",
+  "url": "https://theworld.org/stories/2024-04-03/sudan-tapes-archive-preserves-music-across-decades-and-continents"
+ },
+ {
+  "n": 130,
+  "key": "mix-jakarta",
+  "title": "The Jakarta Post: In Tune: The gentrification of cassette culture",
+  "url": "https://www.thejakartapost.com/news/2016/10/15/in-tune-the-gentrification-cassette-culture"
+ },
+ {
+  "n": 131,
+  "key": "mixx-thai",
+  "title": "Popular Music (Cambridge University Press), Ubonrat Siriyuvasak: Commercialising the Sound of the People - Pleng Luktoong and the Thai Pop Music Industry",
+  "url": "https://www.cambridge.org/core/journals/popular-music/article/commercialising-the-sound-of-the-people-pleng-luktoong-and-the-thai-pop-music-industry/D0307EA198DDADC19B8D3E1C188A2AD9"
+ },
+ {
+  "n": 132,
+  "key": "mix-khaosod",
+  "title": "Khaosod English: Cassette Tapes Make a Comeback in Thailand, Too",
+  "url": "https://www.khaosodenglish.com/life/2015/12/29/1451374477/"
+ },
+ {
+  "n": 133,
+  "key": "mix-keefe",
+  "title": "SAS-Space, School of Advanced Study, University of London: Keefe, Tristram - Yardtapes: History, Identity and Diaspora in a Dancehall Style (MA thesis record)",
+  "url": "https://sas-space.sas.ac.uk/2435"
+ },
+ {
+  "n": 134,
+  "key": "mixx-keefepdf",
+  "title": "SAS-Space (Tristram Keefe): Yardtapes: History, Identity and Diaspora in a Dancehall Style (MA thesis, 2008, PDF)",
+  "url": "https://sas-space.sas.ac.uk/2435/1/Tristram%20Keefe%20-%20MA%20thesis%20-%202008.pdf"
+ },
+ {
+  "n": 135,
+  "key": "mix-99pi",
+  "title": "99% Invisible: Loud and Clear",
+  "url": "https://99percentinvisible.org/episode/loud-and-clear/"
+ },
+ {
+  "n": 136,
+  "key": "vid-ethw-ampex",
+  "title": "Engineering and Technology History Wiki: Milestones:Ampex Videotape Recorder, 1956",
+  "url": "https://ethw.org/Milestones:Ampex_Videotape_Recorder,_1956"
+ },
+ {
+  "n": 137,
+  "key": "vid-chm-quad",
+  "title": "Computer History Museum: 1956: Rotary-head delivers high-quality video",
+  "url": "https://www.computerhistory.org/storageengine/rotary-head-delivers-high-quality-video/"
+ },
+ {
+  "n": 138,
+  "key": "vid-smithsonian-beta",
+  "title": "Smithsonian Magazine: This Largely Forgotten Video Recorder Debuted 50 Years Ago",
+  "url": "https://www.smithsonianmag.com/smithsonian-institution/this-revolutionary-but-largely-forgotten-video-recorder-debuted-50-years-ago-devoted-fans-say-the-machine-had-the-best-quality-of-its-time-180987794/"
+ },
+ {
+  "n": 139,
+  "key": "vid-ethw-vhs",
+  "title": "Engineering and Technology History Wiki: Milestones:Development of VHS, a World Standard for Home Video Recording, 1976",
+  "url": "https://ethw.org/Milestones:Development_of_VHS,_a_World_Standard_for_Home_Video_Recording,_1976"
+ },
+ {
+  "n": 140,
+  "key": "vid-ieee-vcr",
+  "title": "IEEE Spectrum: Revisiting the VCR's Origins",
+  "url": "https://spectrum.ieee.org/revisiting-the-vcrs-origins"
+ },
+ {
+  "n": 141,
+  "key": "vidx-sony-media",
+  "title": "Sony Japan: History of recording media",
+  "url": "https://www.sony.jp/rec-media/history/index.html"
+ },
+ {
+  "n": 142,
+  "key": "vidx-nfsa-umatic",
+  "title": "National Film and Sound Archive of Australia: U-matic",
+  "url": "https://www.nfsa.gov.au/node/6176"
+ },
+ {
+  "n": 143,
+  "key": "vid-acmi-portapak",
+  "title": "ACMI: In praise of the Portapak",
+  "url": "https://www.acmi.net.au/stories-and-ideas/portapak-history/"
+ },
+ {
+  "n": 144,
+  "key": "vid-saam-paik",
+  "title": "Smithsonian American Art Museum: About Nam June Paik",
+  "url": "https://americanart.si.edu/node/54530"
+ },
+ {
+  "n": 145,
+  "key": "vid-scim-hr3300",
+  "title": "Science Museum Group: JVC HR-3300 VHS Video Recorder",
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8457690/jvc-hr-3300-vhs-video-recorder"
+ },
+ {
+  "n": 146,
+  "key": "vid-nbc-beta",
+  "title": "NBC News: Sony Announces It Will Stop Producing Betamax Tapes in March 2016",
+  "url": "https://www.nbcnews.com/tech/gadgets/sony-announces-it-will-stop-producing-betamax-tapes-march-2016-n460541"
+ },
+ {
+  "n": 147,
+  "key": "vidx-mit-beta",
+  "title": "MIT Japan Program (Cusumano, Mylonadis and Rosenbloom): Strategic Maneuvering and Mass-Market Dynamics: The Triumph of VHS over Beta",
+  "url": "https://dspace.mit.edu/bitstream/handle/1721.1/17091/JP-WP-91-08-23715224.pdf"
+ },
+ {
+  "n": 148,
+  "key": "vid-history-bb",
+  "title": "HISTORY: First Blockbuster store opens",
+  "url": "https://www.history.com/this-day-in-history/October-19/first-blockbuster-store-opens"
+ },
+ {
+  "n": 149,
+  "key": "vid-qz-bb",
+  "title": "Quartz: A brief, illustrated history of Blockbuster, which is closing the last of its US stores",
+  "url": "https://qz.com/144372/a-brief-illustrated-history-of-blockbuster-which-is-closing-the-last-of-its-us-stores"
+ },
+ {
+  "n": 150,
+  "key": "vidx-bloomberg-bb",
+  "title": "Bloomberg: Blockbuster Files Bankruptcy After Online Rivals Gain",
+  "url": "https://www.bloomberg.com/news/2010-09-23/blockbuster-video-rental-chain-files-for-bankruptcy-protection.html"
+ },
+ {
+  "n": 151,
+  "key": "vid-cbs-bb",
+  "title": "CBS News: Visiting America's last Blockbuster store",
+  "url": "https://www.cbsnews.com/news/visiting-americas-last-blockbuster-store-bend-oregon"
+ },
+ {
+  "n": 152,
+  "key": "vid-oregon-bb",
+  "title": "Oregon Encyclopedia: Last Blockbuster Video Store in the U.S.",
+  "url": "https://oregonencyclopedia.org/articles/last-blockbuster-video-store-in-the-us/"
+ },
+ {
+  "n": 153,
+  "key": "vid-slash-ahov",
+  "title": "SlashFilm: David Cronenberg's A History Of Violence Marked The End Of VHS",
+  "url": "https://www.slashfilm.com/807084/david-cronenbergs-a-history-of-violence-marked-the-end-of-vhs"
+ },
+ {
+  "n": 154,
+  "key": "vid-npr-funai",
+  "title": "NPR: So Long, VCR. We Hardly Knew You (Were Still Around)",
+  "url": "https://www.npr.org/sections/alltechconsidered/2016/07/21/486889433/so-long-vcr-we-hardly-knew-you-were-still-around"
+ },
+ {
+  "n": 155,
+  "key": "vidx-fortune-funai",
+  "title": "Fortune (Aaron Pressman): End of an Era as Last VCR Maker Ends Production",
+  "url": "https://fortune.com/2016/07/21/last-video-cassette-recorder-maker/"
+ },
+ {
+  "n": 156,
+  "key": "vid-fortune-vhs",
+  "title": "Fortune: Back to the Future VHS sells for $75,000",
+  "url": "https://fortune.com/2022/06/23/back-to-the-future-vhs-sells-75000-dollars/"
+ },
+ {
+  "n": 157,
+  "key": "vid-sony-handycam",
+  "title": "Sony Japan: Handycam history",
+  "url": "https://www.sony.jp/handycam/history/"
+ },
+ {
+  "n": 158,
+  "key": "vid-nsmm-lost",
+  "title": "National Science and Media Museum: Unravelling the mystery of lost television",
+  "url": "https://blog.scienceandmediamuseum.org.uk/unravelling-the-mystery-of-lost-television/"
+ },
+ {
+  "n": 159,
+  "key": "vid-dw-missing",
+  "title": "Doctor Who (BBC): Why are some Doctor Who episodes missing?",
+  "url": "https://www.doctorwho.tv/news-and-features/why-are-some-doctor-who-episodes-missing"
+ },
+ {
+  "n": 160,
+  "key": "vid-pbs-stokes",
+  "title": "PBS NewsHour: An archive of 35 years of TV news, thanks to one woman",
+  "url": "https://www.pbs.org/newshour/nation/an-archive-of-35-years-of-tv-news-thanks-to-one-woman"
+ },
+ {
+  "n": 161,
+  "key": "vid-ia-stokes",
+  "title": "Internet Archive Blogs: Marion Stokes",
+  "url": "https://blog.archive.org/tag/marion-stokes/"
+ },
+ {
+  "n": 162,
+  "key": "vid-chm-tape1951",
+  "title": "Computer History Museum: 1951: Tape unit developed for data storage",
+  "url": "https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/"
+ },
+ {
+  "n": 163,
+  "key": "vid-lto-10",
+  "title": "LTO Program: LTO-10 Technology",
+  "url": "https://www.lto.org/lto-10/"
+ },
+ {
+  "n": 164,
+  "key": "vidx-byte-kc",
+  "title": "BYTE, February 1976 (Internet Archive copy): BYTE's Audio Cassette Standards Symposium",
+  "url": "https://ia802705.us.archive.org/2/items/byte-magazine-1976-02/1976_02_BYTE_00-06_Color_Graphics.pdf"
+ },
+ {
+  "n": 165,
+  "key": "vid-cern-eb",
+  "title": "CERN: CERN hits one exabyte of stored experimental data from the LHC",
+  "url": "https://home.cern/cern-hits-one-exabyte-stored-experimental-data-lhc/"
+ },
+ {
+  "n": 166,
+  "key": "vid-gmail",
+  "title": "Official Gmail Blog: Gmail back soon for everyone",
+  "url": "https://gmail.googleblog.com/2011/02/gmail-back-soon-for-everyone.html"
+ },
+ {
+  "n": 167,
+  "key": "vid-aws-blog",
+  "title": "AWS News Blog: New Amazon S3 Storage Class - Glacier Deep Archive",
+  "url": "https://aws.amazon.com/blogs/aws/new-amazon-s3-storage-class-glacier-deep-archive"
+ },
+ {
+  "n": 168,
+  "key": "vid-bw-2024",
+  "title": "Business Wire: Unstructured Data Growth and Hybrid Cloud Adoption Drive Record-High LTO Tape Capacity Shipments in 2024",
+  "url": "https://www.businesswire.com/news/home/20250722884780/en"
+ },
+ {
+  "n": 169,
+  "key": "vid-bw-2025",
+  "title": "Business Wire: LTO Capacity Shipments Grow 57% YOY in Q1 2026 as AI and Archive Demand Accelerates",
+  "url": "https://www.businesswire.com/news/home/20260901165232/en/"
+ },
+ {
+  "n": 170,
+  "key": "vid-sn-9track",
+  "title": "StorageNewsletter: History (1964): 9-Track Tape",
+  "url": "https://www.storagenewsletter.com/2018/12/10/history-1964-9-track-tape"
+ },
+ {
+  "n": 171,
+  "key": "vidx-columbia-701",
+  "title": "Columbia University Computing History: IBM 701 Tape Drive",
+  "url": "https://columbia.edu/cu/computinghistory/701-tape.html"
+ },
+ {
+  "n": 172,
+  "key": "vid-cch-datasette",
+  "title": "Centre for Computing History: Commodore 1530 Datasette",
+  "url": "https://www.computinghistory.org.uk/det/37102/Commodore-1530-Datasette/"
+ },
+ {
+  "n": 173,
+  "key": "vid-scim-spectrum",
+  "title": "Science Museum Group: Sinclair ZX Spectrum microcomputer, 1982-1985",
+  "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8421531/sinclair-zx-spectrum-microcomputer-1982-1985"
+ },
+ {
+  "n": 174,
+  "key": "vidx-zx-manual",
+  "title": "Sinclair ZX Spectrum Introduction manual, chapter 6: Using the cassette recorder (World of Spectrum copy)",
+  "url": "https://worldofspectrum.org/ZXSpectrumIntroduction/chapter_six.html"
+ },
+ {
+  "n": 175,
+  "key": "vid-snc-loading",
+  "title": "SNC Museum: Tape loading sound of a program",
+  "url": "https://spectrum.sncmuseum.org/en/history/tape-loading-sound-of-a-program/"
+ },
+ {
+  "n": 176,
+  "key": "vid-uva-basicode",
+  "title": "University of Amsterdam Computer Museum: Hobbyscoop (The Best of Basicode 5)",
+  "url": "https://ub.fnwi.uva.nl/computermuseum/hobbyscoop.html"
+ },
+ {
+  "n": 177,
+  "key": "vid-chm-1997",
+  "title": "Computer History Museum: 1997: Tape storage thrives in archival applications",
+  "url": "https://www.computerhistory.org/storageengine/tape-storage-thrives-in-archival-applications/"
+ },
+ {
+  "n": 178,
+  "key": "vid-sn-dds",
+  "title": "StorageNewsletter: History 1989: Hewlett-Packard First Big Computer Firm to Offer Data DAT",
+  "url": "https://www.storagenewsletter.com/2019/08/01/history-1989-hewlett-packard-first-big-computer-firm-to-offer-data-dat/"
+ },
+ {
+  "n": 179,
+  "key": "vidx-rcp-lto",
+  "title": "Redmond Channel Partner (Scott Bekker): IBM Introduces Linear Tape-Open Technology Drives",
+  "url": "https://rcpmag.com/articles/1999/10/27/ibm-introduces-linear-tapeopen-technology-drives.aspx"
+ },
+ {
+  "n": 180,
+  "key": "vid-heise-lto",
+  "title": "heise online: Backup medium number 1: IBM announced the first LTO drive 25 years ago",
+  "url": "https://heise.de/-9995035"
+ },
+ {
+  "n": 181,
+  "key": "vidx-lto-10-spec",
+  "title": "Business Wire (LTO Program): The LTO Program Introduces Generation 10 of Tape Technology",
+  "url": "https://www.businesswire.com/news/home/20250813251001/en/The-LTO-Program-Introduces-Generation-10-of-Leading-Tape-Technology-Delivering-Unparalleled-Media-Density"
+ },
+ {
+  "n": 182,
+  "key": "vid-ibm-ltocaps",
+  "title": "IBM Documentation: Capacity of supported LTO tape cartridges",
+  "url": "https://www.ibm.com/support/knowledgecenter/en/STQRQ9/com.ibm.storage.ts4500.doc/supported_lto_carts.html"
+ },
+ {
+  "n": 183,
+  "key": "vid-ibm-record",
+  "title": "IBM Newsroom: 5 Things to Know About IBM's New Tape Storage World Record",
+  "url": "https://newsroom.ibm.com/5-Things-to-Know-About-IBMs-New-Tape-Storage-World-Record"
+ },
+ {
+  "n": 184,
+  "key": "vid-cern-storage",
+  "title": "CERN: Storage",
+  "url": "https://home.cern/science/computing/storage"
+ },
+ {
+  "n": 185,
+  "key": "vid-aws-docs",
+  "title": "Amazon Web Services: Understanding S3 Glacier storage classes for long-term data storage",
+  "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/glacier-storage-classes.html"
+ },
+ {
+  "n": 186,
+  "key": "vidx-gcp-archive",
+  "title": "Google Cloud Documentation: Storage classes",
+  "url": "https://docs.cloud.google.com/storage/docs/storage-classes"
+ },
+ {
+  "n": 187,
+  "key": "vidx-azure-archive",
+  "title": "Microsoft Learn: Access tiers for blob data",
+  "url": "https://learn.microsoft.com/azure/storage/blobs/access-tiers-overview"
+ },
+ {
+  "n": 188,
+  "key": "vid-ieee-climate",
+  "title": "IEEE Spectrum: Tape Storage Might Be Computing's Climate Savior",
+  "url": "https://spectrum.ieee.org/tape-storage-sustainable-option"
+ },
+ {
+  "n": 189,
+  "key": "vid-nasa-apollo",
+  "title": "NASA: Apollo 11 TV Tapes Report",
+  "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/Apollo_11_TV_Tapes_Report.pdf"
+ },
+ {
+  "n": 190,
+  "key": "vid-npr-apollo",
+  "title": "NPR: Houston, We Erased The Apollo 11 Tapes",
+  "url": "https://www.npr.org/2009/07/16/106637066/houston-we-erased-the-apollo-11-tapes"
+ },
+ {
+  "n": 191,
+  "key": "rev-chm",
+  "title": "Computer History Museum: 1979: Philips demonstrates digital compact disc",
+  "url": "https://www.computerhistory.org/storageengine/philips-demonstrates-digital-compact-disc/"
+ },
+ {
+  "n": 192,
+  "key": "rev-npr-cd30",
+  "title": "NPR: The CD, At 30, Is Feeling Its Age",
+  "url": "https://www.npr.org/sections/therecord/2012/10/01/162062347/the-cd-at-30-is-feeling-its-age"
+ },
+ {
+  "n": 193,
+  "key": "rev-npr-nac",
+  "title": "WFAE (NPR): The cassette tape is making a comeback thanks to a family-run company in Missouri",
+  "url": "https://www.wfae.org/2024-06-07/the-cassette-tape-is-making-a-comeback-thanks-to-a-family-run-company-in-missouri"
+ },
+ {
+  "n": 194,
+  "key": "revx-billboard-cassette",
+  "title": "Billboard: Unwinding the Birth, Rise, Fall and Return of the Cassette Tape",
+  "url": "https://www.billboard.com/business/tech/cassette-tape-comeback-birth-sales-1235260347/"
+ },
+ {
+  "n": 195,
+  "key": "rev-csm",
+  "title": "Christian Science Monitor: Rock's Roll Yields to Country",
+  "url": "https://csmonitor.com/1993/0409/09122.html"
+ },
+ {
+  "n": 196,
+  "key": "rev-mweek",
+  "title": "Music Week: 'Cassette Tape' removed from Dictionary",
+  "url": "https://www.musicweek.com/news/read/cassette-tape-removed-from-dictionary/046813"
+ },
+ {
+  "n": 197,
+  "key": "revx-bpi-2023",
+  "title": "BPI: Cassette sales reached near two-decade high last year",
+  "url": "https://www.bpi.co.uk/news/12886576"
+ },
+ {
+  "n": 198,
+  "key": "rev-infoweek",
+  "title": "InformationWeek: No Longer Live, Not On Memorex: The Cassette Is Dead",
+  "url": "https://www.informationweek.com/it-infrastructure/no-longer-live-not-on-memorex-the-cassette-is-dead"
+ },
+ {
+  "n": 199,
+  "key": "revx-labj",
+  "title": "Los Angeles Business Journal: Cassettes",
+  "url": "https://labusinessjournal.com/news/cassettes/"
+ },
+ {
+  "n": 200,
+  "key": "rev-storagenews",
+  "title": "StorageNewsletter: History (1992): Philips DCC and Sony's Mini Disk and Scoopman",
+  "url": "https://www.storagenewsletter.com/2020/07/09/history-1992-philips-dcc-and-sonys-mini-disk-and-scoopman/"
+ },
+ {
+  "n": 201,
+  "key": "rev-whathifi-md",
+  "title": "What Hi-Fi?: It's the end of the road for MiniDisc",
+  "url": "https://www.whathifi.com/news/its-end-road-minidisc"
+ },
+ {
+  "n": 202,
+  "key": "rev-spokesman",
+  "title": "The Spokesman-Review (New York Times): Analog Audio Cassettes Still Hold Good Share Of Market",
+  "url": "https://spokesman.com/stories/1995/jun/03/analog-audio-cassettes-still-hold-good-share-of"
+ },
+ {
+  "n": 203,
+  "key": "revx-salon-cdr",
+  "title": "Salon: The death of music retail as we know it?",
+  "url": "https://www.salon.com/2000/05/30/cd_r/"
+ },
+ {
+  "n": 204,
+  "key": "revx-techradar",
+  "title": "TechRadar: Currys kills the cassette",
+  "url": "https://www.techradar.com/news/portable-devices/mp3-players/computing-components/peripherals/computing/currys-kills-the-cassette-137914"
+ },
+ {
+  "n": 205,
+  "key": "revx-nyt-hnn",
+  "title": "History News Network (The New York Times): Say So Long to an Old Companion: Cassette Tapes",
+  "url": "https://www.historynewsnetwork.org/article/52829"
+ },
+ {
+  "n": 206,
+  "key": "rev-spin",
+  "title": "SPIN: Roll, Tape: Cassettes Find New Life Behind Prison Bars",
+  "url": "https://spinmagazine.com/2013/05/prison-jail-music-cassette-tapes-sendapackage/"
+ },
+ {
+  "n": 207,
+  "key": "rev-npr-2010",
+  "title": "NPR: Cassette Tapes Make A Comeback ... Kind Of",
+  "url": "https://www.npr.org/sections/alltechconsidered/2010/10/04/130329219/cassette-tapes-are-coming-back-kind-of"
+ },
+ {
+  "n": 208,
+  "key": "rev-whathifi-car",
+  "title": "What Hi-Fi?: US NEWS: In-car cassette decks bite the dust",
+  "url": "https://www.whathifi.com/news/us-news-car-cassette-decks-bite-dust"
+ },
+ {
+  "n": 209,
+  "key": "rev-slate",
+  "title": "Slate: Dictionary Makers Kill the Cassette Player to Make Room for the Mankini",
+  "url": "https://www.slate.com/blogs/browbeat/2011/08/19/concise_oxford_english_dictionary_what_words_got_dropped_to_make.html"
+ },
+ {
+  "n": 210,
+  "key": "revx-pw-audio",
+  "title": "Publishers Weekly: Audiobooks: A Revolution in Format",
+  "url": "https://publishersweekly.com/pw/print/20220419/88986-audiobooks-a-revolution-in-format.html"
+ },
+ {
+  "n": 211,
+  "key": "rev-tribune",
+  "title": "The Express Tribune: End of an era: Fading demand for cassettes a reel loss for Pashto music",
+  "url": "https://tribune.com.pk/story/597580/end-of-an-era-fading-demand-for-cassettes-a-reel-loss-for-pashto-music"
+ },
+ {
+  "n": 212,
+  "key": "revx-stranger",
+  "title": "The Stranger: Catch Awesome Tapes from Africa at Kremwerk on Thursday Before Africa Runs Out of Tapes",
+  "url": "https://www.thestranger.com/slog/2018/04/24/26091113/catch-awesome-tapes-from-africa-at-kremwerk-on-thursday-before-africa-runs-out-of-tapes"
+ },
+ {
+  "n": 213,
+  "key": "rev-eng-short",
+  "title": "Engadget: A worldwide material shortage is delaying cassette production",
+  "url": "https://www.engadget.com/2019-10-10-cassette-tape-material-shortage.html"
+ },
+ {
+  "n": 214,
+  "key": "rev-tmn",
+  "title": "The Music Network: The Cassette Comeback Is Real",
+  "url": "https://themusicnetwork.com/news/cassette-comeback-united-states"
+ },
+ {
+  "n": 215,
+  "key": "rev-sg23",
+  "title": "Stereogum: Last Year's Five Best-Selling Cassettes Were All Taylor Swift And Guardians Of The Galaxy Albums",
+  "url": "https://stereogum.com/2252539/best-selling-cassettes-2023-taylor-swift-guardians-of-the-galaxy/news"
+ },
+ {
+  "n": 216,
+  "key": "rev-mixmag",
+  "title": "Mixmag: Cassette sales in the UK reach highest level in 20 years",
+  "url": "https://mixmag.net/read/uk-cassette-sales-highest-level-20-years-physical-format-news"
+ },
+ {
+  "n": 217,
+  "key": "rev-cmu23",
+  "title": "CMU: Vinyl sales grow, cassettes slump; streaming now 87.7% of UK music consumption",
+  "url": "https://completemusicupdate.com/bpi-stats-2023-cassettes-vinyl/"
+ },
+ {
+  "n": 218,
+  "key": "rev-occ23",
+  "title": "Official Charts Company: The Official Top 20 biggest cassettes of 2023",
+  "url": "https://officialcharts.com/chart-news/the-official-top-20-biggest-cassettes-of-2023"
+ },
+ {
+  "n": 219,
+  "key": "rev-occ25",
+  "title": "Official Charts Company: The Official best-selling cassette singles and albums of 2025",
+  "url": "https://officialcharts.com/chart-news/best-selling-cassettes-singles-albums-2025/"
+ },
+ {
+  "n": 220,
+  "key": "rev-cmu26",
+  "title": "CMU: Five interesting music business stats to start 2026",
+  "url": "https://completemusicupdate.com/five-interesting-music-business-stats-to-start-2026/"
+ },
+ {
+  "n": 221,
+  "key": "rev-lum24",
+  "title": "Luminate: 2024 Year-End Music Report",
+  "url": "https://luminatedata.com/wp-content/uploads/2025/01/Luminate_Year-End_Report_2024.pdf"
+ },
+ {
+  "n": 222,
+  "key": "rev-occ24",
+  "title": "Official Charts Company: The Official best-selling cassette singles and albums of 2024",
+  "url": "https://officialcharts.com/chart-news/the-official-best-selling-cassette-singles-and-albums-of-2024"
+ },
+ {
+  "n": 223,
+  "key": "rev-lum25",
+  "title": "Luminate: 2025 Year-End Music Report",
+  "url": "https://luminatedata.com/wp-content/uploads/2026/01/2025-Year-End-Music-Report-1.2026.pdf"
+ },
+ {
+  "n": 224,
+  "key": "rev-marketplace",
+  "title": "Marketplace: Listen, vinyl may be big, but cassette tapes are back too",
+  "url": "https://www.marketplace.org/2024/06/13/cassette-tapes-music-musicians-vinyl"
+ },
+ {
+  "n": 225,
+  "key": "rev-lobf",
+  "title": "The Line of Best Fit: Inaugural 'International Cassette Store Day' announced for September",
+  "url": "https://www.thelineofbestfit.com/news/latest-news/inaugural-international-cassette-store-day-announced-for-september-130584"
+ },
+ {
+  "n": 226,
+  "key": "rev-ky3",
+  "title": "KY3: Ozarks Life: National Audio Company's resilience helps cassette maker thrive",
+  "url": "https://www.ky3.com/2025/07/11/ozarks-life-national-audio-companys-resilience-helps-cassette-maker-thrive/"
+ },
+ {
+  "n": 227,
+  "key": "rev-atr",
+  "title": "ATR Magnetics: ATR Magnetics",
+  "url": "https://www.atrtape.com/"
+ },
+ {
+  "n": 228,
+  "key": "rev-sos-rtm",
+  "title": "Sound On Sound: RTM & The 21st Century Tape Revival",
+  "url": "https://www.soundonsound.com/techniques/rtm-21st-century-tape-revival"
+ },
+ {
+  "n": 229,
+  "key": "rev-sos16",
+  "title": "Sound On Sound: Recording The Masters magnetic tape brand launched",
+  "url": "https://www.soundonsound.com/news/recording-masters-magnetic-tape-brand-launched"
+ },
+ {
+  "n": 230,
+  "key": "rev-hifipig",
+  "title": "Hifi Pig: Recording The Masters Cassette Tapes Announced",
+  "url": "https://hifipig.com/recording-the-masters-cassette-tapes-announced"
+ },
+ {
+  "n": 231,
+  "key": "rev-cdm",
+  "title": "CDM Create Digital Music: Maxell would like you to know that they still make audio cassette tapes",
+  "url": "https://cdm.link/2023/09/maxell-still-makes-cassettes/"
+ },
+ {
+  "n": 232,
+  "key": "rev-eng-tascam",
+  "title": "Engadget: Tascam is making brand new cassettes for its ancient four-track recorders",
+  "url": "https://www.engadget.com/tascam-new-cassettes-old-four-track-recorders-202319184.html"
+ },
+ {
+  "n": 233,
+  "key": "rev-stereonet-nac",
+  "title": "StereoNET: Rewinding the Future with Revox and National Audio's Cassette Revival",
+  "url": "https://www.stereonet.com/news/rewinding-the-future-with-revox-and-national-audios-cassette-revival"
+ },
+ {
+  "n": 234,
+  "key": "revx-tascam202",
+  "title": "TASCAM: 202MKVII Double Cassette Deck with USB Port",
+  "url": "https://tascam.com/us/product/202mkvii"
+ },
+ {
+  "n": 235,
+  "key": "rev-digitec",
+  "title": "Digitec: Old vs. new cassette deck: Which is better?",
+  "url": "https://www.digitec.ch/en/page/old-vs-new-cassette-deck-which-is-better-22276"
+ },
+ {
+  "n": 236,
+  "key": "rev-teac",
+  "title": "TEAC: W-1200 Overview",
+  "url": "https://teac.jp/int/product/w-1200"
+ },
+ {
+  "n": 237,
+  "key": "rev-hackaday",
+  "title": "Hackaday: As It Turns Out, There's More Than One Cassette Mechanism Being Made After All",
+  "url": "https://hackaday.com/2026/06/05/as-it-turns-out-theres-more-than-one-cassette-mechanism-being-made-after-all/"
+ },
+ {
+  "n": 238,
+  "key": "rev-wallpaper-cp13",
+  "title": "Wallpaper*: FiiO CP13 is a new transparent cassette player: review",
+  "url": "https://www.wallpaper.com/tech/fiio-cp13-transparent-cassette-player-plus-we-are-rewind-we-001-amy-review"
+ },
+ {
+  "n": 239,
+  "key": "rev-fiio",
+  "title": "FiiO: CP13",
+  "url": "https://www.fiio.com/cp13"
+ },
+ {
+  "n": 240,
+  "key": "revx-redshark",
+  "title": "RedShark News: Duran Duran's Pop Trash Gets a Cassette Revival for 2025",
+  "url": "https://www.redsharknews.com/duran-duran-pop-trash-cassette-we-001-special-edition"
+ },
+ {
+  "n": 241,
+  "key": "rev-toms",
+  "title": "Tom's Hardware: New portable cassette player comes loaded with modern features like Bluetooth, USB-C, and a rechargeable battery",
+  "url": "https://www.tomshardware.com/peripherals/wearable-tech/new-portable-cassette-player-comes-loaded-with-modern-features-like-bluetooth-usb-c-and-a-rechargeable-battery"
+ },
+ {
+  "n": 242,
+  "key": "rev-stereonet-b77",
+  "title": "StereoNET: Iconic Return of Revox B77 Reel to Reel Tape Recorder",
+  "url": "https://www.stereonet.com/news/iconic-return-of-revox-b77-reel-to-reel-tape-recorder"
+ },
+ {
+  "n": 243,
+  "key": "rev-ballfinger",
+  "title": "What Hi-Fi?: Ballfinger launches plush reel-to-reel tape machine and turntable",
+  "url": "https://www.whathifi.com/news/ballfinger-launches-plush-reel-to-reel-tape-machine-and-turntable"
+ },
+ {
+  "n": 244,
+  "key": "rev-npr-basinski",
+  "title": "NPR: Divinity From Dust: The Healing Power Of 'The Disintegration Loops'",
+  "url": "https://www.npr.org/sections/therecord/2012/11/12/164978574/divinity-from-dust-the-healing-power-of-the-disintegration-loops"
+ },
+ {
+  "n": 245,
+  "key": "revx-fujifilm-lto10",
+  "title": "Fujifilm: Fujifilm Launches LTO Ultrium 10 Data Cartridge",
+  "url": "https://www.fujifilm.com/ie/en/news/Fujifilm-Launches-LTO-Ultrium-10-Data-Cartridge"
+ },
+ {
+  "n": 246,
+  "key": "revx-ibm-lto10",
+  "title": "StorageNewsletter: IBM Announces Upcoming LTO-10 Tape Integration, Drive and Media",
+  "url": "https://www.storagenewsletter.com/2025/05/30/ibm-announces-upcoming-lto-10-tape-integration-drive-and-media/"
+ },
+ {
+  "n": 247,
+  "key": "rev-clir",
+  "title": "CLIR: Magnetic Tape Storage and Handling: A Guide for Libraries and Archives",
+  "url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "n": 248,
+  "key": "rev-clir-le",
+  "title": "CLIR: APPENDIX 2: Estimation of Magnetic Tape Life Expectancies (LEs)",
+  "url": "https://www.clir.org/pubs/reports/pub54/estimation_of_les/"
+ },
+ {
+  "n": 249,
+  "key": "rev-loc",
+  "title": "Library of Congress: Anticipating Preservation Needs of Archived Audio Tapes",
+  "url": "https://blogs.loc.gov/preservation/2023/03/audio-tape-degredation/"
+ },
+ {
+  "n": 250,
+  "key": "rev-psap-ssb",
+  "title": "University of Illinois PSAP: Magnetic Tape Binder Breakdown",
+  "url": "https://psap.library.illinois.edu/collection-id-guide/softbindersyn"
+ },
+ {
+  "n": 251,
+  "key": "rev-nara",
+  "title": "US National Archives: Audio Magnetic Media Condition Assessment Table",
+  "url": "https://archives.gov/files/preservation/formats/pdf/audio-magnetic-media-condition-assessment-table.pdf"
+ },
+ {
+  "n": 252,
+  "key": "rev-slsa-oven",
+  "title": "State Library of South Australia: What's in the oven?",
+  "url": "https://www.slsa.sa.gov.au/whats-oven"
+ },
+ {
+  "n": 253,
+  "key": "rev-psap-cassette",
+  "title": "University of Illinois PSAP: Audiocassettes",
+  "url": "https://psap.library.illinois.edu/advanced-help/av-audiocassette"
+ },
+ {
+  "n": 254,
+  "key": "revx-cci",
+  "title": "Canadian Conservation Institute: The Digitization of Audiotapes - Technical Bulletin 30",
+  "url": "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/technical-bulletins/digitization-audio-tapes.html"
+ },
+ {
+  "n": 255,
+  "key": "rev-itwire",
+  "title": "iTWire: UNESCO assesses the best options for mitigating the impact of Deadline 2025",
+  "url": "https://www.itwire.com/market/unesco-assesses-the-best-options-for-mitigating-the-impact-of-deadline-2025.html"
+ },
+ {
+  "n": 256,
+  "key": "rev-slsa-d2025",
+  "title": "State Library of South Australia: Deadline 2025",
+  "url": "https://www.slsa.sa.gov.au/news/story/2021/10/deadline-2025"
+ },
+ {
+  "n": 257,
+  "key": "rev-ct",
+  "title": "The Canberra Times: National Film and Sound Archive head says $50 million would digitise entire collection",
+  "url": "https://www.canberratimes.com.au/story/6467855/budget-boost-needed-to-save-nations-important-tapes-archive-head-says/"
+ },
+ {
+  "n": 258,
+  "key": "rev-npr-bl",
+  "title": "NPR: From Wax Cylinders To Records, Saving The Sounds Of History",
+  "url": "https://www.npr.org/2015/01/18/377819461/from-wax-cylinders-to-records-saving-the-sounds-of-history"
+ },
+ {
+  "n": 259,
+  "key": "rev-hyperallergic",
+  "title": "Hyperallergic: British Library Says 6.5 Million Sounds Are in Jeopardy",
+  "url": "https://hyperallergic.com/176090/british-library-says-6-5-million-sounds-are-in-jeopardy/"
+ },
+ {
+  "n": 260,
+  "key": "rev-hlf",
+  "title": "The National Lottery Heritage Fund: British Library pledge to save the nation's sounds secures £9.5m HLF boost",
+  "url": "https://www.heritagefund.org.uk/news/british-library-pledge-save-nations-sounds-secures-ps95m-hlf-boost"
+ },
+ {
+  "n": 261,
+  "key": "rev-iu",
+  "title": "Indiana University MDPI: About",
+  "url": "https://mdpi.iu.edu/about/index.php"
+ },
+ {
+  "n": 262,
+  "key": "revx-nfsa-ar",
+  "title": "National Film and Sound Archive of Australia: Annual Report 2024-25",
+  "url": "https://www.nfsa.gov.au/sites/default/files/2025-10/NFSA%20Annual%20Report%202024%E2%80%9325_0.pdf"
+ },
+ {
+  "n": 263,
+  "key": "revx-naa",
+  "title": "National Archives of Australia: Deadline 2025: the race to future-proof our audiovisual collection",
+  "url": "https://www.naa.gov.au/node/2686"
+ },
+ {
+  "n": 264,
+  "key": "revx-tna-bl",
+  "title": "The National Archives (UK): British Library case study",
+  "url": "https://www.nationalarchives.gov.uk/archives-sector/advice-and-guidance/resources-by-archive-type/arts-archives/case-studies/british-library/"
+ },
+ {
+  "n": 265,
+  "key": "rev-canada",
+  "title": "Government of Canada: A Museum's How-to Guide for Digitizing Audio",
+  "url": "https://www.canada.ca/en/heritage-information-network/services/digitization/how-to-digitize-audio.html"
+ },
+ {
+  "n": 266,
+  "key": "rev-loc-folk",
+  "title": "Library of Congress Folklife Today: So you want to donate your documentary collection to an archives?",
+  "url": "https://blogs.loc.gov/folklife/2018/01/so-you-want-to-donate-your-documentary-collection-to-an-archives/"
+ }
+]

@@ -1,0 +1,53 @@
+# The Tape: how magnetic tape works - cassettes, mixtapes, reel-to-reel, 8-track, the Walkman, VHS and the cassette revival
+
+> An independent, cited field guide to magnetic tape: how it records sound, reel-to-reel and the studio, the 8-track, the compact cassette, the Walkman and the boombox, mixtapes, tape trading, VHS, data tape, the cassette revival and how to save old tapes.
+
+Independent cited field guide, 30,294 words, 266 sources, updated December 2026. Independent. Not affiliated with any company, label, museum or brand. Product names and recordings belong to their owners. General information, not legal advice.
+
+## Sections
+- [How magnetic tape works](https://tape.cold.fyi/basics/): Magnetic tape is a thin plastic ribbon coated with tiny magnetic particles, and a tape recorder writes sound onto it by turning the audio signal into a changing magnetic field at a small gap in the record head. Played back, the magnetized tape induces a voltage in another head, and everything that decides how good it sounds - tape speed, track width, bias, noise reduction, head alignment - comes down to how cleanly that magnetic pattern gets laid down and read back.
+- [Reel-to-reel: where tape came from](https://tape.cold.fyi/reel/): Magnetic recording began as a 19th-century idea on steel wire and only became practical tape in Germany in the 1930s, when AEG built the Magnetophon and BASF made the coated plastic tape it ran on. After World War II, Jack Mullin brought the machines to California, Bing Crosby paid to have them copied, and Ampex and 3M turned them into an American industry whose quarter-inch, 30 ips measurements became the world standard.
+- [Tape in the studio](https://tape.cold.fyi/studio/): Tape turned recording from a single performance cut to disc into something that could be edited with a razor blade, layered track by track, looped, slowed down, echoed and flanged. Les Paul and Ampex made overdubbing practical, studios went from three tracks to 24 on two-inch tape by the late 1960s, and in 1979 the Portastudio put four tracks on a cassette. Some engineers still pay for tape today, for how it sounds and how it makes them work.
+- [The 8-track and the cartridge years](https://tape.cold.fyi/eighttrack/): The 8-track was a car stereo format first. It grew out of the Fidelipac endless-loop cartridge that radio stations used, passed through Earl "Madman" Muntz's 4-track Stereo-Pak, and became Bill Lear's Stereo 8 - which Ford put in the dash of 1966 models and RCA Victor filled with music. It peaked in the early 1970s, lost to the smaller compact cassette, and the major labels walked away between 1981 and 1983.
+- [The compact cassette](https://tape.cold.fyi/cassette/): Philips showed the compact cassette in Berlin in 1963, sized to a wooden block that fit in Lou Ottens's jacket pocket, and then gave the format away to any maker who followed its technical rules. That free license made it the world standard; Dolby B, better tape and three-head decks turned a format first meant for the spoken word into hi-fi, and by 1983 cassettes outsold LPs in the United States.
+- [The Walkman, the boombox and the car](https://tape.cold.fyi/walkman/): The cassette left the living room three ways: in the dashboard, where it pushed out the 8-track by the mid-1970s; on the shoulder, in boomboxes that carried hip-hop through city streets; and in the pocket, with Sony's Walkman of July 1, 1979. Sony sold about 200 million cassette Walkmans before ending production in Japan in 2010, and the same little tape ran answering machines, dictation recorders, audiobooks and the US national library for blind readers.
+- [The mixtape](https://tape.cold.fyi/mixtape/): A mixtape is a cassette someone assembled by hand, one song or one loop at a time, for a friend, a crush, a dance floor or a street corner. In the 1970s and 1980s it was a gift, a DJ's calling card and a small business all at once, and the record industry spent years trying to tax it, shame it or seize it. In hip-hop the word outlived the cassette and now means a free album.
+- [Tape trading, demos and bootlegs](https://tape.cold.fyi/trading/): Before file sharing, music moved through the mail as cassettes copied from cassettes. Deadheads traded concert tapes for the cost of blanks and postage, metal fans dubbed demos until a band got signed, and the 1980s cassette underground printed mailing addresses in zines so strangers could swap. Recording a concert without the performer's consent has been a separate issue under US law since 1994.
+- [Cassette culture around the world](https://tape.cold.fyi/world/): Across much of the world the cassette was the main way music, sermons and speeches got from the people who made them to the people who heard them, because it was cheap, portable and easy to copy. It built India's modern music industry, carried a revolution's speeches into Iran, made a street singer the biggest seller in Egypt, kept banned songs alive in the Soviet Union and Afghanistan, and left whole national archives on tape. Collectors and archivists are now racing to digitize what is left.
+- [Videotape: Betamax, VHS and the rental years](https://tape.cold.fyi/video/): Television learned to record itself in 1956, when Ampex put pictures on 2-inch tape with four spinning heads, and helical scanning later shrank the idea into a cassette that fit under a TV set. Sony's Betamax arrived in 1975 and JVC's VHS in 1976; VHS won on longer recording time and on how many companies built it, and the U.S. Supreme Court ruled in 1984 that taping a show to watch later was fair use. The rental store, the camcorder and the home archive all grew out of that cassette.
+- [Data on tape: from mainframes to the cloud](https://tape.cold.fyi/data/): Computers started writing data to tape in 1951 and never fully stopped: the half-inch reels of the mainframe era became cartridges, and the biggest LTO-10 cartridge holds 40 TB before compression. Home computers of the late 1970s and 1980s loaded programs from ordinary audio cassettes. Today CERN keeps most of its collider data on tape, Google has restored Gmail from it, and cloud archive services price themselves against it: a cartridge is cheap to keep, draws no power on a shelf and cannot be reached by a bad software push. LTO shipped 176.5 exabytes of capacity in 2024 and 160.3 in 2025.
+- [Why tape faded](https://tape.cold.fyi/decline/): The compact disc arrived in 1982, cassette shipments peaked in 1990, and by the 2000s the labels, the car makers and finally Sony had walked away from tape. Digital rivals built on tape or its shape, DAT and Philips' Digital Compact Cassette, never caught on with the public, recordable CDs and MP3 players took over the jobs the blank cassette used to do, and the format spent its last mainstream years in car dashboards, audiobooks and prison commissaries before the revival found it again.
+- [The cassette revival](https://tape.cold.fyi/revival/): Cassette sales have climbed from a few thousand a year in the UK and tens of thousands in the US a decade ago to hundreds of thousands, driven by pop releases, film soundtracks and small labels that like a format they can afford to make. The supply chain is thin: one American company says it supplies almost all the cassettes in the Western Hemisphere, one French factory is Europe's last, and new decks and players are few and simple.
+- [Keeping old tapes alive](https://tape.cold.fyi/care/): Older guidance gave magnetic tape 10 to 30 years, but well-made polyester tape kept cool and dry can stay playable far longer; the bigger threats are damp, heat, a few notorious tape stocks from the 1970s and early 1980s, and the disappearing machines needed to play them. Archives worldwide treated 2025 as a deadline for copying tape collections, and their published advice runs the same way everywhere: tapes last longest cool, dry and upright, a sick tape is better copied than played, and the ones that matter get digitized.
+
+## Tools and data
+- Tape formats: every reel, cartridge and cassette, with year, maker and specs: https://tape.cold.fyi/formats/ (data https://tape.cold.fyi/formats.json)
+- Notable tape machines: recorders, decks, Walkmans, boomboxes and tape echoes: https://tape.cold.fyi/machines/ (data https://tape.cold.fyi/machines.json)
+- Tapes that made history: famous tapes and tape moments: https://tape.cold.fyi/moments/ (data https://tape.cold.fyi/moments.json)
+- Who still makes tape: cassette, reel-to-reel and data tape makers today: https://tape.cold.fyi/makers/ (data https://tape.cold.fyi/makers.json)
+- https://tape.cold.fyi/sections.json, https://tape.cold.fyi/sources.json, https://tape.cold.fyi/timeline.json
+- Everything on one page: https://tape.cold.fyi/all/
+
+## Sister guides
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

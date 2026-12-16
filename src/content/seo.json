@@ -1,0 +1,72 @@
+{
+ "title": "The Tape: how magnetic tape works - cassettes, mixtapes, reel-to-reel, 8-track, the Walkman, VHS and the cassette revival",
+ "description": "An independent, cited field guide to magnetic tape: how it records sound, reel-to-reel and the studio, the 8-track, the compact cassette, the Walkman and the boombox, mixtapes, tape trading, VHS, data tape, the cassette revival and how to save old tapes.",
+ "paths": [
+  {
+   "who": "Curious how it works",
+   "title": "The machine",
+   "blurb": "Rust on plastic, heads, speeds and noise reduction.",
+   "slugs": [
+    "basics",
+    "reel",
+    "studio"
+   ]
+  },
+  {
+   "who": "Grew up with one",
+   "title": "The pocket",
+   "blurb": "The cassette, the 8-track, the Walkman and the boombox.",
+   "slugs": [
+    "cassette",
+    "eighttrack",
+    "walkman"
+   ]
+  },
+  {
+   "who": "Made one for somebody",
+   "title": "The mixtape",
+   "blurb": "Mixtapes, tape trading and cassette culture worldwide.",
+   "slugs": [
+    "mixtape",
+    "trading",
+    "world"
+   ]
+  },
+  {
+   "who": "Found a shoebox",
+   "title": "The shoebox",
+   "blurb": "Why tape faded, why it came back and how to save it.",
+   "slugs": [
+    "decline",
+    "revival",
+    "care"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "How does magnetic tape record sound?",
+   "a": "Tape is a thin plastic ribbon coated with tiny magnetic particles. The record head turns the audio signal into a changing magnetic field at a small gap, and that field leaves a magnetic pattern on the tape. On playback, the pattern induces a voltage in another head. Tape speed, track width, bias, noise reduction and head alignment decide how good it sounds."
+  },
+  {
+   "q": "Who invented the cassette tape?",
+   "a": "Lou Ottens and his product development group at Philips in Hasselt, Belgium. Philips showed the compact cassette in Berlin in 1963 and licensed it free to any maker that followed its rules, which made it the world standard."
+  },
+  {
+   "q": "When did the Walkman come out?",
+   "a": "Sony's first Walkman, the TPS-L2, went on sale on July 1, 1979. Sony sold about 200 million cassette Walkmans before ending production in Japan in 2010."
+  },
+  {
+   "q": "Why did VHS beat Betamax?",
+   "a": "Sony's Betamax arrived in 1975 and JVC's VHS in 1976. VHS won on longer recording time and on how many companies built it."
+  },
+  {
+   "q": "Is it legal to record a concert?",
+   "a": "In the US, a 1994 law bars recording a live musical performance without the performer's consent, or selling copies of one. Some bands, starting with the Grateful Dead, reserved seats for fans who taped. This is general information, not legal advice."
+  },
+  {
+   "q": "How long do cassette tapes last?",
+   "a": "A 1995 guide for libraries and archives, now published by CLIR, gave magnetic tape 10 to 30 years and advised copying important tapes every 10 to 20 years. Well-made polyester tape kept cool and dry can last far longer; damp, heat, a few tape stocks from the 1970s and early 1980s, and vanishing playback machines are the bigger risks."
+  }
+ ]
+}

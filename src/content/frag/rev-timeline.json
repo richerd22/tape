@@ -1,0 +1,114 @@
+[
+ {
+  "date": "1979-03",
+  "label": "Philips shows the compact disc",
+  "detail": "Philips reveals the CD and player to the press in Eindhoven.",
+  "source_url": "https://www.computerhistory.org/storageengine/philips-demonstrates-digital-compact-disc/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1982",
+  "label": "First CDs go on sale",
+  "detail": "CDs go on sale in Japan; Sony's CDP-101 costs 168,000 yen.",
+  "source_url": "https://www.computerhistory.org/storageengine/philips-demonstrates-digital-compact-disc/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1990",
+  "label": "Cassette sales peak",
+  "detail": "Music Week dates the cassette's sales peak to 1990.",
+  "source_url": "https://www.musicweek.com/news/read/cassette-tape-removed-from-dictionary/046813",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1991-12-21",
+  "label": "CD dollars pass the cassette",
+  "detail": "Billboard reports that the dollar value of CD sales has passed that of cassettes.",
+  "source_url": "https://www.billboard.com/business/tech/cassette-tape-comeback-birth-sales-1235260347/",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2007-05",
+  "label": "Currys drops the cassette",
+  "detail": "The UK electronics chain stops selling cassettes, blaming MP3 players.",
+  "source_url": "https://www.techradar.com/news/portable-devices/mp3-players/computing-components/peripherals/computing/currys-kills-the-cassette-137914",
+  "era": "2000-now"
+ },
+ {
+  "date": "2008-06",
+  "label": "Last Hachette book on cassette",
+  "detail": "Hachette releases its last book on cassette, Sail, by James Patterson and Howard Roughan.",
+  "source_url": "https://www.historynewsnetwork.org/article/52829",
+  "era": "2000-now"
+ },
+ {
+  "date": "2010-10",
+  "label": "Sony ends the cassette Walkman",
+  "detail": "Sony announces it will stop making and selling cassette Walkmans in Japan, after 200,020,000 cassette models sold.",
+  "source_url": "https://techcrunch.com/2010/10/22/an-era-ends-sony-stops-manufacturing-cassette-walkmans/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2011-02",
+  "label": "No more factory tape decks",
+  "detail": "The New York Times reports no new US car that year has a factory tape deck; the Lexus SC430 was the last.",
+  "source_url": "https://www.whathifi.com/news/us-news-car-cassette-decks-bite-dust",
+  "era": "2000-now"
+ },
+ {
+  "date": "2011-08",
+  "label": "Dictionary drops 'cassette player'",
+  "detail": "The Concise Oxford English Dictionary's 12th edition cuts 'cassette player' to make room for new words.",
+  "source_url": "https://www.slate.com/blogs/browbeat/2011/08/19/concise_oxford_english_dictionary_what_words_got_dropped_to_make.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2013-09-07",
+  "label": "First Cassette Store Day",
+  "detail": "Tape releases at Rough Trade East in London and venues in Los Angeles, New York and Tokyo.",
+  "source_url": "https://www.thelineofbestfit.com/news/latest-news/inaugural-international-cassette-store-day-announced-for-september-130584",
+  "era": "2000-now"
+ },
+ {
+  "date": "2016",
+  "label": "RTM brand launched",
+  "detail": "France's Mulann relaunches Agfa and BASF tape formulas as Recording The Masters.",
+  "source_url": "https://www.soundonsound.com/news/recording-masters-magnetic-tape-brand-launched",
+  "era": "2000-now"
+ },
+ {
+  "date": "2019-10",
+  "label": "Gamma ferric oxide shortage",
+  "detail": "National Audio Company waits on 50 tons of back-ordered oxide from the only refinery.",
+  "source_url": "https://www.engadget.com/2019-10-10-cassette-tape-material-shortage.html",
+  "era": "2000-now"
+ },
+ {
+  "date": "2023-03",
+  "label": "British Library project ends",
+  "detail": "Unlocking Our Sound Heritage closes after preserving 350,000 rare and at-risk recordings.",
+  "source_url": "https://www.nationalarchives.gov.uk/archives-sector/advice-and-guidance/resources-by-archive-type/arts-archives/case-studies/british-library/",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-06-13",
+  "label": "LTO-10 cartridge launched",
+  "detail": "Fujifilm launches a 30 TB LTO Ultrium 10 data cartridge.",
+  "source_url": "https://www.fujifilm.com/ie/en/news/Fujifilm-Launches-LTO-Ultrium-10-Data-Cartridge",
+  "era": "2000-now"
+ },
+ {
+  "date": "2025-09",
+  "label": "Revox and National Audio team up",
+  "detail": "New cassette production lines announced for Revox's plant in Villingen, Germany.",
+  "source_url": "https://www.stereonet.com/news/rewinding-the-future-with-revox-and-national-audios-cassette-revival",
+  "era": "2000-now"
+ },
+ {
+  "date": "2026-07-01",
+  "label": "NAC takes over ATR Magnetics",
+  "detail": "National Audio Company takes over operations of reel-tape maker ATR Magnetics.",
+  "source_url": "https://www.atrtape.com/",
+  "era": "2000-now"
+ }
+]

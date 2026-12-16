@@ -1,0 +1,578 @@
+[
+ {
+  "term": "9-track tape",
+  "definition": "IBM's 1964 half-inch reel format with eight data tracks and one parity track.",
+  "section": "data",
+  "source_url": "https://www.storagenewsletter.com/2018/12/10/history-1964-9-track-tape"
+ },
+ {
+  "term": "AC bias",
+  "definition": "A high-frequency signal mixed with the audio at the record head to make tape respond evenly to quiet sounds; filtered out on playback.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Access storage",
+  "definition": "Storage near room conditions, 15-23°C and 25-55 percent humidity, for tapes that need to be played.",
+  "section": "care",
+  "source_url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "term": "ADT (artificial double tracking)",
+  "definition": "A copy of a vocal played back through a second tape machine with a slight delay to thicken it.",
+  "section": "studio",
+  "source_url": "https://www.musicradar.com/news/the-beatles-les-paul-or-larry-levine-who-really-discovered-flanging"
+ },
+ {
+  "term": "Air gap",
+  "definition": "Keeping a copy of data physically disconnected from networks, as an offline tape is.",
+  "section": "data",
+  "source_url": "https://newsroom.ibm.com/5-Things-to-Know-About-IBMs-New-Tape-Storage-World-Record"
+ },
+ {
+  "term": "Archival storage",
+  "definition": "Colder, drier storage, as low as 5°C and 20 percent humidity, to make tape last as long as possible.",
+  "section": "care",
+  "source_url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "term": "Azimuth",
+  "definition": "The angle of the head gap relative to the tape's travel; it must match the angle the tape was recorded at.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "B-wind",
+  "definition": "Tape wound with the oxide side facing out, used on the Magnetophon and the Ampex 200A.",
+  "section": "reel",
+  "source_url": "https://www.mixonline.com/technology/1948-ampex-model-200a-tape-recorder-383587"
+ },
+ {
+  "term": "Baking",
+  "definition": "Controlled low heat applied to a sticky tape to drive moisture from the binder long enough to make a copy; a temporary fix best left to specialists.",
+  "section": "care",
+  "source_url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "term": "Betamax",
+  "definition": "Sony's half-inch home video cassette, launched with the SL-6300 in May 1975.",
+  "section": "video",
+  "source_url": "https://www.smithsonianmag.com/smithsonian-institution/this-revolutionary-but-largely-forgotten-video-recorder-debuted-50-years-ago-devoted-fans-say-the-machine-had-the-best-quality-of-its-time-180987794/"
+ },
+ {
+  "term": "Binder",
+  "definition": "The glue that holds the magnetic particles to the base film; the layer most likely to fail as tape ages.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Binder hydrolysis",
+  "definition": "The chemical breakdown of a tape's binder when it absorbs water; the cause of sticky-shed.",
+  "section": "care",
+  "source_url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "term": "blanks and postage",
+  "definition": "A trading deal in which you send blank tapes and return postage and get a copy back.",
+  "section": "trading",
+  "source_url": "https://www.jambase.com/article/grateful-dead-first-tapers-section-1984"
+ },
+ {
+  "term": "blend tape",
+  "definition": "A DJ tape that lays one record's vocal over another's beat, as Ron G did with R&B acapellas over hip-hop.",
+  "section": "mixtape",
+  "source_url": "https://daily.redbullmusicacademy.com/2013/06/history-of-mixtapes-feature"
+ },
+ {
+  "term": "Boombox",
+  "definition": "A portable radio-cassette player with built-in speakers; Philips's Norelco 22RL962 of the mid-1960s is generally thought of as the first.",
+  "section": "walkman",
+  "source_url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2020/02/26/boomboxes-at-the-henry-ford"
+ },
+ {
+  "term": "bootleg",
+  "definition": "A recording released without the artist's permission; US law has barred unauthorized recording of live music since December 8, 1994.",
+  "section": "trading",
+  "source_url": "https://www.law.cornell.edu/uscode/text/17/1101"
+ },
+ {
+  "term": "Bouncing (reduction mix)",
+  "definition": "Mixing several recorded tracks down to one to free up tracks for more parts.",
+  "section": "studio",
+  "source_url": "https://museumofmagneticsoundrecording.org/ManufacturersMultiTrack.html"
+ },
+ {
+  "term": "cassette magazine",
+  "definition": "A magazine issued on tape; Fast Forward, launched by two Australians in November 1980, was one of the first.",
+  "section": "trading",
+  "source_url": "https://www.austinchronicle.com/music/great-moments-in-cassette-history-11758575/"
+ },
+ {
+  "term": "cassette sermon",
+  "definition": "A recorded sermon sold or copied on tape, common in Cairo and other Middle Eastern cities.",
+  "section": "world",
+  "source_url": "https://anthropology.berkeley.edu/ethical-soundscape-cassette-sermons-and-islamic-counterpublics"
+ },
+ {
+  "term": "Cassingle",
+  "definition": "A cassette single; its best US year was 1990, at 87.4 million units.",
+  "section": "cassette",
+  "source_url": "https://tedium.co/2024/07/27/music-industry-cassette-single-cassingle-history/"
+ },
+ {
+  "term": "chopped and screwed",
+  "definition": "DJ Screw's Houston technique: slowing a song's tempo (screwing) and repeating phrases (chopping).",
+  "section": "mixtape",
+  "source_url": "https://findingaids.lib.uh.edu/repositories/2/resources/14"
+ },
+ {
+  "term": "Closed groove",
+  "definition": "A cut that sends a record's groove back on itself so a sound repeats; Pierre Schaeffer used it in his early études before tape took over.",
+  "section": "studio",
+  "source_url": "https://artsandculture.google.com/story/YAVhtqcihjlQIw"
+ },
+ {
+  "term": "Compact Cassette",
+  "definition": "Philips's two-spool tape format of 1963, 3.8mm tape in a pocket-sized shell, licensed free to other makers.",
+  "section": "cassette",
+  "source_url": "https://www.philips.nl/en/a-w/philips-museum/stories/soundtrack-to-peoples-lives.html"
+ },
+ {
+  "term": "cover recording",
+  "definition": "In India, a cheaper re-recording of a film song, the basis of T-Series's early business.",
+  "section": "world",
+  "source_url": "https://www.theindiaforum.in/tiffin/play-stop-rewind-record"
+ },
+ {
+  "term": "DAT",
+  "definition": "Digital audio tape, a 4 mm digital cassette format that consumers turned away from over its price and the copyright fight it started.",
+  "section": "decline",
+  "source_url": "https://www.storagenewsletter.com/2020/07/09/history-1992-philips-dcc-and-sonys-mini-disk-and-scoopman/"
+ },
+ {
+  "term": "DDS",
+  "definition": "Digital Data Storage, HP's format for computer data on 4mm DAT cartridges, first sold in 1989.",
+  "section": "data",
+  "source_url": "https://www.storagenewsletter.com/2019/08/01/history-1989-hewlett-packard-first-big-computer-firm-to-offer-data-dat/"
+ },
+ {
+  "term": "Deadline 2025",
+  "definition": "The audiovisual archives' consensus that magnetic tape had to be copied by about 2025 before tape decay and machine obsolescence made it impossible.",
+  "section": "care",
+  "source_url": "https://www.slsa.sa.gov.au/news/story/2021/10/deadline-2025"
+ },
+ {
+  "term": "Degralescence",
+  "definition": "A term coined in 2011 at Indiana University for media that are both degrading and becoming obsolete.",
+  "section": "care",
+  "source_url": "https://mdpi.iu.edu/about/index.php"
+ },
+ {
+  "term": "demo tape",
+  "definition": "A band's self-made recording passed to fans and labels; Metallica's 1982 No Life 'til Leather spread that way.",
+  "section": "trading",
+  "source_url": "https://ultimateclassicrock.com/metallica-no-life-til-leather/"
+ },
+ {
+  "term": "Digital Compact Cassette (DCC)",
+  "definition": "Philips' 1992 digital tape format in a cassette-sized shell; it fought a format war with MiniDisc that neither won.",
+  "section": "decline",
+  "source_url": "https://www.whathifi.com/news/its-end-road-minidisc"
+ },
+ {
+  "term": "Dolby B",
+  "definition": "Ray Dolby's consumer noise reduction system, first in the KLH Model 40 in 1968 and in cassette decks from 1970.",
+  "section": "cassette",
+  "source_url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf"
+ },
+ {
+  "term": "Dolby C",
+  "definition": "A stronger consumer noise reduction system, introduced to licensees in 1980; the Sony TC-FX6C was the first product.",
+  "section": "cassette",
+  "source_url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf"
+ },
+ {
+  "term": "Dolby S",
+  "definition": "The consumer noise reduction system derived from Dolby SR; first cassette decks shipped in December 1990.",
+  "section": "cassette",
+  "source_url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf"
+ },
+ {
+  "term": "Endless loop",
+  "definition": "A single continuous loop of tape in a cartridge, so playback cycles back to the start without rewinding.",
+  "section": "eighttrack",
+  "source_url": "https://www.hagerty.com/media/?p=1838"
+ },
+ {
+  "term": "Erase head",
+  "definition": "The first head the tape meets; a strong high-frequency field scrambles any earlier recording.",
+  "section": "basics",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Audio/tape.html"
+ },
+ {
+  "term": "exclusive",
+  "definition": "Unreleased music premiered on a DJ's mixtape; DJ Clue was loudly using the word by the late 1990s.",
+  "section": "mixtape",
+  "source_url": "https://daily.redbullmusicacademy.com/2013/06/history-of-mixtapes-feature"
+ },
+ {
+  "term": "Fidelipac",
+  "definition": "An endless-loop tape cartridge used in radio broadcasting from the 1950s; the basis of Muntz's 4-track and, through it, the 8-track.",
+  "section": "eighttrack",
+  "source_url": "https://recordinghistory.org/technology/the-history-of-the-8-track-tape/8-tracks-competitors/"
+ },
+ {
+  "term": "Gamma ferric oxide",
+  "definition": "The iron oxide powder that holds the magnetic signal on most cassette tape; a 2019 shortage slowed production.",
+  "section": "revival",
+  "source_url": "https://www.engadget.com/2019-10-10-cassette-tape-material-shortage.html"
+ },
+ {
+  "term": "Head bump",
+  "definition": "A damped ripple in the low-frequency output caused by the limited length of the playback head; likely part of why tape sounds punchy.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Helical scan",
+  "definition": "Recording each track at a small angle to the tape path, so long tracks fit on narrow, slow tape. Betamax and VHS both used it.",
+  "section": "video",
+  "source_url": "https://www.computerhistory.org/storageengine/rotary-head-delivers-high-quality-video/"
+ },
+ {
+  "term": "HX Pro",
+  "definition": "Dolby headroom extension that adjusts recording bias; first consumer deck from Harman-Kardon in January 1982.",
+  "section": "cassette",
+  "source_url": "https://www.film-tech.com/warehouse/manuals/dolbychronology.pdf"
+ },
+ {
+  "term": "Inches per second (ips)",
+  "definition": "Tape speed. Professional studio machines ran at 15 or 30 ips, general-purpose reels at 7 1/2 or 3 3/4, cassettes at 1 7/8.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "ips",
+  "definition": "Inches per second, the tape speed; compact cassettes run at 1 7/8 ips.",
+  "section": "cassette",
+  "source_url": "https://www.soundandvision.com/content/nakamichi-dragon-cassette-deck"
+ },
+ {
+  "term": "J-card",
+  "definition": "The folded paper insert in a cassette case; in the 1980s underground often photocopied by hand.",
+  "section": "mixtape",
+  "source_url": "https://www.collectorsweekly.com/articles/cassette-revolution"
+ },
+ {
+  "term": "Kansas City standard",
+  "definition": "A format for storing data on audio cassettes, agreed at a BYTE symposium in November 1975: eight cycles of 2400 Hz for a one, four cycles of 1200 Hz for a zero, up to 300 baud.",
+  "section": "data",
+  "source_url": "https://ia802705.us.archive.org/2/items/byte-magazine-1976-02/1976_02_BYTE_00-06_Color_Graphics.pdf"
+ },
+ {
+  "term": "Kinescope",
+  "definition": "Film shot off a television screen, the way TV recorded itself before videotape.",
+  "section": "video",
+  "source_url": "https://ethw.org/Milestones:Ampex_Videotape_Recorder,_1956"
+ },
+ {
+  "term": "LTFS",
+  "definition": "Linear Tape File System, a format from 2010 that lets an LTO tape be browsed like a disk.",
+  "section": "data",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-storage-thrives-in-archival-applications/"
+ },
+ {
+  "term": "LTO",
+  "definition": "Linear Tape-Open, the data cartridge standard announced by HP, IBM and Seagate in 1997.",
+  "section": "data",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-storage-thrives-in-archival-applications/"
+ },
+ {
+  "term": "magnitizdat",
+  "definition": "Soviet underground copying of songs on home tape recorders, literally publication by tape recorder.",
+  "section": "world",
+  "source_url": "https://www.npr.org/1999/12/09/1067673/soviet-protest-music"
+ },
+ {
+  "term": "Microcassette",
+  "definition": "A cassette smaller than the compact cassette, introduced by Olympus with the Zuiko Pearlcorder in 1969.",
+  "section": "walkman",
+  "source_url": "https://dictation.omsystem.com/our-legacy-audio-capture-since-1969"
+ },
+ {
+  "term": "MiniDisc",
+  "definition": "Sony's 1992 recordable 64 mm magneto-optical disc format, made until 2013.",
+  "section": "decline",
+  "source_url": "https://www.whathifi.com/news/its-end-road-minidisc"
+ },
+ {
+  "term": "mixtape",
+  "definition": "A cassette compiled by hand from other recordings, made as a gift, a DJ set or a promotion; in hip-hop now a free album.",
+  "section": "mixtape",
+  "source_url": "https://daily.redbullmusicacademy.com/2013/06/history-of-mixtapes-feature"
+ },
+ {
+  "term": "Musicassette",
+  "definition": "Philips's name for prerecorded music cassettes, launched with Polygram in March 1965; another account puts them in Europe in late 1965.",
+  "section": "cassette",
+  "source_url": "https://www.philips.nl/en/a-w/philips-museum/stories/soundtrack-to-peoples-lives.html"
+ },
+ {
+  "term": "Musique concrète",
+  "definition": "Music made from recorded sounds that are slowed, sped up, reversed and layered into a montage.",
+  "section": "studio",
+  "source_url": "https://blog.scienceandmediamuseum.org.uk/birth-of-radiophonic-workshop"
+ },
+ {
+  "term": "Noise reduction",
+  "definition": "Processing that compresses the signal on recording and expands it on playback to push down tape hiss; Dolby is the best-known system.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "pause tape",
+  "definition": "A beat loop built on a dual-deck cassette machine by recording a sample, pausing, rewinding and unpausing until it repeats.",
+  "section": "mixtape",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/04/pause-tape-production-feature"
+ },
+ {
+  "term": "Pilot tone",
+  "definition": "The steady leader tone at the start of a ZX Spectrum tape block that lets the computer lock on before the data arrives.",
+  "section": "data",
+  "source_url": "https://spectrum.sncmuseum.org/en/history/tape-loading-sound-of-a-program/"
+ },
+ {
+  "term": "Playback head",
+  "definition": "The head that reads the tape; the passing magnetic pattern induces a voltage in its coil.",
+  "section": "basics",
+  "source_url": "https://hyperphysics.gsu.edu/hbase/Audio/tape.html"
+ },
+ {
+  "term": "PlayTape",
+  "definition": "A small two-track endless-loop cartridge introduced in fall 1966 for cheap portable players.",
+  "section": "eighttrack",
+  "source_url": "https://recordinghistory.org/technology/the-history-of-the-8-track-tape/8-tracks-competitors/"
+ },
+ {
+  "term": "Portapak",
+  "definition": "A handheld video camera wired to a separate portable recorder, a two-unit system one person could run. Sony released one in 1967.",
+  "section": "video",
+  "source_url": "https://www.acmi.net.au/stories-and-ideas/portapak-history/"
+ },
+ {
+  "term": "Print-through",
+  "definition": "When signals on one winding of tape imprint themselves on the windings next to it.",
+  "section": "care",
+  "source_url": "https://www.clir.org/wp-content/uploads/sites/6/2017/02/pub54.pdf"
+ },
+ {
+  "term": "private copying levy",
+  "definition": "A charge on recording equipment or blank media that pays rights holders for home copying; Germany introduced the first in 1965.",
+  "section": "mixtape",
+  "source_url": "https://www.ivir.nl/publicaties/download/904.pdf"
+ },
+ {
+  "term": "Program",
+  "definition": "One of the four stereo track pairs on an 8-track cartridge, about 10 to 12 minutes long.",
+  "section": "eighttrack",
+  "source_url": "https://hackaday.com/2024/06/10/8-tracks-are-back-they-are-in-my-house"
+ },
+ {
+  "term": "Quad-8 (Q-8)",
+  "definition": "RCA's quadraphonic 8-track: two four-channel programs instead of four stereo ones, with about 40 minutes of playing time.",
+  "section": "eighttrack",
+  "source_url": "https://blogs.telosalliance.com/panasonic-8-track-player"
+ },
+ {
+  "term": "Quadruplex",
+  "definition": "The first broadcast videotape system: four heads on a spinning drum swept across 2-inch tape. Ampex introduced it in 1956.",
+  "section": "video",
+  "source_url": "https://www.computerhistory.org/storageengine/rotary-head-delivers-high-quality-video/"
+ },
+ {
+  "term": "Record head",
+  "definition": "A ring-shaped magnetic core with a tiny gap that turns the audio signal into a magnetic pattern on the tape.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Saturation",
+  "definition": "The point where a tape has no unmagnetized particles left and cannot record a louder signal.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "Sel-Sync",
+  "definition": "Ampex's selective synchronous recording, which plays existing tracks back through the record head so new parts line up in time.",
+  "section": "studio",
+  "source_url": "https://www.mixonline.com/recording/ampex-sel-sync-1955-367111"
+ },
+ {
+  "term": "Sensing foil",
+  "definition": "A strip of foil spliced into an 8-track loop at the end of each program; when it crosses the player's sensor, a solenoid moves the head to the next program.",
+  "section": "eighttrack",
+  "source_url": "https://blogs.telosalliance.com/panasonic-8-track-player"
+ },
+ {
+  "term": "Serial Copy Management System",
+  "definition": "The copy-control system US law requires on digital audio recorders, blocking copies made from copies.",
+  "section": "mixtape",
+  "source_url": "https://www.copyright.gov/title17/chapter10.pdf"
+ },
+ {
+  "term": "session tape",
+  "definition": "A recording of a live sound system dance; Keefe's 2008 thesis calls the ones recorded in Jamaica yard tapes.",
+  "section": "world",
+  "source_url": "https://sas-space.sas.ac.uk/2435/1/Tristram%20Keefe%20-%20MA%20thesis%20-%202008.pdf"
+ },
+ {
+  "term": "Soft binder syndrome",
+  "definition": "An umbrella term for tapes that show stickiness, shedding or squealing, whether or not baking helps.",
+  "section": "care",
+  "source_url": "https://psap.library.illinois.edu/collection-id-guide/softbindersyn"
+ },
+ {
+  "term": "Sound-on-sound",
+  "definition": "Recording a new part together with playback of the old one onto the same track, adding noise at every pass.",
+  "section": "studio",
+  "source_url": "https://www.mixonline.com/recording/ampex-sel-sync-1955-367111"
+ },
+ {
+  "term": "soundboard",
+  "definition": "A recording taken from the mixing desk rather than microphones in the crowd; Grateful Dead soundboards stream only at the Internet Archive.",
+  "section": "trading",
+  "source_url": "https://help.archive.org/help/the-grateful-dead-collection/"
+ },
+ {
+  "term": "Splicing block",
+  "definition": "A metal block that holds tape steady while an editor cuts it with a razor blade and joins it with splicing tape.",
+  "section": "studio",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8241545"
+ },
+ {
+  "term": "Stereo 8",
+  "definition": "Bill Lear's 8-track cartridge: eight tracks on quarter-inch tape as four stereo programs, switched automatically, running at 3 3/4 ips.",
+  "section": "eighttrack",
+  "source_url": "https://recordinghistory.org/technology/the-history-of-the-8-track-tape/lear-ford-motorola-and-rca-victor/"
+ },
+ {
+  "term": "Stereo-Pak",
+  "definition": "Earl Muntz's aftermarket 4-track car cartridge: two stereo programs on a loop, switched by a lever.",
+  "section": "eighttrack",
+  "source_url": "https://www.hagerty.com/media/?p=1838"
+ },
+ {
+  "term": "Sticky-shed syndrome",
+  "definition": "A tape whose deteriorating binder leaves gummy residue, squeals or clogs heads on playback; often temporarily treatable by baking.",
+  "section": "care",
+  "source_url": "https://psap.library.illinois.edu/collection-id-guide/softbindersyn"
+ },
+ {
+  "term": "Tape hiss",
+  "definition": "Background noise from the random scatter of magnetic particles; worse at slow speeds and on narrow tracks.",
+  "section": "basics",
+  "source_url": "https://ccrma.stanford.edu/~jay/subpages/Lectures/Lecture7-Magnetic_recording.pdf"
+ },
+ {
+  "term": "tape pack",
+  "definition": "A boxed set of up to 12 cassettes recorded live at a UK rave, with MCs and crowd noise, under a cover built from the flyer.",
+  "section": "mixtape",
+  "source_url": "https://daily.redbullmusicacademy.com/2019/06/tape-packs-raves"
+ },
+ {
+  "term": "tapers section",
+  "definition": "A block of seats set aside for fans recording a concert; the Grateful Dead's first was October 27, 1984.",
+  "section": "trading",
+  "source_url": "https://www.jambase.com/article/grateful-dead-first-tapers-section-1984"
+ },
+ {
+  "term": "Telesnap",
+  "definition": "A photograph taken of a TV screen during broadcast. John Cura's telesnaps are all that survive of some wiped programs.",
+  "section": "video",
+  "source_url": "https://blog.scienceandmediamuseum.org.uk/unravelling-the-mystery-of-lost-television/"
+ },
+ {
+  "term": "Three-head deck",
+  "definition": "A cassette deck with separate erase, record and playback heads; Sound & Vision names the Nakamichi 1000 of 1973 as the first.",
+  "section": "cassette",
+  "source_url": "https://www.soundandvision.com/content/nakamichi-dragon-cassette-deck"
+ },
+ {
+  "term": "Time-shifting",
+  "definition": "In the Supreme Court's words, recording a program to view it once later and then erasing it. Ruled fair use in 1984.",
+  "section": "video",
+  "source_url": "https://www.law.cornell.edu/supremecourt/text/464/417"
+ },
+ {
+  "term": "Track layout",
+  "definition": "How tracks are arranged across the tape width: full track, half track, quarter track or four-track on quarter-inch reels.",
+  "section": "basics",
+  "source_url": "https://archives.gov/preservation/formats/audio-important-characteristics.html"
+ },
+ {
+  "term": "trade-friendly",
+  "definition": "An artist who allows noncommercial sharing of live recordings, the requirement for hosting at the Live Music Archive.",
+  "section": "trading",
+  "source_url": "https://help.archive.org/help/live-music-archive-etree-org/"
+ },
+ {
+  "term": "Type I / II / IV",
+  "definition": "IEC tape classes: normal ferric, high-bias, and metal; decks set bias to match.",
+  "section": "cassette",
+  "source_url": "https://museumofmagneticsoundrecording.org/ManufacturersNakamichi.html"
+ },
+ {
+  "term": "Type II (high bias)",
+  "definition": "A cassette tape grade for higher-bias recording; Tascam reissued one for Portastudio owners in 2021.",
+  "section": "revival",
+  "source_url": "https://www.engadget.com/tascam-new-cassettes-old-four-track-recorders-202319184.html"
+ },
+ {
+  "term": "U-matic",
+  "definition": "Sony's 3/4-inch video cassette format, agreed as a standard with JVC and Matsushita under Ampex licenses; the first U-matic cassettes went on sale in 1971.",
+  "section": "video",
+  "source_url": "https://spectrum.ieee.org/revisiting-the-vcrs-origins"
+ },
+ {
+  "term": "UNISERVO",
+  "definition": "The 1951 tape drive for the UNIVAC I, using half-inch phosphor-bronze metal tape.",
+  "section": "data",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/"
+ },
+ {
+  "term": "Vacuum column",
+  "definition": "A chamber that holds a loop of slack tape by suction so a fast drive can start and stop without snapping it.",
+  "section": "data",
+  "source_url": "https://www.computerhistory.org/storageengine/tape-unit-developed-for-data-storage/"
+ },
+ {
+  "term": "Varispeed",
+  "definition": "A control that changes a tape machine's running speed, and with it pitch; the Studer Revox PR99 Mark II of 1985 offered two semitones up or down.",
+  "section": "studio",
+  "source_url": "https://www.soundonsound.com/reviews/golden-gear-studer-revox-pr99"
+ },
+ {
+  "term": "VHS",
+  "definition": "JVC's half-inch home video cassette. Its first recorder, the HR-3300, was announced in 1976, and early tapes ran two hours.",
+  "section": "video",
+  "source_url": "https://ethw.org/Milestones:Development_of_VHS,_a_World_Standard_for_Home_Video_Recording,_1976"
+ },
+ {
+  "term": "Vinegar syndrome",
+  "definition": "Breakdown of acetate tape base that gives off acetic acid; there is no cure, only copying.",
+  "section": "care",
+  "source_url": "https://archives.gov/files/preservation/formats/pdf/audio-magnetic-media-condition-assessment-table.pdf"
+ },
+ {
+  "term": "Walkman",
+  "definition": "Sony's personal stereo cassette player, first sold July 1, 1979 as the TPS-L2.",
+  "section": "walkman",
+  "source_url": "https://www.nippon.com/en/japan-topics/g00726/walkman-story-the-early-years-of-the-iconic-personal-cassette-player.html"
+ },
+ {
+  "term": "yard tape",
+  "definition": "A sound system session tape recorded in Jamaica.",
+  "section": "world",
+  "source_url": "https://sas-space.sas.ac.uk/2435/1/Tristram%20Keefe%20-%20MA%20thesis%20-%202008.pdf"
+ }
+]
