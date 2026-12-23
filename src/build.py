@@ -281,6 +281,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -445,7 +446,7 @@ def hub():
 <p class="dek">Rust glued to plastic, dragged past a magnet at one and seven-eighths inches a second. How tape works, the reels that built the recording studio, the 8-track, the cassette and the Walkman, the mixtape, the tape traders, VHS, the data centers still running on it, and the shoebox in your closet.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Press play</a><a href="/formats/">Tape formats</a><a href="/moments/">Famous tapes</a></div></div>
 <div class="hero-v">{hero()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""
