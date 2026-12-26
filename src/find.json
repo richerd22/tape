@@ -99,6 +99,14 @@
     "url": "https://chime.cold.fyi/startup/#why-did-dial-up-modems-make-that-noise",
     "text": "Why did dial-up modems make that noise?"
    }
+  ],
+  "care": [
+   {
+    "at": "how-should-i-store-old-tapes",
+    "name": "The Multiplex",
+    "url": "https://multiplex.cold.fyi/strips/#how-should-you-store-film-strips",
+    "text": "How should you store film strips?"
+   }
   ]
  }
 }
