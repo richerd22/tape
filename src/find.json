@@ -1,0 +1,104 @@
+{
+ "name": "The Tape",
+ "titles": {
+  "cassette": "The cassette tape: who invented it and how it won",
+  "care": "How to store, play and digitize old tapes",
+  "data": "Computer data on tape, from mainframes to LTO",
+  "decline": "Why cassettes faded: CD, DAT, MiniDisc, MP3",
+  "mixtape": "The mixtape: pause buttons, hip-hop tapes, DJ Drama",
+  "revival": "Why cassettes are coming back",
+  "studio": "Recording to tape: overdubs, splicing, echo, flanging",
+  "trading": "Tape trading, demos and bootlegs: Grateful Dead to Metallica",
+  "video": "VHS, Betamax and the video rental years",
+  "walkman": "The Walkman, the boombox and the car deck",
+  "world": "Cassette culture around the world",
+  "eighttrack": "The 8-track: how it worked and why it died",
+  "reel": "Reel-to-reel tape: who invented it and how it spread"
+ },
+ "noticed": [
+  [
+   "It ate my tape",
+   "/care/#what-goes-wrong-inside-a-cassette-shell"
+  ],
+  [
+   "I can hear the next song early",
+   "/care/#what-is-print-through-and-what-does-mold-look-like"
+  ],
+  [
+   "It hisses",
+   "/basics/#where-does-tape-hiss-come-from"
+  ],
+  [
+   "The song faded out and clicked",
+   "/eighttrack/#why-do-8-tracks-change-programs-in-the-middle-of-a-song"
+  ],
+  [
+   "The game made a screeching noise",
+   "/data/#why-did-loading-a-zx-spectrum-game-sound-like-that"
+  ],
+  [
+   "They taped over the moon landing",
+   "/data/#did-nasa-really-erase-the-apollo-11-tapes"
+  ],
+  [
+   "Are my VHS tapes worth thousands?",
+   "/video/#are-old-vhs-tapes-worth-anything"
+  ],
+  [
+   "They put it in the oven",
+   "/care/#what-does-baking-a-tape-mean"
+  ],
+  [
+   "The 120-minute ones always snap",
+   "/cassette/#why-do-long-cassettes-stretch-and-break"
+  ],
+  [
+   "New bands sell cassettes",
+   "/revival/#why-do-artists-release-music-on-cassette"
+  ],
+  [
+   "The voice went slow and low",
+   "/mixtape/#what-is-chopped-and-screwed-and-who-was-dj-screw"
+  ],
+  [
+   "The BBC lost Doctor Who",
+   "/video/#why-did-the-bbc-erase-so-much-television"
+  ]
+ ],
+ "headings": {
+  "decline": {
+   "did-the-cassette-ever-really-die": "Did the cassette tape ever really die?"
+  },
+  "data": {
+   "what-replaced-the-big-reels": "What replaced the big computer tape reels?",
+   "who-still-uses-tape": "Who still stores data on tape?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "mixtape": [
+   {
+    "at": "where-did-hip-hop-mixtapes-start",
+    "name": "The Flip",
+    "url": "https://flip.cold.fyi/history/#what-happened-at-1520-sedgwick-avenue",
+    "text": "What happened at 1520 Sedgwick Avenue?"
+   }
+  ],
+  "studio": [
+   {
+    "at": "how-do-tape-echo-machines-work",
+    "name": "The Stack",
+    "url": "https://stack.cold.fyi/culture/#who-was-king-tubby",
+    "text": "Who was King Tubby?"
+   }
+  ],
+  "data": [
+   {
+    "at": "why-did-loading-a-zx-spectrum-game-sound-like-that",
+    "name": "The Chime",
+    "url": "https://chime.cold.fyi/startup/#why-did-dial-up-modems-make-that-noise",
+    "text": "Why did dial-up modems make that noise?"
+   }
+  ]
+ }
+}
